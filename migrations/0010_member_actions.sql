@@ -1,0 +1,2 @@
+CREATE TABLE member_actions (id VARCHAR(48) PRIMARY KEY,tenant VARCHAR(48) NOT NULL,chat_id BIGINT NOT NULL,actor BIGINT NOT NULL,target BIGINT NOT NULL,kind VARCHAR(16) NOT NULL,seconds BIGINT NOT NULL,state VARCHAR(24) NOT NULL,created_at BIGINT NOT NULL,expires_at BIGINT NOT NULL,confirmed_at BIGINT NOT NULL DEFAULT 0,chat_label TEXT NOT NULL,target_label TEXT NOT NULL);
+CREATE INDEX member_actions_recent ON member_actions(tenant,chat_id,actor,created_at);

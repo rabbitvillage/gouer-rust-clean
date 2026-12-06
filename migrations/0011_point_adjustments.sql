@@ -1,0 +1,2 @@
+CREATE TABLE point_adjustments (id VARCHAR(48) PRIMARY KEY,tenant VARCHAR(48) NOT NULL,chat_id BIGINT NOT NULL,actor BIGINT NOT NULL,target BIGINT NOT NULL,delta BIGINT NOT NULL,before_balance BIGINT NOT NULL,result_balance BIGINT NOT NULL DEFAULT 0,target_label TEXT NOT NULL,state VARCHAR(24) NOT NULL,created_at BIGINT NOT NULL,expires_at BIGINT NOT NULL,confirmed_at BIGINT NOT NULL DEFAULT 0);
+CREATE INDEX point_adjustments_recent ON point_adjustments(tenant,chat_id,actor,created_at);

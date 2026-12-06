@@ -1,0 +1,5 @@
+CREATE TABLE button_styles (tenant VARCHAR(48) NOT NULL, button_key VARCHAR(160) NOT NULL, style VARCHAR(16) NOT NULL, label VARCHAR(160) NOT NULL DEFAULT '', updated_by BIGINT NOT NULL DEFAULT 0, updated_at BIGINT NOT NULL DEFAULT 0, PRIMARY KEY (tenant,button_key));
+CREATE TABLE dashboard_logins (tenant VARCHAR(48) NOT NULL, token_hash VARCHAR(64) NOT NULL, user_id BIGINT NOT NULL, created_at BIGINT NOT NULL, expires_at BIGINT NOT NULL, used_at BIGINT NOT NULL DEFAULT 0, PRIMARY KEY (tenant,token_hash));
+CREATE INDEX IF NOT EXISTS dashboard_logins_user ON dashboard_logins (tenant,user_id,created_at);
+CREATE TABLE dashboard_sessions (tenant VARCHAR(48) NOT NULL, token_hash VARCHAR(64) NOT NULL, user_id BIGINT NOT NULL, source VARCHAR(16) NOT NULL, created_at BIGINT NOT NULL, expires_at BIGINT NOT NULL, last_seen_at BIGINT NOT NULL DEFAULT 0, agent VARCHAR(160) NOT NULL DEFAULT '', PRIMARY KEY (tenant,token_hash));
+CREATE INDEX IF NOT EXISTS dashboard_sessions_user ON dashboard_sessions (tenant,user_id);

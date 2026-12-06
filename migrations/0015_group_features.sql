@@ -1,0 +1,1 @@
+CREATE TABLE member_names (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, user_id BIGINT NOT NULL, name TEXT NOT NULL, username VARCHAR(64) NOT NULL, updated_at BIGINT NOT NULL, PRIMARY KEY (tenant,chat_id,user_id));

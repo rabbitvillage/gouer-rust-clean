@@ -1,0 +1,1 @@
+CREATE TABLE private_contacts (tenant VARCHAR(48) NOT NULL, user_id BIGINT NOT NULL, first_at BIGINT NOT NULL DEFAULT 0, last_at BIGINT NOT NULL DEFAULT 0, blocked BIGINT NOT NULL DEFAULT 0, changed_at BIGINT NOT NULL DEFAULT 0, PRIMARY KEY (tenant,user_id));

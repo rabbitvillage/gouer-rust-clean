@@ -1,0 +1,3 @@
+CREATE TABLE IF NOT EXISTS bot_sources (tenant VARCHAR(48) PRIMARY KEY, bot_id BIGINT NOT NULL UNIQUE, update_offset BIGINT NOT NULL DEFAULT 0);
+CREATE TABLE IF NOT EXISTS update_archive (tenant VARCHAR(48) NOT NULL, update_id BIGINT NOT NULL, body TEXT NOT NULL, disposition VARCHAR(24) NOT NULL, received_at_ms BIGINT NOT NULL, PRIMARY KEY (tenant,update_id));
+CREATE TABLE IF NOT EXISTS reply_permits (tenant VARCHAR(48) NOT NULL, method VARCHAR(64) NOT NULL, query_id VARCHAR(256) NOT NULL, chat_id BIGINT NOT NULL, user_id BIGINT NOT NULL, expires_at BIGINT NOT NULL, PRIMARY KEY (tenant,method,query_id));

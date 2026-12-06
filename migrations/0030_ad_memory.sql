@@ -1,0 +1,2 @@
+CREATE TABLE ad_memory (tenant VARCHAR(48) NOT NULL, pattern VARCHAR(200) NOT NULL, kind VARCHAR(8) NOT NULL, reason TEXT NOT NULL, source VARCHAR(16) NOT NULL, hits BIGINT NOT NULL DEFAULT 0, created_at BIGINT NOT NULL, PRIMARY KEY (tenant,pattern));
+CREATE TABLE ad_memory_exempt (tenant VARCHAR(48) NOT NULL, pattern VARCHAR(400) NOT NULL, created_at BIGINT NOT NULL, PRIMARY KEY (tenant,pattern));

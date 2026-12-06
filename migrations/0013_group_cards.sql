@@ -1,0 +1,2 @@
+CREATE TABLE card_tiers (tenant VARCHAR(48) NOT NULL,tier_key VARCHAR(24) NOT NULL,name VARCHAR(40) NOT NULL,color VARCHAR(7) NOT NULL,verified BIGINT NOT NULL DEFAULT 0,sort_order BIGINT NOT NULL DEFAULT 0,PRIMARY KEY (tenant,tier_key));
+CREATE TABLE card_members (tenant VARCHAR(48) NOT NULL,user_id BIGINT NOT NULL,tier_key VARCHAR(24) NOT NULL,updated_at BIGINT NOT NULL,PRIMARY KEY (tenant,user_id));

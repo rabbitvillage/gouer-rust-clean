@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="referrer" content="no-referrer">
+<title>{{TITLE}}</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    background: var(--tg-theme-bg-color, #ffffff);
+    color: var(--tg-theme-text-color, #1f2328);
+  }
+  main { width: 100%; max-width: 360px; padding: 24px 16px; text-align: center; }
+  h1 { font-size: 20px; margin: 0 0 12px; }
+  #hint { color: var(--tg-theme-hint-color, #6e7781); margin: 0 0 28px; font-size: 15px; line-height: 1.5; }
+  #hold {
+    position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 56px;
+    border: 0;
+    border-radius: 12px;
+    font: inherit;
+    font-size: 17px;
+    font-weight: 600;
+    background: var(--tg-theme-button-color, #2481cc);
+    color: var(--tg-theme-button-text-color, #ffffff);
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+  #fill { position: absolute; top: 0; bottom: 0; left: 0; width: 0; background: rgba(255, 255, 255, 0.3); }
+  #label { position: relative; }
+  #hold:disabled { opacity: 0.6; }
+  #result { min-height: 1.5em; margin: 20px 0 0; font-size: 16px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">{{TITLE}}</h1>
+  <p id="hint"></p>
+  <button id="hold" type="button"><span id="fill"></span><span id="label"></span></button>
+  <p id="result" role="status" aria-live="polite"></p>
+</main>
+<script type="application/json" id="data">{{DATA}}</script>
+<script src="verify.js"></script>
+</body>
+</html>

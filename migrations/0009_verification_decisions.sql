@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS verification_decisions (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, user_id BIGINT NOT NULL, visit VARCHAR(64) NOT NULL, permitted BIGINT NOT NULL, source VARCHAR(40) NOT NULL, decided_at BIGINT NOT NULL, PRIMARY KEY (tenant,chat_id,user_id,visit));

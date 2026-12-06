@@ -1,0 +1,10 @@
+Use $imagegen (built-in image_gen tool) to generate ONE image and save it to ./blackgold-horizon.png in the current directory. Do not write any other files. Do not ask questions.
+
+Image spec:
+- Exactly 1280x650 pixels (landscape), PNG, opaque.
+- Purpose: an original, premium black-and-gold background for a Telegram "member profile card". A program draws all text, icons, an avatar and panels on top, so the image must contain NO text, NO letters, NO numbers, NO logos, NO people, NO UI elements, NO circles meant for avatars.
+- Look: cinematic deep-space black. On the right side, the dark limb of a huge planet seen from orbit: a large arc whose curve enters around the top edge at x≈700 and sweeps down to leave the right edge around y≈560; the planet surface is almost black with very subtle texture. Along the arc, a thin, warm golden rim light (sunrise over the horizon), brightest near the top-right around (960,120), fading along the curve, with a soft golden atmospheric glow bleeding outward. A few faint thin concentric orbital lines follow the arc. Sparse tiny warm stars and a couple of small four-point sparkles in the dark sky; a very faint golden haze near the bottom centre. A thin warm-gold hairline border inset about 16px from the edges, with rounded corners of radius about 28px. Elegant, restrained, expensive; black must dominate (at least 75% of the canvas dark).
+- Safe zones that must stay dark and low-contrast (no bright rim light, no stars brighter than faint) because text goes there: rectangle x 70-940, y 60-300; rectangle x 90-1190, y 300-600. The bright rim light may pass behind the region x 960-1190, y 150-240 but only as a soft glow, not a sharp line.
+- Must be an original composition; do not imitate any specific existing app or card design.
+- No watermark, no seams, no visible repetition.
+After saving, print the absolute path of the saved file.

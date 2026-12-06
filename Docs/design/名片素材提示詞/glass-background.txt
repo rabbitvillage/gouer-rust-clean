@@ -1,0 +1,9 @@
+Use $imagegen (built-in image_gen tool) to generate ONE image and save it to ./glass-background.png in the current directory. Do not write any other files. Do not ask questions; pick sensible defaults.
+
+Image spec:
+- Exactly 1040x544 pixels (landscape), PNG, opaque, no transparency.
+- Purpose: background artwork for a Telegram member-card ("frosted glass" style). Text and an avatar will be drawn on top by a program, so the image must contain NO text, NO letters, NO numbers, NO logos, NO people, NO faces.
+- Look: dark slate blue-purple gradient, soft bokeh light blobs (one warm gold glow near the upper-left, one violet glow near the lower-right), a subtle frosted-glass rounded panel spanning roughly x 40-1000, y 56-484 with a faint 1px light border and gentle inner highlight. Elegant, premium, calm, low noise.
+- Safe zones that must stay dark and low-contrast (brightness under 35%), because white and gold text goes there: a circle centered at (190,280) radius 100 (avatar); rectangle x 330-860, y 150-256 (name and handle); rectangle x 330-760, y 386-450 (dates and id); strip x 82-640, y 466-490 (footer). Keep the bokeh glows out of these zones.
+- No visible seams, no vignette darker than the panel, no watermark.
+After saving, print the absolute path of the saved file.

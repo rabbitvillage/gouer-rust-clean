@@ -1,0 +1,1 @@
+CREATE TABLE post_picks (tenant VARCHAR(48) NOT NULL, user_id BIGINT NOT NULL, chat_id BIGINT NOT NULL, posts TEXT NOT NULL, targets TEXT NOT NULL, revision BIGINT NOT NULL DEFAULT 1, updated_at BIGINT NOT NULL, PRIMARY KEY (tenant,user_id));

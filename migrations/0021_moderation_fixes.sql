@@ -1,0 +1,3 @@
+CREATE TABLE warning_events (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, user_id BIGINT NOT NULL, message_id BIGINT NOT NULL, weight BIGINT NOT NULL DEFAULT 1, source VARCHAR(16) NOT NULL DEFAULT '', actor BIGINT NOT NULL DEFAULT 0, created_at BIGINT NOT NULL, PRIMARY KEY (tenant,chat_id,user_id,message_id));
+INSERT INTO warning_events (tenant,chat_id,user_id,message_id,weight,source,actor,created_at) SELECT tenant,chat_id,user_id,0,count,'legacy',0,updated_at FROM warnings WHERE count>0;
+CREATE TABLE appeal_limits (tenant VARCHAR(48) NOT NULL, user_id BIGINT NOT NULL, window_start BIGINT NOT NULL DEFAULT 0, rounds BIGINT NOT NULL DEFAULT 0, next_at BIGINT NOT NULL DEFAULT 0, PRIMARY KEY (tenant,user_id));

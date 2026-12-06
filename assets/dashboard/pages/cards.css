@@ -1,0 +1,165 @@
+/* 網頁後台「E 名片」(1.1 補五十五, 10-21): 呼叫名單、尊貴／普通名單、美術素材與預覽。
+   只用 app.css 的設計系統變數（--surface、--line、--ink、--accent…），深色模式跟著變。 */
+
+/* ---------- the four card pages, one click apart ---------- */
+.cards-subnav {
+  display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--line);
+  overflow-x: auto; scrollbar-width: none;
+}
+.cards-subnav::-webkit-scrollbar { display: none; }
+.cards-subnav-item {
+  display: inline-flex; align-items: center; gap: 8px; flex: 1 0 auto; justify-content: center;
+  height: 36px; padding: 0 14px; border-radius: 9px; font-size: 14px; color: var(--ink-2); white-space: nowrap;
+  transition: background-color 150ms ease, color 150ms ease, transform var(--t-press) var(--ease-out);
+}
+.cards-subnav-item .icon { width: 16px; height: 16px; }
+.cards-subnav-item:active { transform: scale(.97); }
+.cards-subnav-item.is-current { background: var(--surface); color: var(--ink); font-weight: 500; box-shadow: var(--shadow-card); }
+.cards-subnav-item.is-current .icon { color: var(--accent); }
+.cards-subnav-count { font-size: 12px; color: var(--ink-3); }
+@media (hover: hover) and (pointer: fine) {
+  .cards-subnav-item:not(.is-current):hover { color: var(--ink); background: var(--surface-3); }
+}
+
+.cards-notices:empty { display: none; }
+.cards-notices > * + * { margin-top: 10px; }
+.cards-pad { padding: 4px 20px 20px; }
+
+/* ---------- member tables ---------- */
+.cards-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; width: 100%; }
+.cards-toolbar .input-wrap { flex: 1; min-width: 180px; max-width: 320px; }
+.cards-toolbar .spacer { flex: 1; }
+.cards-count { font-size: 13px; color: var(--ink-3); white-space: nowrap; }
+.cards-member { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.cards-member-text { display: flex; flex-direction: column; min-width: 0; }
+.cards-member-text strong { font-weight: 500; color: var(--ink); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 28ch; }
+.cards-member-text span { font-size: 12px; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 28ch; }
+.cards-id { height: 26px; font-size: 13px; }
+.cards-title {
+  display: inline-flex; align-items: center; height: 24px; padding: 0 10px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 500; white-space: nowrap;
+}
+.cards-row-actions { display: inline-flex; gap: 2px; justify-content: flex-end; }
+.cards-row-actions .icon-btn.is-danger { color: var(--danger); }
+@media (hover: hover) and (pointer: fine) {
+  .cards-row-actions .icon-btn.is-danger:hover { background: var(--danger-soft); }
+}
+
+/* ---------- typed lines and their result ---------- */
+.cards-apply-hint { font-size: 13px; margin-right: auto; }
+.cards-result-slot:empty { display: none; }
+.cards-result-slot { margin-top: 12px; }
+.cards-result {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); box-shadow: var(--shadow-card);
+  padding: 16px 20px; animation: cards-in 200ms var(--ease-out);
+}
+.cards-result-summary { margin: 0 0 10px; font-family: var(--serif); font-weight: 500; font-size: 16px; line-height: 24px; color: var(--ink); }
+.cards-report { list-style: none; margin: 0; padding: 0; max-height: 420px; overflow-y: auto; }
+.cards-report-line { display: flex; align-items: flex-start; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.cards-report-line:first-child { border-top: 0; }
+.cards-report-line .pill { flex: none; margin-top: 1px; min-width: 76px; justify-content: center; }
+.cards-report-text { display: flex; flex-direction: column; min-width: 0; font-size: 14px; }
+.cards-report-text strong { font-weight: 500; color: var(--ink); overflow-wrap: anywhere; }
+.cards-report-text span { color: var(--ink-3); font-size: 13px; overflow-wrap: anywhere; }
+.cards-report-line.is-failed .cards-report-text span { color: var(--danger); }
+
+/* ---------- the card preview ---------- */
+.cards-preview { display: flex; flex-direction: column; gap: 10px; }
+.cards-preview-frame {
+  position: relative; width: 100%; border-radius: 12px; overflow: hidden; background: var(--surface-2);
+  border: 1px solid var(--line); display: grid; place-items: center;
+}
+.cards-preview-frame.is-loading .cards-preview-sk { position: absolute; inset: 0; border-radius: 0; }
+.cards-preview-img { display: block; width: 100%; height: 100%; object-fit: contain; animation: cards-in 240ms var(--ease-out); }
+.cards-preview-frame .empty { padding: 20px 16px; }
+.cards-preview-foot { display: flex; align-items: center; gap: 12px; }
+.cards-preview-status { flex: 1; margin: 0; font-size: 13px; line-height: 20px; color: var(--ink-3); }
+.drawer .cards-preview { margin-top: 4px; }
+
+/* ---------- artwork: layouts ---------- */
+.cards-styles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.cards-style {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-height: 76px; padding: 12px 14px; text-align: left;
+  border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); box-shadow: var(--shadow-card);
+  transition: border-color 150ms ease, background-color 150ms ease, transform var(--t-press) var(--ease-out);
+}
+.cards-style:active { transform: scale(.97); }
+.cards-style strong { font-weight: 500; font-size: 15px; }
+.cards-style-uses { display: flex; flex-wrap: wrap; gap: 4px; min-height: 22px; }
+.cards-style.is-current { border-color: var(--accent); background: var(--accent-soft); }
+.cards-style:focus-visible { outline: none; box-shadow: var(--focus); }
+@media (hover: hover) and (pointer: fine) {
+  .cards-style:not(.is-current):hover { border-color: var(--line-strong); }
+}
+.cards-art-body > * + * { margin-top: 16px; }
+
+/* ---------- artwork: background and overlay ---------- */
+.cards-asset {
+  display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: 20px; align-items: start;
+  padding: 16px 20px; border-top: 1px solid var(--line); transition: background-color 150ms ease;
+}
+.card-head + .card-body > .cards-asset:first-child { padding-top: 12px; }
+.card-body > .cards-asset:first-child { border-top: 0; }
+.cards-asset.is-over { background: var(--accent-soft); }
+.cards-asset-thumb {
+  width: 100%; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); background: var(--surface-2);
+  display: grid; place-items: center; font-size: 13px;
+}
+.cards-asset-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cards-asset-thumb.is-overlay {
+  background-color: var(--surface-2);
+  background-image: linear-gradient(45deg, var(--surface-3) 25%, transparent 25%), linear-gradient(-45deg, var(--surface-3) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, var(--surface-3) 75%), linear-gradient(-45deg, transparent 75%, var(--surface-3) 75%);
+  background-size: 16px 16px; background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+.cards-asset-thumb.is-overlay img { object-fit: contain; }
+.cards-asset-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.cards-asset-text strong { font-weight: 500; font-size: 15px; line-height: 22px; }
+.cards-asset-source { font-size: 13px; color: var(--ink-2); }
+.cards-asset-text .field-help { margin-top: 4px; }
+.cards-asset-text .field-error { display: flex; gap: 6px; margin: 6px 0 0; font-size: 13px; color: var(--danger); }
+.cards-asset-text .field-error[hidden] { display: none; }
+.cards-asset-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+
+/* ---------- artwork: the built-in gallery ---------- */
+.cards-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+.cards-tile {
+  display: flex; flex-direction: column; text-align: left; border-radius: 12px; overflow: hidden;
+  border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  transition: border-color 150ms ease, transform var(--t-press) var(--ease-out), box-shadow 150ms ease;
+}
+.cards-tile:active { transform: scale(.98); }
+.cards-tile:focus-visible { outline: none; box-shadow: var(--focus); }
+.cards-tile.is-current { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); cursor: default; }
+.cards-tile-img { display: block; aspect-ratio: 1280 / 650; background: var(--surface-2); overflow: hidden; }
+.cards-tile-img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.cards-tile-text { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; padding: 10px 12px; min-width: 0; }
+.cards-tile-n {
+  display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 6px; flex: none;
+  background: var(--surface-2); color: var(--ink-2); font-size: 12px; font-weight: 500;
+}
+/* The name keeps room for a few words; 使用中 moves under it when the tile is narrow. */
+.cards-tile-name { flex: 1 1 6em; min-width: 0; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* A shared upload its viewer may delete: the tile with a delete button on the picture's corner. */
+.cards-tile-wrap { position: relative; display: flex; flex-direction: column; }
+.cards-tile-wrap > .cards-tile { flex: 1; }
+.cards-tile-del { position: absolute; top: 6px; right: 6px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-pop); }
+@media (hover: hover) and (pointer: fine) {
+  .cards-tile:not(.is-current):hover { border-color: var(--line-strong); box-shadow: var(--shadow-pop); }
+}
+
+@keyframes cards-in { from { opacity: 0; transform: translateY(2px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .cards-result, .cards-preview-img { animation: none; }
+  .cards-subnav-item, .cards-style, .cards-tile { transition: none; }
+}
+
+/* ---------- phones ---------- */
+@media (max-width: 720px) {
+  .cards-styles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cards-asset { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .cards-gallery { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+  .cards-pad { padding: 4px 16px 16px; }
+  .cards-member-text strong, .cards-member-text span { max-width: 18ch; }
+  .cards-subnav-item { padding: 0 10px; }
+}

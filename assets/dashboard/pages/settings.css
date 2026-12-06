@@ -1,0 +1,46 @@
+/* 網頁後台「設定頁」樣式 (1.1 補五十五): what the generic settings pages add to app.css. */
+.settings { min-width: 0; }
+.settings > * + * { margin-top: 16px; }
+.settings > .callout + .card { margin-top: 16px; }
+
+/* Rows that appear when a switch above them turns on fade in. */
+.link-row[data-entering], .row-callout[data-entering] { opacity: 1; transition: opacity 200ms var(--ease-out); }
+@starting-style {
+  .link-row[data-entering], .row-callout[data-entering] { opacity: 0; }
+}
+
+/* A field locked by another (驗證位置 under 智慧/WebApp) reads as quiet, not broken. */
+.field.is-disabled .field-help { color: var(--warn); }
+
+/* Rich and long controls take the whole row; their save bar sits under them. */
+.field.is-wide .field-actions { padding-top: 4px; }
+.field .field-actions .btn { min-width: 72px; }
+
+/* The radio cards under a wide label. */
+.field.is-wide .radio-cards { margin-top: 2px; }
+
+@media (max-width: 560px) {
+  .field .field-actions { justify-content: stretch; }
+  .field .field-actions .btn { flex: 1; height: 38px; }
+}
+
+/* 自動刪除's media kinds: chips pressed when the kind is covered, on their own line. */
+.field.is-wide .chips.kinds { justify-content: flex-start; margin-top: 2px; }
+.chips.kinds[aria-busy="true"] .chip { opacity: .6; }
+
+/* What the bot knows right now (the flood queue, today's counts, the group's
+   state): quiet figures, not controls. */
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; }
+.fact {
+  min-width: 96px; padding: 8px 12px; border-radius: var(--r-sm);
+  background: var(--surface-2); border: 1px solid var(--line);
+}
+.fact dt { margin: 0; font-size: 12px; line-height: 16px; letter-spacing: .02em; color: var(--ink-3); }
+.fact dd { margin: 2px 0 0; font-size: 17px; line-height: 24px; font-weight: 500; color: var(--ink); font-variant-numeric: tabular-nums; }
+.fact.is-on dd { color: var(--ok); }
+.fact.is-text { flex: 1 1 100%; }
+.fact.is-text dd { font-size: 14px; line-height: 22px; font-weight: 400; color: var(--ink-2); white-space: pre-line; }
+.field.is-empty { display: none; }
+
+/* An action's answer (重新查驗群組權限) under its row. */
+.field > .action-answer { grid-column: 1 / -1; }

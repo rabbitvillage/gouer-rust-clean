@@ -1,0 +1,8316 @@
+{
+ "version": 1,
+ "nav": {
+  "group": [
+   {
+    "key": "cat_overview",
+    "title": {
+     "zh-TW": "總覽",
+     "zh-CN": "总览",
+     "en": "Overview"
+    },
+    "items": [
+     {
+      "page": "overview",
+      "icon": "gauge",
+      "module": "core",
+      "title": {
+       "zh-TW": "數據看板",
+       "zh-CN": "数据看板",
+       "en": "Dashboard"
+      },
+      "status": null
+     }
+    ]
+   },
+   {
+    "key": "cat_join",
+    "title": {
+     "zh-TW": "入群管理",
+     "zh-CN": "入群管理",
+     "en": "Joining"
+    },
+    "items": [
+     {
+      "page": "verification",
+      "icon": "shield-check",
+      "module": "settings",
+      "title": {
+       "zh-TW": "入群驗證",
+       "zh-CN": "入群验证",
+       "en": "Verification"
+      },
+      "status": "verification"
+     },
+     {
+      "page": "welcome",
+      "icon": "smile",
+      "module": "settings",
+      "title": {
+       "zh-TW": "歡迎訊息",
+       "zh-CN": "欢迎消息",
+       "en": "Welcome message"
+      },
+      "status": "welcome"
+     },
+     {
+      "page": "quickleave",
+      "icon": "user-minus",
+      "module": "settings",
+      "title": {
+       "zh-TW": "閃退屏蔽",
+       "zh-CN": "闪退屏蔽",
+       "en": "Quick-leave ban"
+      },
+      "status": "quickleave"
+     },
+     {
+      "page": "floodgate",
+      "icon": "waves",
+      "module": "settings",
+      "title": {
+       "zh-TW": "防洪排隊",
+       "zh-CN": "防洪排队",
+       "en": "Flood queue"
+      },
+      "status": null
+     },
+     {
+      "page": "invite",
+      "icon": "link",
+      "module": "settings",
+      "title": {
+       "zh-TW": "邀請連結",
+       "zh-CN": "邀请链接",
+       "en": "Invite links"
+      },
+      "status": "invite"
+     }
+    ]
+   },
+   {
+    "key": "cat_protect",
+    "title": {
+     "zh-TW": "防護與審核",
+     "zh-CN": "防护与审核",
+     "en": "Protection & review"
+    },
+    "items": [
+     {
+      "page": "spam",
+      "icon": "shield",
+      "module": "settings",
+      "title": {
+       "zh-TW": "反垃圾與刷屏",
+       "zh-CN": "反垃圾与刷屏",
+       "en": "Spam & flooding"
+      },
+      "status": "spam"
+     },
+     {
+      "page": "words",
+      "icon": "filter",
+      "module": "settings",
+      "title": {
+       "zh-TW": "違禁詞",
+       "zh-CN": "违禁词",
+       "en": "Banned words"
+      },
+      "status": "words"
+     },
+     {
+      "page": "speak",
+      "icon": "message-check",
+      "module": "settings",
+      "title": {
+       "zh-TW": "發言資格",
+       "zh-CN": "发言资格",
+       "en": "Who may speak"
+      },
+      "status": "speak"
+     },
+     {
+      "page": "nsfw",
+      "icon": "eye-off",
+      "module": "settings",
+      "title": {
+       "zh-TW": "色情檢測",
+       "zh-CN": "色情检测",
+       "en": "NSFW check"
+      },
+      "status": "nsfw"
+     },
+     {
+      "page": "ai",
+      "icon": "sparkles",
+      "module": "settings",
+      "title": {
+       "zh-TW": "AI 審核",
+       "zh-CN": "AI 审核",
+       "en": "AI review"
+      },
+      "status": "ai"
+     }
+    ]
+   },
+   {
+    "key": "cat_messages",
+    "title": {
+     "zh-TW": "訊息與自動化",
+     "zh-CN": "消息与自动化",
+     "en": "Messages & automation"
+    },
+    "items": [
+     {
+      "page": "keywords",
+      "icon": "message",
+      "module": "content",
+      "title": {
+       "zh-TW": "關鍵詞回覆",
+       "zh-CN": "关键词回复",
+       "en": "Keyword replies"
+      },
+      "status": "kwreply"
+     },
+     {
+      "page": "announcements",
+      "icon": "clock",
+      "module": "content",
+      "title": {
+       "zh-TW": "定時訊息",
+       "zh-CN": "定时消息",
+       "en": "Scheduled messages"
+      },
+      "status": null
+     },
+     {
+      "page": "night",
+      "icon": "moon",
+      "module": "settings",
+      "title": {
+       "zh-TW": "夜間禁言",
+       "zh-CN": "夜间禁言",
+       "en": "Night mode"
+      },
+      "status": "night"
+     },
+     {
+      "page": "toggle",
+      "icon": "toggle",
+      "module": "settings",
+      "title": {
+       "zh-TW": "關鍵字開關群",
+       "zh-CN": "关键字开关群",
+       "en": "Open & close by keyword"
+      },
+      "status": "toggle"
+     },
+     {
+      "page": "delete",
+      "icon": "eraser",
+      "module": "settings",
+      "title": {
+       "zh-TW": "自動刪除",
+       "zh-CN": "自动删除",
+       "en": "Auto-delete"
+      },
+      "status": null
+     },
+     {
+      "page": "aichat",
+      "icon": "bot",
+      "module": "settings",
+      "title": {
+       "zh-TW": "AI 助手",
+       "zh-CN": "AI 助手",
+       "en": "AI assistant"
+      },
+      "status": "aichat"
+     },
+     {
+      "page": "query",
+      "icon": "search",
+      "module": "settings",
+      "title": {
+       "zh-TW": "查詢功能",
+       "zh-CN": "查询功能",
+       "en": "Lookups"
+      },
+      "status": null
+     }
+    ]
+   },
+   {
+    "key": "cat_engage",
+    "title": {
+     "zh-TW": "互動活動",
+     "zh-CN": "互动活动",
+     "en": "Engagement"
+    },
+    "items": [
+     {
+      "page": "points",
+      "icon": "coins",
+      "module": "settings",
+      "title": {
+       "zh-TW": "積分與簽到",
+       "zh-CN": "积分与签到",
+       "en": "Points & check-in"
+      },
+      "status": "points"
+     },
+     {
+      "page": "lottery",
+      "icon": "gift",
+      "module": "content",
+      "title": {
+       "zh-TW": "抽獎",
+       "zh-CN": "抽奖",
+       "en": "Lottery"
+      },
+      "status": null
+     },
+     {
+      "page": "card",
+      "icon": "id-card",
+      "module": "settings",
+      "title": {
+       "zh-TW": "群名片",
+       "zh-CN": "群名片",
+       "en": "Name cards"
+      },
+      "status": "card"
+     },
+     {
+      "page": "reaction",
+      "icon": "flask",
+      "module": "engage",
+      "title": {
+       "zh-TW": "反應測試",
+       "zh-CN": "反应测试",
+       "en": "Reaction test"
+      },
+      "status": null
+     }
+    ]
+   },
+   {
+    "key": "cat_members",
+    "title": {
+     "zh-TW": "成員與紀錄",
+     "zh-CN": "成员与记录",
+     "en": "Members & records"
+    },
+    "items": [
+     {
+      "page": "members",
+      "icon": "users",
+      "module": "members",
+      "title": {
+       "zh-TW": "成員",
+       "zh-CN": "成员",
+       "en": "Members"
+      },
+      "status": null
+     },
+     {
+      "page": "modlog",
+      "icon": "list",
+      "module": "members",
+      "title": {
+       "zh-TW": "處置紀錄",
+       "zh-CN": "处置记录",
+       "en": "Moderation log"
+      },
+      "status": null
+     },
+     {
+      "page": "warnings",
+      "icon": "warning",
+      "module": "members",
+      "title": {
+       "zh-TW": "警告紀錄",
+       "zh-CN": "警告记录",
+       "en": "Warnings"
+      },
+      "status": null
+     },
+     {
+      "page": "memberwatch",
+      "icon": "eye",
+      "module": "settings",
+      "title": {
+       "zh-TW": "群組&成員監聽",
+       "zh-CN": "群组&成员监听",
+       "en": "Group & member watch"
+      },
+      "status": null
+     },
+     {
+      "page": "stats",
+      "icon": "chart",
+      "module": "engage",
+      "title": {
+       "zh-TW": "統計",
+       "zh-CN": "统计",
+       "en": "Statistics"
+      },
+      "status": null
+     }
+    ]
+   },
+   {
+    "key": "cat_admin",
+    "title": {
+     "zh-TW": "群組設定",
+     "zh-CN": "群组设置",
+     "en": "Group settings"
+    },
+    "items": [
+     {
+      "page": "access",
+      "icon": "key",
+      "module": "admin",
+      "title": {
+       "zh-TW": "控制權限",
+       "zh-CN": "控制权限",
+       "en": "Access control"
+      },
+      "status": null
+     },
+     {
+      "page": "commands",
+      "icon": "terminal",
+      "module": "admin",
+      "title": {
+       "zh-TW": "群組指令",
+       "zh-CN": "群组指令",
+       "en": "Group commands"
+      },
+      "status": null
+     },
+     {
+      "page": "import",
+      "icon": "import",
+      "module": "admin",
+      "title": {
+       "zh-TW": "導入配置",
+       "zh-CN": "导入配置",
+       "en": "Import settings"
+      },
+      "status": null
+     },
+     {
+      "page": "tags",
+      "icon": "tag",
+      "module": "admin",
+      "title": {
+       "zh-TW": "群組標籤",
+       "zh-CN": "群组标签",
+       "en": "Group tags"
+      },
+      "status": null
+     },
+     {
+      "page": "info",
+      "icon": "info",
+      "module": "admin",
+      "title": {
+       "zh-TW": "群組資訊",
+       "zh-CN": "群组信息",
+       "en": "Group info"
+      },
+      "status": null
+     }
+    ]
+   }
+  ],
+  "channel": [
+   {
+    "key": "cat_overview",
+    "title": {
+     "zh-TW": "總覽",
+     "zh-CN": "总览",
+     "en": "Overview"
+    },
+    "items": [
+     {
+      "page": "overview",
+      "icon": "gauge",
+      "module": "core",
+      "title": {
+       "zh-TW": "數據看板",
+       "zh-CN": "数据看板",
+       "en": "Dashboard"
+      },
+      "status": null
+     }
+    ]
+   },
+   {
+    "key": "cat_messages",
+    "title": {
+     "zh-TW": "訊息與自動化",
+     "zh-CN": "消息与自动化",
+     "en": "Messages & automation"
+    },
+    "items": [
+     {
+      "page": "keywords",
+      "icon": "message",
+      "module": "content",
+      "title": {
+       "zh-TW": "關鍵詞回覆",
+       "zh-CN": "关键词回复",
+       "en": "Keyword replies"
+      },
+      "status": "kwreply"
+     },
+     {
+      "page": "announcements",
+      "icon": "clock",
+      "module": "content",
+      "title": {
+       "zh-TW": "定時訊息",
+       "zh-CN": "定时消息",
+       "en": "Scheduled messages"
+      },
+      "status": null
+     },
+     {
+      "page": "autobutton",
+      "icon": "buttons",
+      "module": "settings",
+      "title": {
+       "zh-TW": "頻道自動按鈕",
+       "zh-CN": "频道自动按钮",
+       "en": "Auto buttons"
+      },
+      "status": "autobutton"
+     },
+     {
+      "page": "delete",
+      "icon": "eraser",
+      "module": "settings",
+      "title": {
+       "zh-TW": "自動刪除",
+       "zh-CN": "自动删除",
+       "en": "Auto-delete"
+      },
+      "status": null
+     }
+    ]
+   },
+   {
+    "key": "cat_admin",
+    "title": {
+     "zh-TW": "頻道設定",
+     "zh-CN": "频道设置",
+     "en": "Channel settings"
+    },
+    "items": [
+     {
+      "page": "access",
+      "icon": "key",
+      "module": "admin",
+      "title": {
+       "zh-TW": "控制權限",
+       "zh-CN": "控制权限",
+       "en": "Access control"
+      },
+      "status": null
+     },
+     {
+      "page": "info",
+      "icon": "info",
+      "module": "admin",
+      "title": {
+       "zh-TW": "頻道資訊",
+       "zh-CN": "频道信息",
+       "en": "Channel info"
+      },
+      "status": null
+     }
+    ]
+   }
+  ],
+  "account": [
+   {
+    "page": "groups",
+    "icon": "grid",
+    "module": "core",
+    "needs": null,
+    "title": {
+     "zh-TW": "我的群組",
+     "zh-CN": "我的群组",
+     "en": "My groups"
+    }
+   },
+   {
+    "page": "ai-service",
+    "icon": "sparkles",
+    "module": "private",
+    "needs": "ai",
+    "title": {
+     "zh-TW": "AI 服務",
+     "zh-CN": "AI 服务",
+     "en": "AI service"
+    }
+   },
+   {
+    "page": "memory",
+    "icon": "brain",
+    "module": "private",
+    "needs": "ai",
+    "title": {
+     "zh-TW": "AI 記憶庫",
+     "zh-CN": "AI 记忆库",
+     "en": "AI memory"
+    }
+   },
+   {
+    "page": "operators",
+    "icon": "user-plus",
+    "module": "private",
+    "needs": "owner",
+    "title": {
+     "zh-TW": "授權名單",
+     "zh-CN": "授权名单",
+     "en": "Authorized list"
+    }
+   },
+   {
+    "page": "standing",
+    "icon": "crown",
+    "module": "private",
+    "needs": "owner",
+    "title": {
+     "zh-TW": "業主與權限",
+     "zh-CN": "业主与权限",
+     "en": "Owners & permissions"
+    }
+   },
+   {
+    "page": "broadcast",
+    "icon": "megaphone",
+    "module": "private",
+    "needs": "owner",
+    "title": {
+     "zh-TW": "廣播",
+     "zh-CN": "广播",
+     "en": "Broadcast"
+    }
+   },
+   {
+    "page": "styles",
+    "icon": "palette",
+    "module": "private",
+    "needs": "owner",
+    "title": {
+     "zh-TW": "按鈕顏色",
+     "zh-CN": "按钮颜色",
+     "en": "Button colors"
+    }
+   },
+   {
+    "page": "materials",
+    "icon": "folder",
+    "module": "content",
+    "needs": null,
+    "title": {
+     "zh-TW": "我的素材",
+     "zh-CN": "我的素材",
+     "en": "My materials"
+    }
+   },
+   {
+    "page": "my-tags",
+    "icon": "tag",
+    "module": "private",
+    "needs": null,
+    "title": {
+     "zh-TW": "我的標籤",
+     "zh-CN": "我的标签",
+     "en": "My tags"
+    }
+   }
+  ]
+ },
+ "routes": {
+  "prefs": {
+   "module": "private",
+   "title": {
+    "zh-TW": "語言與時區",
+    "zh-CN": "语言与时区",
+    "en": "Language & time zone"
+   }
+  },
+  "points-ledger": {
+   "module": "engage",
+   "title": {
+    "zh-TW": "積分管理",
+    "zh-CN": "积分管理",
+    "en": "Points ledger"
+   }
+  },
+  "invite-links": {
+   "module": "engage",
+   "title": {
+    "zh-TW": "邀請連結名單",
+    "zh-CN": "邀请链接名单",
+    "en": "Invite link list"
+   }
+  },
+  "card-callers": {
+   "module": "cards",
+   "title": {
+    "zh-TW": "名片呼叫名單",
+    "zh-CN": "名片呼叫名单",
+    "en": "Card callers"
+   }
+  },
+  "card-vip": {
+   "module": "cards",
+   "title": {
+    "zh-TW": "尊貴用戶",
+    "zh-CN": "尊贵用户",
+    "en": "VIP members"
+   }
+  },
+  "card-regular": {
+   "module": "cards",
+   "title": {
+    "zh-TW": "普通用戶",
+    "zh-CN": "普通用户",
+    "en": "Regular members"
+   }
+  },
+  "card-art": {
+   "module": "cards",
+   "title": {
+    "zh-TW": "名片美術素材",
+    "zh-CN": "名片美术素材",
+    "en": "Card artwork"
+   }
+  },
+  "whitelist": {
+   "module": "admin",
+   "title": {
+    "zh-TW": "白名單",
+    "zh-CN": "白名单",
+    "en": "Whitelist"
+   }
+  },
+  "moderators": {
+   "module": "admin",
+   "title": {
+    "zh-TW": "處置權限名單",
+    "zh-CN": "处置权限名单",
+    "en": "Moderator list"
+   }
+  },
+  "clone": {
+   "module": "private",
+   "title": {
+    "zh-TW": "克隆機器人",
+    "zh-CN": "克隆机器人",
+    "en": "Clone bot"
+   }
+  },
+  "trc20": {
+   "module": "private",
+   "title": {
+    "zh-TW": "付費克隆收款",
+    "zh-CN": "付费克隆收款",
+    "en": "Paid cloning"
+   }
+  },
+  "ads": {
+   "module": "private",
+   "title": {
+    "zh-TW": "廣告管理",
+    "zh-CN": "广告管理",
+    "en": "Advertising"
+   }
+  }
+ },
+ "pages": {
+  "spam": {
+   "kind": "settings",
+   "toggle": {
+    "module": "spam",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "攔截廣告、轉發、連結和洗版，並照設定處罰發訊息的人；媒體清理、連結封鎖、白名單與回覆式處置也在這一頁。",
+    "zh-CN": "拦截广告、转发、链接和刷屏，并照设置处罚发消息的人；媒体清理、链接封锁、白名单与回复式处置也在这一页。",
+    "en": "Blocks ads, forwards, links and flooding and punishes the senders as set; media cleanup, link lockdown, the whitelist and reply moderation are on this page too."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「刪除訊息」權限：反垃圾、媒體與連結清理、連結封鎖都開不了；已經開啟的反垃圾，改任何設定都會被拒絕。",
+         "zh-CN": "机器人没有「删除消息」权限：反垃圾、媒体与链接清理、链接封锁都开不了；已经开启的反垃圾，改任何设置都会被拒绝。",
+         "en": "The bot cannot delete messages: anti-spam, cleanup and link lockdown cannot be turned on, and while anti-spam is on none of its settings can be changed."
+        }
+       },
+       "show_if": {
+        "rights": "delete",
+        "equals": false
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限：處置只能選「僅刪除」，表情回應上限與回覆式處置也開不了。",
+         "zh-CN": "机器人没有「限制成员」权限：处置只能选「仅删除」，表情回应上限与回复式处置也开不了。",
+         "en": "The bot cannot restrict members: the penalty can only be Delete only, and neither the reaction limit nor reply moderation can be turned on."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "攔截項目",
+      "zh-CN": "拦截项目",
+      "en": "What is blocked"
+     },
+     "description": {
+      "zh-TW": "反垃圾開啟時，勾選的訊息會被刪除，發訊息的人照下面的「懲罰」處置。",
+      "zh-CN": "反垃圾开启时，勾选的消息会被删除，发消息的人照下面的「惩罚」处置。",
+      "en": "While anti-spam is on, ticked messages are deleted and their senders punished as set under Penalty."
+     },
+     "rows": [
+      {
+       "module": "spam",
+       "field": "channels",
+       "label": {
+        "zh-TW": "屏蔽頻道馬甲",
+        "zh-CN": "屏蔽频道马甲",
+        "en": "Block channel personas"
+       },
+       "help": {
+        "zh-TW": "用頻道身分在群裡發的訊息。",
+        "zh-CN": "用频道身份在群里发的消息。",
+        "en": "Messages sent in a channel's name."
+       }
+      },
+      {
+       "module": "spam",
+       "field": "forwards",
+       "label": {
+        "zh-TW": "屏蔽轉發",
+        "zh-CN": "屏蔽转发",
+        "en": "Block forwards"
+       }
+      },
+      {
+       "module": "spam",
+       "field": "external_replies",
+       "label": {
+        "zh-TW": "屏蔽外部引用",
+        "zh-CN": "屏蔽外部引用",
+        "en": "Block external quotes"
+       },
+       "help": {
+        "zh-TW": "引用其他群組或頻道訊息的回覆。",
+        "zh-CN": "引用其他群组或频道消息的回复。",
+        "en": "Replies quoting another chat's message."
+       }
+      },
+      {
+       "module": "spam",
+       "field": "links",
+       "label": {
+        "zh-TW": "屏蔽連結",
+        "zh-CN": "屏蔽链接",
+        "en": "Block links"
+       }
+      },
+      {
+       "module": "spam",
+       "field": "allowed_domains",
+       "label": {
+        "zh-TW": "允許的網域",
+        "zh-CN": "允许的域名",
+        "en": "Allowed domains"
+       },
+       "help": {
+        "zh-TW": "這些網域的連結照常放行；每行一個，例如 example.com。",
+        "zh-CN": "这些域名的链接照常放行；每行一个，例如 example.com。",
+        "en": "Links to these domains pass; one per line, e.g. example.com."
+       },
+       "placeholder": {
+        "zh-TW": "example.com",
+        "zh-CN": "example.com",
+        "en": "example.com"
+       },
+       "show_if": {
+        "module": "spam",
+        "field": "links",
+        "equals": true
+       }
+      },
+      {
+       "module": "spam",
+       "field": "admin_links",
+       "label": {
+        "zh-TW": "屏蔽連結對管理員也適用",
+        "zh-CN": "屏蔽链接对管理员也适用",
+        "en": "Block admins' links too"
+       },
+       "help": {
+        "zh-TW": "管理員的連結只刪除、不處罰。",
+        "zh-CN": "管理员的链接只删除、不处罚。",
+        "en": "An admin's link is removed, never punished."
+       },
+       "show_if": {
+        "module": "spam",
+        "field": "links",
+        "equals": true
+       }
+      },
+      {
+       "module": "spam",
+       "field": "bots",
+       "label": {
+        "zh-TW": "屏蔽訪客 Bot",
+        "zh-CN": "屏蔽访客 Bot",
+        "en": "Block visiting bots"
+       },
+       "help": {
+        "zh-TW": "其他機器人在群裡發的訊息。",
+        "zh-CN": "其他机器人在群里发的消息。",
+        "en": "Messages from other bots."
+       }
+      },
+      {
+       "module": "spam",
+       "field": "executables",
+       "label": {
+        "zh-TW": "屏蔽執行檔",
+        "zh-CN": "屏蔽可执行文件",
+        "en": "Block executables"
+       },
+       "help": {
+        "zh-TW": "檔名是 .exe、.apk、.bat、.sh 等可執行檔的檔案。",
+        "zh-CN": "文件名是 .exe、.apk、.bat、.sh 等可执行文件的文件。",
+        "en": "Files named .exe, .apk, .bat, .sh and the like."
+       }
+      },
+      {
+       "module": "spam",
+       "field": "contacts",
+       "label": {
+        "zh-TW": "屏蔽聯絡人名片",
+        "zh-CN": "屏蔽联系人名片",
+        "en": "Block contacts"
+       }
+      },
+      {
+       "module": "spam",
+       "field": "locations",
+       "label": {
+        "zh-TW": "屏蔽位置資訊",
+        "zh-CN": "屏蔽位置信息",
+        "en": "Block locations"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "刷屏",
+      "zh-CN": "刷屏",
+      "en": "Flooding"
+     },
+     "rows": [
+      {
+       "module": "spam",
+       "field": "flood_limit",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "關閉",
+          "zh-CN": "关闭",
+          "en": "Off"
+         }
+        },
+        3,
+        5,
+        10
+       ],
+       "unit": {
+        "zh-TW": "則",
+        "zh-CN": "条",
+        "en": "msgs"
+       },
+       "label": {
+        "zh-TW": "連續訊息上限",
+        "zh-CN": "连续消息上限",
+        "en": "Messages in a row"
+       },
+       "help": {
+        "zh-TW": "同一人在下面的秒數內連續發超過這麼多則就算刷屏，一本相簿算一則；0＝不檢查。",
+        "zh-CN": "同一人在下面的秒数内连续发超过这么多条就算刷屏，一本相册算一条；0＝不检查。",
+        "en": "More than this many from one member within the seconds below is flooding; an album counts as one; 0 = off."
+       }
+      },
+      {
+       "module": "spam",
+       "field": "flood_window",
+       "control": "number",
+       "presets": [
+        10,
+        30,
+        60
+       ],
+       "unit": {
+        "zh-TW": "秒",
+        "zh-CN": "秒",
+        "en": "s"
+       },
+       "label": {
+        "zh-TW": "計算秒數",
+        "zh-CN": "计算秒数",
+        "en": "Within"
+       },
+       "help": {
+        "zh-TW": "1 到 600 秒。",
+        "zh-CN": "1 到 600 秒。",
+        "en": "From 1 to 600 seconds."
+       },
+       "show_if": {
+        "module": "spam",
+        "field": "flood_limit",
+        "not_equals": 0
+       }
+      },
+      {
+       "module": "spam",
+       "field": "mentions_limit",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "關閉",
+          "zh-CN": "关闭",
+          "en": "Off"
+         }
+        },
+        3,
+        5,
+        10
+       ],
+       "unit": {
+        "zh-TW": "人",
+        "zh-CN": "人",
+        "en": "people"
+       },
+       "label": {
+        "zh-TW": "提及人數上限",
+        "zh-CN": "提及人数上限",
+        "en": "Mentions per message"
+       },
+       "help": {
+        "zh-TW": "一則訊息 @ 超過這麼多人就攔截；0＝不檢查。",
+        "zh-CN": "一条消息 @ 超过这么多人就拦截；0＝不检查。",
+        "en": "A message mentioning more people than this is blocked; 0 = off."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "懲罰",
+      "zh-CN": "惩罚",
+      "en": "Penalty"
+     },
+     "description": {
+      "zh-TW": "攔截項目與刷屏的處置。",
+      "zh-CN": "拦截项目与刷屏的处置。",
+      "en": "What happens to the sender of a blocked message."
+     },
+     "rows": [
+      {
+       "module": "spam",
+       "field": "penalty",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "處置方式",
+        "zh-CN": "处置方式",
+        "en": "Penalty"
+       },
+       "options": [
+        {
+         "value": "warn",
+         "label": {
+          "zh-TW": "警告",
+          "zh-CN": "警告",
+          "en": "Warn"
+         }
+        },
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        },
+        {
+         "value": "delete",
+         "label": {
+          "zh-TW": "僅刪除",
+          "zh-CN": "仅删除",
+          "en": "Delete only"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "「踢出」的人之後還能再進群；「踢出＋封禁」的不能。「僅刪除」只刪掉訊息、不處罰。",
+        "zh-CN": "「踢出」的人之后还能再进群；「踢出＋封禁」的不能。「仅删除」只删掉消息、不处罚。",
+        "en": "A kicked member may join again; one kicked and banned may not. Delete only removes the message and punishes nobody."
+       }
+      },
+      {
+       "module": "spam",
+       "field": "warn_limit",
+       "control": "number",
+       "presets": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "警告幾次後處置",
+        "zh-CN": "警告几次后处置",
+        "en": "Warnings before acting"
+       },
+       "help": {
+        "zh-TW": "1 到 20 次。",
+        "zh-CN": "1 到 20 次。",
+        "en": "From 1 to 20."
+       },
+       "show_if": {
+        "module": "spam",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "spam",
+       "field": "warn_action",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "警告達上限後",
+        "zh-CN": "警告达上限后",
+        "en": "After the last warning"
+       },
+       "options": [
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        }
+       ],
+       "show_if": {
+        "module": "spam",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "spam",
+       "field": "mute_seconds",
+       "control": "duration",
+       "presets": [
+        600,
+        3600,
+        86400,
+        604800
+       ],
+       "units": [
+        "m",
+        "h",
+        "d"
+       ],
+       "label": {
+        "zh-TW": "禁言時長",
+        "zh-CN": "禁言时长",
+        "en": "Mute for"
+       },
+       "help": {
+        "zh-TW": "1 分鐘到 365 天。",
+        "zh-CN": "1 分钟到 365 天。",
+        "en": "From a minute to 365 days."
+       },
+       "show_if": {
+        "any": [
+         {
+          "module": "spam",
+          "field": "penalty",
+          "equals": "mute"
+         },
+         {
+          "all": [
+           {
+            "module": "spam",
+            "field": "penalty",
+            "equals": "warn"
+           },
+           {
+            "module": "spam",
+            "field": "warn_action",
+            "equals": "mute"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "媒體與連結清理",
+      "zh-CN": "媒体与链接清理",
+      "en": "Media and link cleanup"
+     },
+     "description": {
+      "zh-TW": "只刪除訊息、不處罰人；白名單可以略過。",
+      "zh-CN": "只删除消息、不处罚人；白名单可以略过。",
+      "en": "Removes messages, punishes nobody; the whitelist may skip it."
+     },
+     "rows": [
+      {
+       "module": "cleanup",
+       "field": "enabled",
+       "label": {
+        "zh-TW": "清理總開關",
+        "zh-CN": "清理总开关",
+        "en": "Cleanup"
+       },
+       "help": {
+        "zh-TW": "關閉時下面的項目保留勾選，但都暫停。",
+        "zh-CN": "关闭时下面的项目保留勾选，但都暂停。",
+        "en": "Off, the items below keep their ticks but rest."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "enabled",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "photos",
+       "label": {
+        "zh-TW": "屏蔽媒體",
+        "zh-CN": "屏蔽媒体",
+        "en": "Remove media"
+       },
+       "help": {
+        "zh-TW": "圖片、影片與 GIF。",
+        "zh-CN": "图片、视频与 GIF。",
+        "en": "Photos, videos and GIFs."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "photos",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "stickers",
+       "label": {
+        "zh-TW": "屏蔽自訂貼圖",
+        "zh-CN": "屏蔽自定义贴纸",
+        "en": "Remove stickers"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "stickers",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "emoji",
+       "label": {
+        "zh-TW": "屏蔽表情",
+        "zh-CN": "屏蔽表情",
+        "en": "Remove emoji"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "emoji",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "links",
+       "label": {
+        "zh-TW": "刪除連結",
+        "zh-CN": "删除链接",
+        "en": "Remove links"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "links",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "hidden_links",
+       "label": {
+        "zh-TW": "刪除內置連結",
+        "zh-CN": "删除内置链接",
+        "en": "Remove hidden links"
+       },
+       "help": {
+        "zh-TW": "藏在文字底下的連結。",
+        "zh-CN": "藏在文字底下的链接。",
+        "en": "Links behind words."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "hidden_links",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "admin_links",
+       "label": {
+        "zh-TW": "管理員的連結也刪除",
+        "zh-CN": "管理员的链接也删除",
+        "en": "Admins' links too"
+       },
+       "help": {
+        "zh-TW": "上面兩項連至管理員的連結也刪。",
+        "zh-CN": "上面两项连管理员的链接也删。",
+        "en": "The two link items above take admins' links too."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "admin_links",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "after",
+       "control": "duration",
+       "presets": [
+        0,
+        15,
+        60,
+        300
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "清理延遲",
+        "zh-CN": "清理延迟",
+        "en": "Remove after"
+       },
+       "zero_label": {
+        "zh-TW": "立刻",
+        "zh-CN": "立刻",
+        "en": "At once"
+       },
+       "help": {
+        "zh-TW": "訊息發出多久後刪除；選「立刻」就馬上刪。",
+        "zh-CN": "消息发出多久后删除；选「立刻」就马上删。",
+        "en": "How long after posting; At once removes at once."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "連結封鎖",
+      "zh-CN": "链接封锁",
+      "en": "Link lockdown"
+     },
+     "description": {
+      "zh-TW": "比「屏蔽連結」更嚴：不看網域、不處罰，只要有連結就刪。",
+      "zh-CN": "比「屏蔽链接」更严：不看域名、不处罚，只要有链接就删。",
+      "en": "Stricter than Block links: any link at all is removed, with no penalty."
+     },
+     "rows": [
+      {
+       "module": "linkblock",
+       "field": "enabled",
+       "label": {
+        "zh-TW": "連結封鎖（全部刪除）",
+        "zh-CN": "链接封锁（全部删除）",
+        "en": "Link lockdown"
+       },
+       "help": {
+        "zh-TW": "所有帶連結的訊息都刪除。",
+        "zh-CN": "所有带链接的消息都删除。",
+        "en": "Every message with a link is removed."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "linkblock",
+          "field": "enabled",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "linkblock",
+       "field": "notice",
+       "label": {
+        "zh-TW": "刪除時在群裡通知",
+        "zh-CN": "删除时在群里通知",
+        "en": "Say so in the group"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "linkblock",
+          "field": "notice",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "linkblock",
+       "field": "mentions",
+       "label": {
+        "zh-TW": "@用戶名也算連結",
+        "zh-CN": "@用户名也算链接",
+        "en": "@username counts as a link"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "linkblock",
+          "field": "mentions",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "linkblock",
+       "field": "admins",
+       "label": {
+        "zh-TW": "管理員也適用",
+        "zh-CN": "管理员也适用",
+        "en": "Admins too"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "linkblock",
+          "field": "admins",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "linkblock",
+       "field": "open_word",
+       "label": {
+        "zh-TW": "開門關鍵字",
+        "zh-CN": "开门关键词",
+        "en": "Open word"
+       },
+       "help": {
+        "zh-TW": "發這個詞後所有連結規則暫停，最長 24 小時；詞後可接時間，例如 30、2h、1d。留空＝停用開門。",
+        "zh-CN": "发这个词后所有链接规则暂停，最长 24 小时；词后可接时间，例如 30、2h、1d。留空＝停用开门。",
+        "en": "After it, no link rule removes links, for 24 hours at most; a time may follow: 30, 2h, 1d. Empty turns the door off."
+       }
+      },
+      {
+       "module": "linkblock",
+       "field": "close_word",
+       "label": {
+        "zh-TW": "關門關鍵字",
+        "zh-CN": "关门关键词",
+        "en": "Close word"
+       },
+       "help": {
+        "zh-TW": "提早結束開門；可以留空。",
+        "zh-CN": "提早结束开门；可以留空。",
+        "en": "Ends the opening early; may be empty."
+       }
+      },
+      {
+       "module": "linkblock",
+       "field": "open_minutes",
+       "control": "number",
+       "presets": [
+        5,
+        10,
+        30,
+        60
+       ],
+       "unit": {
+        "zh-TW": "分鐘",
+        "zh-CN": "分钟",
+        "en": "min"
+       },
+       "label": {
+        "zh-TW": "預設開門分鐘",
+        "zh-CN": "默认开门分钟",
+        "en": "Default opening"
+       },
+       "help": {
+        "zh-TW": "開門關鍵字沒接時間時開多久；1 到 1440 分鐘。",
+        "zh-CN": "开门关键词没接时间时开多久；1 到 1440 分钟。",
+        "en": "How long when the open word has no time; 1 to 1440 minutes."
+       }
+      },
+      {
+       "module": "linkblock",
+       "field": "door_who",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "誰能開門",
+        "zh-CN": "谁能开门",
+        "en": "Who opens"
+       },
+       "options": [
+        {
+         "value": "owner",
+         "label": {
+          "zh-TW": "僅群主",
+          "zh-CN": "仅群主",
+          "en": "The owner"
+         }
+        },
+        {
+         "value": "control",
+         "label": {
+          "zh-TW": "群主與授權名單",
+          "zh-CN": "群主与授权名单",
+          "en": "Owner and authorized"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "表情回應上限",
+      "zh-CN": "表情回应上限",
+      "en": "Reaction limit"
+     },
+     "description": {
+      "zh-TW": "成員一天內按表情回應超過上限後，每再按一次就處罰一次；管理員與白名單不計。",
+      "zh-CN": "成员一天内按表情回应超过上限后，每再按一次就处罚一次；管理员与白名单不计。",
+      "en": "Past the day's limit, each further reaction is punished; admins and the whitelist are not counted."
+     },
+     "rows": [
+      {
+       "module": "reactlimit",
+       "field": "enabled",
+       "label": {
+        "zh-TW": "限制表情回應",
+        "zh-CN": "限制表情回应",
+        "en": "Limit reactions"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "restrict",
+          "equals": false
+         },
+         {
+          "module": "reactlimit",
+          "field": "enabled",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「限制成員」權限，開不了這一項。",
+         "zh-CN": "机器人没有「限制成员」权限，开不了这一项。",
+         "en": "The bot cannot restrict members, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "reactlimit",
+       "field": "daily_limit",
+       "control": "number",
+       "presets": [
+        10,
+        20,
+        50
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "每人每日上限",
+        "zh-CN": "每人每日上限",
+        "en": "A day per member"
+       },
+       "help": {
+        "zh-TW": "1 到 1000 次；每天 0 點重新計算。",
+        "zh-CN": "1 到 1000 次；每天 0 点重新计算。",
+        "en": "From 1 to 1000; counted afresh at midnight."
+       },
+       "show_if": {
+        "module": "reactlimit",
+        "field": "enabled",
+        "equals": true
+       }
+      },
+      {
+       "facts": {
+        "module": "reactlimit",
+        "items": [
+         {
+          "label": {
+           "zh-TW": "今日計數人數",
+           "zh-CN": "今日计数人数",
+           "en": "Counted today"
+          },
+          "path": "today.members"
+         },
+         {
+          "label": {
+           "zh-TW": "最多一人",
+           "zh-CN": "最多一人",
+           "en": "The most"
+          },
+          "path": "today.most"
+         },
+         {
+          "label": {
+           "zh-TW": "超過上限",
+           "zh-CN": "超过上限",
+           "en": "Past the limit"
+          },
+          "path": "today.over"
+         }
+        ]
+       },
+       "show_if": {
+        "module": "reactlimit",
+        "field": "enabled",
+        "equals": true
+       }
+      },
+      {
+       "module": "reactlimit",
+       "field": "penalty",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "處置方式",
+        "zh-CN": "处置方式",
+        "en": "Penalty"
+       },
+       "options": [
+        {
+         "value": "warn",
+         "label": {
+          "zh-TW": "警告",
+          "zh-CN": "警告",
+          "en": "Warn"
+         }
+        },
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "「踢出」的人之後還能再進群；「踢出＋封禁」的不能。",
+        "zh-CN": "「踢出」的人之后还能再进群；「踢出＋封禁」的不能。",
+        "en": "A kicked member may join again; one kicked and banned may not."
+       },
+       "show_if": {
+        "module": "reactlimit",
+        "field": "enabled",
+        "equals": true
+       }
+      },
+      {
+       "module": "reactlimit",
+       "field": "warn_limit",
+       "control": "number",
+       "presets": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "警告幾次後處置",
+        "zh-CN": "警告几次后处置",
+        "en": "Warnings before acting"
+       },
+       "help": {
+        "zh-TW": "1 到 20 次。",
+        "zh-CN": "1 到 20 次。",
+        "en": "From 1 to 20."
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "reactlimit",
+          "field": "enabled",
+          "equals": true
+         },
+         {
+          "module": "reactlimit",
+          "field": "penalty",
+          "equals": "warn"
+         }
+        ]
+       }
+      },
+      {
+       "module": "reactlimit",
+       "field": "warn_action",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "警告達上限後",
+        "zh-CN": "警告达上限后",
+        "en": "After the last warning"
+       },
+       "options": [
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        }
+       ],
+       "show_if": {
+        "all": [
+         {
+          "module": "reactlimit",
+          "field": "enabled",
+          "equals": true
+         },
+         {
+          "module": "reactlimit",
+          "field": "penalty",
+          "equals": "warn"
+         }
+        ]
+       }
+      },
+      {
+       "module": "reactlimit",
+       "field": "mute_seconds",
+       "control": "duration",
+       "presets": [
+        600,
+        3600,
+        86400,
+        604800
+       ],
+       "units": [
+        "m",
+        "h",
+        "d"
+       ],
+       "label": {
+        "zh-TW": "禁言時長",
+        "zh-CN": "禁言时长",
+        "en": "Mute for"
+       },
+       "help": {
+        "zh-TW": "1 分鐘到 365 天。",
+        "zh-CN": "1 分钟到 365 天。",
+        "en": "From a minute to 365 days."
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "reactlimit",
+          "field": "enabled",
+          "equals": true
+         },
+         {
+          "any": [
+           {
+            "module": "reactlimit",
+            "field": "penalty",
+            "equals": "mute"
+           },
+           {
+            "all": [
+             {
+              "module": "reactlimit",
+              "field": "penalty",
+              "equals": "warn"
+             },
+             {
+              "module": "reactlimit",
+              "field": "warn_action",
+              "equals": "mute"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "callout": {
+        "tone": "info",
+        "text": {
+         "zh-TW": "Telegram 允許被禁言的人繼續按表情：要擋住請選「踢出」或「踢出＋封禁」。",
+         "zh-CN": "Telegram 允许被禁言的人继续按表情：要挡住请选「踢出」或「踢出＋封禁」。",
+         "en": "Telegram lets a muted member go on reacting: choose Kick, or Kick and ban, to stop them."
+        }
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "reactlimit",
+          "field": "enabled",
+          "equals": true
+         },
+         {
+          "any": [
+           {
+            "module": "reactlimit",
+            "field": "penalty",
+            "equals": "mute"
+           },
+           {
+            "all": [
+             {
+              "module": "reactlimit",
+              "field": "penalty",
+              "equals": "warn"
+             },
+             {
+              "module": "reactlimit",
+              "field": "warn_action",
+              "equals": "mute"
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "module": "reactlimit",
+       "field": "notice_after",
+       "control": "duration",
+       "presets": [
+        0,
+        10,
+        30,
+        60,
+        300
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "label": {
+        "zh-TW": "提醒自動刪除",
+        "zh-CN": "提醒自动删除",
+        "en": "Delete notices after"
+       },
+       "help": {
+        "zh-TW": "警告與提醒訊息在群裡保留多久後自動刪除；選「不刪除」就一直留著。",
+        "zh-CN": "警告与提醒消息在群里保留多久后自动删除；选「不删除」就一直留着。",
+        "en": "How long warnings and notices stay in the group; Keep leaves them."
+       },
+       "show_if": {
+        "module": "reactlimit",
+        "field": "enabled",
+        "equals": true
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "白名單",
+      "zh-CN": "白名单",
+      "en": "Whitelist"
+     },
+     "description": {
+      "zh-TW": "白名單成員可以略過下面勾選的規則。",
+      "zh-CN": "白名单成员可以略过下面勾选的规则。",
+      "en": "Whitelisted members skip the rules ticked below."
+     },
+     "rows": [
+      {
+       "module": "cleanup",
+       "field": "whitelist",
+       "label": {
+        "zh-TW": "白名單成員",
+        "zh-CN": "白名单成员",
+        "en": "Whitelisted members"
+       },
+       "help": {
+        "zh-TW": "一行一個使用者編號；也可以在群裡回覆某人發加白、移白關鍵字。",
+        "zh-CN": "一行一个用户编号；也可以在群里回复某人发加白、移白关键词。",
+        "en": "One user ID per line; replying to someone with the add or remove word in the group works too."
+       },
+       "placeholder": {
+        "zh-TW": "例如 123456789",
+        "zh-CN": "例如 123456789",
+        "en": "e.g. 123456789"
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "whitelist_word",
+       "label": {
+        "zh-TW": "加白關鍵字",
+        "zh-CN": "加白关键词",
+        "en": "Add word"
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "unwhitelist_word",
+       "label": {
+        "zh-TW": "移白關鍵字",
+        "zh-CN": "移白关键词",
+        "en": "Remove word"
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_cleanup",
+       "label": {
+        "zh-TW": "不受媒體與連結清理",
+        "zh-CN": "不受媒体与链接清理",
+        "en": "Skip media and link cleanup"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_cleanup",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_reactions",
+       "label": {
+        "zh-TW": "不計表情回應上限",
+        "zh-CN": "不计表情回应上限",
+        "en": "Skip the reaction limit"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_reactions",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_closed",
+       "label": {
+        "zh-TW": "關群時也能發言",
+        "zh-CN": "关群时也能发言",
+        "en": "May post while closed"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_closed",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_words",
+       "label": {
+        "zh-TW": "不受違禁詞處罰",
+        "zh-CN": "不受违禁词处罚",
+        "en": "Skip banned words"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_words",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_spam",
+       "label": {
+        "zh-TW": "不受刷屏與垃圾訊息處罰",
+        "zh-CN": "不受刷屏与垃圾消息处罚",
+        "en": "Skip flooding and spam"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_spam",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_speak",
+       "label": {
+        "zh-TW": "不受發言資格檢查",
+        "zh-CN": "不受发言资格检查",
+        "en": "Skip speak checks"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_speak",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_nsfw",
+       "label": {
+        "zh-TW": "不受色情檢測",
+        "zh-CN": "不受色情检测",
+        "en": "Skip the NSFW check"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_nsfw",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "cleanup",
+       "field": "exempt_ai",
+       "label": {
+        "zh-TW": "不受 AI 審核",
+        "zh-CN": "不受 AI 审核",
+        "en": "Skip AI review"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "module": "cleanup",
+          "field": "exempt_ai",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「刪除訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「删除消息」权限，开不了这一项。",
+         "en": "The bot cannot delete messages, so this cannot be turned on."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "回覆式處置",
+      "zh-CN": "回复式处置",
+      "en": "Reply moderation"
+     },
+     "rows": [
+      {
+       "module": "warn",
+       "field": "enabled",
+       "label": {
+        "zh-TW": "啟用回覆式處置",
+        "zh-CN": "启用回复式处置",
+        "en": "Reply moderation on"
+       },
+       "help": {
+        "zh-TW": "管理員回覆某人的訊息並發關鍵字，就警告、禁言或封禁他。",
+        "zh-CN": "管理员回复某人的消息并发关键词，就警告、禁言或封禁他。",
+        "en": "An admin replies to a message with a keyword to warn, mute or ban its sender."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "restrict",
+          "equals": false
+         },
+         {
+          "module": "warn",
+          "field": "enabled",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「限制成員」權限，開不了這一項。",
+         "zh-CN": "机器人没有「限制成员」权限，开不了这一项。",
+         "en": "The bot cannot restrict members, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "warn",
+       "field": "warn_word",
+       "label": {
+        "zh-TW": "警告關鍵字",
+        "zh-CN": "警告关键词",
+        "en": "Warn word"
+       }
+      },
+      {
+       "module": "warn",
+       "field": "ban_word",
+       "label": {
+        "zh-TW": "封禁關鍵字",
+        "zh-CN": "封禁关键词",
+        "en": "Ban word"
+       }
+      },
+      {
+       "module": "warn",
+       "field": "limit",
+       "control": "number",
+       "presets": [
+        1,
+        3,
+        5,
+        10
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "警告上限",
+        "zh-CN": "警告上限",
+        "en": "Warnings before a ban"
+       },
+       "help": {
+        "zh-TW": "警告達到這個次數就封禁；1 到 20 次。",
+        "zh-CN": "警告达到这个次数就封禁；1 到 20 次。",
+        "en": "That many warnings ban; 1 to 20."
+       }
+      },
+      {
+       "module": "warn",
+       "field": "expire_days",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "永久",
+          "zh-CN": "永久",
+          "en": "Forever"
+         }
+        },
+        7,
+        30,
+        90
+       ],
+       "unit": {
+        "zh-TW": "天",
+        "zh-CN": "天",
+        "en": "days"
+       },
+       "label": {
+        "zh-TW": "警告有效天數",
+        "zh-CN": "警告有效天数",
+        "en": "Warnings count for"
+       },
+       "help": {
+        "zh-TW": "0＝永不過期；最多 365 天。",
+        "zh-CN": "0＝永不过期；最多 365 天。",
+        "en": "0 = forever; 365 days at most."
+       }
+      },
+      {
+       "module": "warn",
+       "field": "unmute_word",
+       "label": {
+        "zh-TW": "解除禁言關鍵字",
+        "zh-CN": "解除禁言关键词",
+        "en": "Unmute word"
+       }
+      },
+      {
+       "module": "warn",
+       "field": "mute_word",
+       "label": {
+        "zh-TW": "禁言關鍵字",
+        "zh-CN": "禁言关键词",
+        "en": "Mute word"
+       },
+       "help": {
+        "zh-TW": "詞後加分鐘數，例如「禁30」；留空＝停用。",
+        "zh-CN": "词后加分钟数，例如「禁30」；留空＝停用。",
+        "en": "Followed by minutes, e.g. 禁30; empty turns it off."
+       }
+      },
+      {
+       "module": "warn",
+       "field": "notice_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "處置通知自動刪除",
+        "zh-CN": "处置通知自动删除",
+        "en": "Delete notices after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       }
+      },
+      {
+       "module": "warn",
+       "field": "bite",
+       "label": {
+        "zh-TW": "咬他",
+        "zh-CN": "咬他",
+        "en": "Bite"
+       }
+      },
+      {
+       "module": "warn",
+       "field": "bite_word",
+       "label": {
+        "zh-TW": "咬他關鍵字",
+        "zh-CN": "咬他关键词",
+        "en": "Bite word"
+       },
+       "show_if": {
+        "module": "warn",
+        "field": "bite",
+        "equals": true
+       }
+      },
+      {
+       "module": "warn",
+       "field": "bite_minutes",
+       "control": "number",
+       "presets": [
+        1,
+        5,
+        10,
+        30
+       ],
+       "unit": {
+        "zh-TW": "分鐘",
+        "zh-CN": "分钟",
+        "en": "min"
+       },
+       "label": {
+        "zh-TW": "咬他持續分鐘",
+        "zh-CN": "咬他持续分钟",
+        "en": "Bite lasts"
+       },
+       "show_if": {
+        "module": "warn",
+        "field": "bite",
+        "equals": true
+       }
+      },
+      {
+       "module": "warn",
+       "field": "revoke",
+       "label": {
+        "zh-TW": "撤銷警告",
+        "zh-CN": "撤销警告",
+        "en": "Take a warning back"
+       }
+      },
+      {
+       "module": "warn",
+       "field": "revoke_word",
+       "label": {
+        "zh-TW": "撤銷警告關鍵字",
+        "zh-CN": "撤销警告关键词",
+        "en": "Take-back word"
+       },
+       "show_if": {
+        "module": "warn",
+        "field": "revoke",
+        "equals": true
+       }
+      },
+      {
+       "module": "warn",
+       "field": "count",
+       "label": {
+        "zh-TW": "警告次數查詢",
+        "zh-CN": "警告次数查询",
+        "en": "Warning count"
+       }
+      },
+      {
+       "module": "warn",
+       "field": "count_word",
+       "label": {
+        "zh-TW": "警告次數關鍵字",
+        "zh-CN": "警告次数关键词",
+        "en": "Count word"
+       },
+       "show_if": {
+        "module": "warn",
+        "field": "count",
+        "equals": true
+       }
+      },
+      {
+       "callout": {
+        "tone": "info",
+        "text": {
+         "zh-TW": "各個關鍵字不能重複（簡繁視為相同）；功能開著時，警告與封禁關鍵字不能空白。",
+         "zh-CN": "各个关键词不能重复（简繁视为相同）；功能开着时，警告与封禁关键词不能空白。",
+         "en": "No two keywords may be the same (in either script); while on, the warn and ban words cannot be empty."
+        }
+       }
+      },
+      {
+       "link": {
+        "page": "access",
+        "title": {
+         "zh-TW": "處置權限名單",
+         "zh-CN": "处置权限名单",
+         "en": "Moderator list"
+        },
+        "description": {
+         "zh-TW": "除了能操作機器人的人，還有誰能用這些關鍵字。",
+         "zh-CN": "除了能操作机器人的人，还有谁能用这些关键词。",
+         "en": "Who else may use these keywords."
+        },
+        "icon": "users"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "刪除提醒",
+      "zh-CN": "删除提醒",
+      "en": "Notices"
+     },
+     "rows": [
+      {
+       "module": "spam",
+       "field": "notice_after",
+       "control": "duration",
+       "presets": [
+        0,
+        10,
+        30,
+        60,
+        300
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "label": {
+        "zh-TW": "提醒自動刪除",
+        "zh-CN": "提醒自动删除",
+        "en": "Delete notices after"
+       },
+       "help": {
+        "zh-TW": "警告與提醒訊息在群裡保留多久後自動刪除；選「不刪除」就一直留著。",
+        "zh-CN": "警告与提醒消息在群里保留多久后自动删除；选「不删除」就一直留着。",
+        "en": "How long warnings and notices stay in the group; Keep leaves them."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "words": {
+   "kind": "settings",
+   "toggle": {
+    "module": "words",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "訊息裡出現違禁詞就刪除，並照設定處罰發訊息的人。",
+    "zh-CN": "消息里出现违禁词就删除，并照设置处罚发消息的人。",
+    "en": "A message holding a banned word is deleted and its sender punished as set."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「刪除訊息」權限：這一頁的功能開不了；已經開啟的，改任何設定都會被拒絕。",
+         "zh-CN": "机器人没有「删除消息」权限：这一页的功能开不了；已经开启的，改任何设置都会被拒绝。",
+         "en": "The bot cannot delete messages: this cannot be turned on, and while it is on no setting can be changed."
+        }
+       },
+       "show_if": {
+        "rights": "delete",
+        "equals": false
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限：處置方式只能選「僅刪除」。",
+         "zh-CN": "机器人没有「限制成员」权限：处置方式只能选「仅删除」。",
+         "en": "The bot cannot restrict members: the penalty can only be Delete only."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "詞條",
+      "zh-CN": "词条",
+      "en": "Words"
+     },
+     "rows": [
+      {
+       "module": "words",
+       "field": "words_add",
+       "label": {
+        "zh-TW": "新增詞條",
+        "zh-CN": "新增词条",
+        "en": "Add words"
+       },
+       "help": {
+        "zh-TW": "加到清單後面，重複的略過；不會動到清單裡原有的詞。",
+        "zh-CN": "加到清单后面，重复的略过；不会动到清单里原有的词。",
+        "en": "Added after the list, repeats skipped; the words already listed stay."
+       },
+       "placeholder": {
+        "zh-TW": "一行一個，按 Enter 加入",
+        "zh-CN": "一行一个，按 Enter 加入",
+        "en": "One per line; Enter adds"
+       }
+      },
+      {
+       "module": "words",
+       "field": "words",
+       "label": {
+        "zh-TW": "違禁詞清單",
+        "zh-CN": "违禁词清单",
+        "en": "Banned words"
+       },
+       "help": {
+        "zh-TW": "整份清單；在這裡刪改後按「儲存」會整份取代。",
+        "zh-CN": "整份清单；在这里删改后按「保存」会整份取代。",
+        "en": "The whole list; saving here replaces it."
+       }
+      },
+      {
+       "module": "words",
+       "field": "case_sensitive",
+       "label": {
+        "zh-TW": "區分英文字母大小寫",
+        "zh-CN": "区分英文字母大小写",
+        "en": "Match letter case"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "處罰",
+      "zh-CN": "处罚",
+      "en": "Penalty"
+     },
+     "rows": [
+      {
+       "module": "words",
+       "field": "penalty",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "處置方式",
+        "zh-CN": "处置方式",
+        "en": "Penalty"
+       },
+       "options": [
+        {
+         "value": "warn",
+         "label": {
+          "zh-TW": "警告",
+          "zh-CN": "警告",
+          "en": "Warn"
+         }
+        },
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        },
+        {
+         "value": "delete",
+         "label": {
+          "zh-TW": "僅刪除",
+          "zh-CN": "仅删除",
+          "en": "Delete only"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "「踢出」的人之後還能再進群；「踢出＋封禁」的不能。「僅刪除」只刪掉訊息、不處罰。",
+        "zh-CN": "「踢出」的人之后还能再进群；「踢出＋封禁」的不能。「仅删除」只删掉消息、不处罚。",
+        "en": "A kicked member may join again; one kicked and banned may not. Delete only removes the message and punishes nobody."
+       }
+      },
+      {
+       "module": "words",
+       "field": "warn_limit",
+       "control": "number",
+       "presets": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "警告幾次後處置",
+        "zh-CN": "警告几次后处置",
+        "en": "Warnings before acting"
+       },
+       "help": {
+        "zh-TW": "1 到 20 次。",
+        "zh-CN": "1 到 20 次。",
+        "en": "From 1 to 20."
+       },
+       "show_if": {
+        "module": "words",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "words",
+       "field": "warn_action",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "警告達上限後",
+        "zh-CN": "警告达上限后",
+        "en": "After the last warning"
+       },
+       "options": [
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        }
+       ],
+       "show_if": {
+        "module": "words",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "words",
+       "field": "mute_seconds",
+       "control": "duration",
+       "presets": [
+        600,
+        3600,
+        86400,
+        604800
+       ],
+       "units": [
+        "m",
+        "h",
+        "d"
+       ],
+       "label": {
+        "zh-TW": "禁言時長",
+        "zh-CN": "禁言时长",
+        "en": "Mute for"
+       },
+       "help": {
+        "zh-TW": "1 分鐘到 365 天。",
+        "zh-CN": "1 分钟到 365 天。",
+        "en": "From a minute to 365 days."
+       },
+       "show_if": {
+        "any": [
+         {
+          "module": "words",
+          "field": "penalty",
+          "equals": "mute"
+         },
+         {
+          "all": [
+           {
+            "module": "words",
+            "field": "penalty",
+            "equals": "warn"
+           },
+           {
+            "module": "words",
+            "field": "warn_action",
+            "equals": "mute"
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "module": "words",
+       "field": "notify_private",
+       "label": {
+        "zh-TW": "私信通知",
+        "zh-CN": "私信通知",
+        "en": "Tell them privately"
+       },
+       "help": {
+        "zh-TW": "處罰時私訊告訴觸發的人原因。",
+        "zh-CN": "处罚时私信告诉触发的人原因。",
+        "en": "The punished member is told why in private."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "刪除提醒",
+      "zh-CN": "删除提醒",
+      "en": "Notices"
+     },
+     "rows": [
+      {
+       "module": "words",
+       "field": "notice_after",
+       "control": "duration",
+       "presets": [
+        0,
+        10,
+        30,
+        60,
+        300
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "label": {
+        "zh-TW": "提醒自動刪除",
+        "zh-CN": "提醒自动删除",
+        "en": "Delete notices after"
+       },
+       "help": {
+        "zh-TW": "警告與提醒訊息在群裡保留多久後自動刪除；選「不刪除」就一直留著。",
+        "zh-CN": "警告与提醒消息在群里保留多久后自动删除；选「不删除」就一直留着。",
+        "en": "How long warnings and notices stay in the group; Keep leaves them."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "speak": {
+   "kind": "settings",
+   "toggle": {
+    "module": "speak",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "不符合條件的人發言會被刪除，並照設定處罰；適合擋掉沒頭像、沒用戶名的廣告帳號。",
+    "zh-CN": "不符合条件的人发言会被删除，并照设置处罚；适合挡掉没头像、没用户名的广告账号。",
+    "en": "Messages from members who do not meet the conditions are deleted and punished; it keeps out ad accounts without a photo or username."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「刪除訊息」權限：這一頁的功能開不了；已經開啟的，改任何設定都會被拒絕。",
+         "zh-CN": "机器人没有「删除消息」权限：这一页的功能开不了；已经开启的，改任何设置都会被拒绝。",
+         "en": "The bot cannot delete messages: this cannot be turned on, and while it is on no setting can be changed."
+        }
+       },
+       "show_if": {
+        "rights": "delete",
+        "equals": false
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限：處置方式只能選「僅刪除」。",
+         "zh-CN": "机器人没有「限制成员」权限：处置方式只能选「仅删除」。",
+         "en": "The bot cannot restrict members: the penalty can only be Delete only."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "發言條件",
+      "zh-CN": "发言条件",
+      "en": "Conditions"
+     },
+     "description": {
+      "zh-TW": "勾選的條件全部都要符合。",
+      "zh-CN": "勾选的条件全部都要符合。",
+      "en": "Every ticked condition must be met."
+     },
+     "rows": [
+      {
+       "module": "speak",
+       "field": "require_last_name",
+       "label": {
+        "zh-TW": "必須設定姓氏",
+        "zh-CN": "必须设置姓氏",
+        "en": "Must have a last name"
+       }
+      },
+      {
+       "module": "speak",
+       "field": "require_username",
+       "label": {
+        "zh-TW": "必須設定用戶名",
+        "zh-CN": "必须设置用户名",
+        "en": "Must have a username"
+       }
+      },
+      {
+       "module": "speak",
+       "field": "require_photo",
+       "label": {
+        "zh-TW": "必須設定頭像",
+        "zh-CN": "必须设置头像",
+        "en": "Must have a photo"
+       }
+      },
+      {
+       "module": "speak",
+       "field": "require_premium",
+       "label": {
+        "zh-TW": "必須是 Premium 會員",
+        "zh-CN": "必须是 Premium 会员",
+        "en": "Must be Premium"
+       }
+      },
+      {
+       "module": "speak",
+       "field": "required_channels",
+       "label": {
+        "zh-TW": "必須訂閱的頻道",
+        "zh-CN": "必须订阅的频道",
+        "en": "Channels to join"
+       },
+       "placeholder": {
+        "zh-TW": "例如 -1001234567890",
+        "zh-CN": "例如 -1001234567890",
+        "en": "e.g. -1001234567890"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "懲罰",
+      "zh-CN": "惩罚",
+      "en": "Penalty"
+     },
+     "rows": [
+      {
+       "module": "speak",
+       "field": "penalty",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "處置方式",
+        "zh-CN": "处置方式",
+        "en": "Penalty"
+       },
+       "options": [
+        {
+         "value": "warn",
+         "label": {
+          "zh-TW": "警告",
+          "zh-CN": "警告",
+          "en": "Warn"
+         }
+        },
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        },
+        {
+         "value": "delete",
+         "label": {
+          "zh-TW": "僅刪除",
+          "zh-CN": "仅删除",
+          "en": "Delete only"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "「踢出」的人之後還能再進群；「踢出＋封禁」的不能。「僅刪除」只刪掉訊息、不處罰。",
+        "zh-CN": "「踢出」的人之后还能再进群；「踢出＋封禁」的不能。「仅删除」只删掉消息、不处罚。",
+        "en": "A kicked member may join again; one kicked and banned may not. Delete only removes the message and punishes nobody."
+       }
+      },
+      {
+       "module": "speak",
+       "field": "warn_limit",
+       "control": "number",
+       "presets": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "警告幾次後處置",
+        "zh-CN": "警告几次后处置",
+        "en": "Warnings before acting"
+       },
+       "help": {
+        "zh-TW": "1 到 20 次。",
+        "zh-CN": "1 到 20 次。",
+        "en": "From 1 to 20."
+       },
+       "show_if": {
+        "module": "speak",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "speak",
+       "field": "warn_action",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "警告達上限後",
+        "zh-CN": "警告达上限后",
+        "en": "After the last warning"
+       },
+       "options": [
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        }
+       ],
+       "show_if": {
+        "module": "speak",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "speak",
+       "field": "mute_seconds",
+       "control": "duration",
+       "presets": [
+        600,
+        3600,
+        86400,
+        604800
+       ],
+       "units": [
+        "m",
+        "h",
+        "d"
+       ],
+       "label": {
+        "zh-TW": "禁言時長",
+        "zh-CN": "禁言时长",
+        "en": "Mute for"
+       },
+       "help": {
+        "zh-TW": "1 分鐘到 365 天。",
+        "zh-CN": "1 分钟到 365 天。",
+        "en": "From a minute to 365 days."
+       },
+       "show_if": {
+        "any": [
+         {
+          "module": "speak",
+          "field": "penalty",
+          "equals": "mute"
+         },
+         {
+          "all": [
+           {
+            "module": "speak",
+            "field": "penalty",
+            "equals": "warn"
+           },
+           {
+            "module": "speak",
+            "field": "warn_action",
+            "equals": "mute"
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "刪除提醒",
+      "zh-CN": "删除提醒",
+      "en": "Notices"
+     },
+     "rows": [
+      {
+       "module": "speak",
+       "field": "notice_after",
+       "control": "duration",
+       "presets": [
+        0,
+        10,
+        30,
+        60,
+        300
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "label": {
+        "zh-TW": "提醒自動刪除",
+        "zh-CN": "提醒自动删除",
+        "en": "Delete notices after"
+       },
+       "help": {
+        "zh-TW": "警告與提醒訊息在群裡保留多久後自動刪除；選「不刪除」就一直留著。",
+        "zh-CN": "警告与提醒消息在群里保留多久后自动删除；选「不删除」就一直留着。",
+        "en": "How long warnings and notices stay in the group; Keep leaves them."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "nsfw": {
+   "kind": "settings",
+   "toggle": {
+    "module": "nsfw",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "用業主的 AI 看圖片、貼紙與影片封面，判定色情就刪除並處罰。",
+    "zh-CN": "用业主的 AI 看图片、贴纸与视频封面，判定色情就删除并处罚。",
+    "en": "The owners' AI looks at photos, stickers and video covers; what it finds pornographic is removed and punished."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "AI 看圖還沒就緒：請業主先在私聊發 /ai 填入 API、設定看圖模型並開啟總開關，這裡才能開啟。",
+         "zh-CN": "AI 看图还没就绪：请业主先在私聊发 /ai 填入 API、设置看图模型并开启总开关，这里才能开启。",
+         "en": "AI vision is not ready: the owner fills in the API, sets a vision model and switches AI on with /ai in private chat first."
+        }
+       },
+       "show_if": {
+        "module": "nsfw",
+        "status": "service.vision",
+        "equals": false
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「刪除訊息」權限：這一頁的功能開不了；已經開啟的，改任何設定都會被拒絕。",
+         "zh-CN": "机器人没有「删除消息」权限：这一页的功能开不了；已经开启的，改任何设置都会被拒绝。",
+         "en": "The bot cannot delete messages: this cannot be turned on, and while it is on no setting can be changed."
+        }
+       },
+       "show_if": {
+        "rights": "delete",
+        "equals": false
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限：處置方式只能選「僅刪除」。",
+         "zh-CN": "机器人没有「限制成员」权限：处置方式只能选「仅删除」。",
+         "en": "The bot cannot restrict members: the penalty can only be Delete only."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      },
+      {
+       "facts": {
+        "module": "nsfw",
+        "items": [
+         {
+          "label": {
+           "zh-TW": "今日已檢查",
+           "zh-CN": "今日已检查",
+           "en": "Checked today"
+          },
+          "path": "today.checks"
+         },
+         {
+          "label": {
+           "zh-TW": "攔截",
+           "zh-CN": "拦截",
+           "en": "Removed"
+          },
+          "path": "today.blocked"
+         },
+         {
+          "label": {
+           "zh-TW": "略過",
+           "zh-CN": "略过",
+           "en": "Skipped"
+          },
+          "path": "today.skipped"
+         },
+         {
+          "label": {
+           "zh-TW": "失敗",
+           "zh-CN": "失败",
+           "en": "Failed"
+          },
+          "path": "today.failed"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "檢測",
+      "zh-CN": "检测",
+      "en": "Checks"
+     },
+     "rows": [
+      {
+       "module": "nsfw",
+       "field": "threshold",
+       "control": "number",
+       "presets": [
+        {
+         "value": 60,
+         "label": {
+          "zh-TW": "高 60",
+          "zh-CN": "高 60",
+          "en": "High 60"
+         }
+        },
+        {
+         "value": 70,
+         "label": {
+          "zh-TW": "較高 70",
+          "zh-CN": "较高 70",
+          "en": "Raised 70"
+         }
+        },
+        {
+         "value": 80,
+         "label": {
+          "zh-TW": "標準 80",
+          "zh-CN": "标准 80",
+          "en": "Standard 80"
+         }
+        },
+        {
+         "value": 90,
+         "label": {
+          "zh-TW": "寬鬆 90",
+          "zh-CN": "宽松 90",
+          "en": "Lenient 90"
+         }
+        }
+       ],
+       "label": {
+        "zh-TW": "靈敏度",
+        "zh-CN": "灵敏度",
+        "en": "Sensitivity"
+       },
+       "help": {
+        "zh-TW": "AI 給的分數達到這個門檻就判定為色情；越低越嚴。50 到 95。",
+        "zh-CN": "AI 给的分数达到这个门槛就判定为色情；越低越严。50 到 95。",
+        "en": "A score at or above this counts; lower is stricter. 50 to 95."
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "photos",
+       "label": {
+        "zh-TW": "圖片",
+        "zh-CN": "图片",
+        "en": "Photos"
+       },
+       "help": {
+        "zh-TW": "含以檔案傳送的圖片。",
+        "zh-CN": "含以文件发送的图片。",
+        "en": "Photos sent as files too."
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "stickers",
+       "label": {
+        "zh-TW": "貼紙",
+        "zh-CN": "贴纸",
+        "en": "Stickers"
+       },
+       "help": {
+        "zh-TW": "動態貼紙看縮圖。",
+        "zh-CN": "动态贴纸看缩略图。",
+        "en": "Animated ones by their thumbnail."
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "videos",
+       "label": {
+        "zh-TW": "影片、GIF 與圓形影片",
+        "zh-CN": "视频、GIF 与圆形视频",
+        "en": "Videos, GIFs and video notes"
+       },
+       "help": {
+        "zh-TW": "只看封面。",
+        "zh-CN": "只看封面。",
+        "en": "Their cover only."
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "skip_titled",
+       "label": {
+        "zh-TW": "有頭銜不處理",
+        "zh-CN": "有头衔不处理",
+        "en": "Skip members with a title"
+       },
+       "help": {
+        "zh-TW": "有 Telegram 群組頭銜的成員不檢查。",
+        "zh-CN": "有 Telegram 群组头衔的成员不检查。",
+        "en": "Members with a Telegram title are not checked."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "處置",
+      "zh-CN": "处置",
+      "en": "Penalty"
+     },
+     "rows": [
+      {
+       "module": "nsfw",
+       "field": "penalty",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "處置方式",
+        "zh-CN": "处置方式",
+        "en": "Penalty"
+       },
+       "options": [
+        {
+         "value": "warn",
+         "label": {
+          "zh-TW": "警告",
+          "zh-CN": "警告",
+          "en": "Warn"
+         }
+        },
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        },
+        {
+         "value": "delete",
+         "label": {
+          "zh-TW": "僅刪除",
+          "zh-CN": "仅删除",
+          "en": "Delete only"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "「踢出」的人之後還能再進群；「踢出＋封禁」的不能。「僅刪除」只刪掉訊息、不處罰。",
+        "zh-CN": "「踢出」的人之后还能再进群；「踢出＋封禁」的不能。「仅删除」只删掉消息、不处罚。",
+        "en": "A kicked member may join again; one kicked and banned may not. Delete only removes the message and punishes nobody."
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "warn_limit",
+       "control": "number",
+       "presets": [
+        1,
+        2,
+        3,
+        4,
+        5
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "警告幾次後處置",
+        "zh-CN": "警告几次后处置",
+        "en": "Warnings before acting"
+       },
+       "help": {
+        "zh-TW": "1 到 20 次。",
+        "zh-CN": "1 到 20 次。",
+        "en": "From 1 to 20."
+       },
+       "show_if": {
+        "module": "nsfw",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "warn_action",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "警告達上限後",
+        "zh-CN": "警告达上限后",
+        "en": "After the last warning"
+       },
+       "options": [
+        {
+         "value": "mute",
+         "label": {
+          "zh-TW": "禁言",
+          "zh-CN": "禁言",
+          "en": "Mute"
+         }
+        },
+        {
+         "value": "kick",
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": "ban",
+         "label": {
+          "zh-TW": "踢出＋封禁",
+          "zh-CN": "踢出＋封禁",
+          "en": "Kick and ban"
+         }
+        }
+       ],
+       "show_if": {
+        "module": "nsfw",
+        "field": "penalty",
+        "equals": "warn"
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "mute_seconds",
+       "control": "duration",
+       "presets": [
+        600,
+        3600,
+        86400,
+        604800
+       ],
+       "units": [
+        "m",
+        "h",
+        "d"
+       ],
+       "label": {
+        "zh-TW": "禁言時長",
+        "zh-CN": "禁言时长",
+        "en": "Mute for"
+       },
+       "help": {
+        "zh-TW": "1 分鐘到 365 天。",
+        "zh-CN": "1 分钟到 365 天。",
+        "en": "From a minute to 365 days."
+       },
+       "show_if": {
+        "any": [
+         {
+          "module": "nsfw",
+          "field": "penalty",
+          "equals": "mute"
+         },
+         {
+          "all": [
+           {
+            "module": "nsfw",
+            "field": "penalty",
+            "equals": "warn"
+           },
+           {
+            "module": "nsfw",
+            "field": "warn_action",
+            "equals": "mute"
+           }
+          ]
+         }
+        ]
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        10,
+        30,
+        60
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "延後刪除",
+        "zh-CN": "延后删除",
+        "en": "Delete after"
+       },
+       "zero_label": {
+        "zh-TW": "立刻",
+        "zh-CN": "立刻",
+        "en": "At once"
+       },
+       "help": {
+        "zh-TW": "判定後多久刪掉內容；選「立刻」就馬上刪。",
+        "zh-CN": "判定后多久删掉内容；选「立刻」就马上删。",
+        "en": "How long until the content goes; At once removes at once."
+       }
+      },
+      {
+       "module": "nsfw",
+       "field": "notice",
+       "label": {
+        "zh-TW": "攔截通知",
+        "zh-CN": "拦截通知",
+        "en": "Say so in the group"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "刪除提醒",
+      "zh-CN": "删除提醒",
+      "en": "Notices"
+     },
+     "rows": [
+      {
+       "module": "nsfw",
+       "field": "notice_after",
+       "control": "duration",
+       "presets": [
+        0,
+        10,
+        30,
+        60,
+        300
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "label": {
+        "zh-TW": "提醒自動刪除",
+        "zh-CN": "提醒自动删除",
+        "en": "Delete notices after"
+       },
+       "help": {
+        "zh-TW": "警告與提醒訊息在群裡保留多久後自動刪除；選「不刪除」就一直留著。",
+        "zh-CN": "警告与提醒消息在群里保留多久后自动删除；选「不删除」就一直留着。",
+        "en": "How long warnings and notices stay in the group; Keep leaves them."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "ai": {
+   "kind": "settings",
+   "toggle": {
+    "module": "ai",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "用業主的 AI 判斷訊息是不是廣告，照分數刪除、禁言或永久禁言；被誤判的人可以私聊答題自助解封。",
+    "zh-CN": "用业主的 AI 判断消息是不是广告，照分数删除、禁言或永久禁言；被误判的人可以私聊答题自助解封。",
+    "en": "The owners' AI rates messages as ads and deletes, mutes or mutes for good by score; whoever was wrongly caught may answer a sum in private to be unmuted."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "AI 總開關（業主）還沒開啟：請業主先在私聊發 /ai 填入 API（服務位址與金鑰）並開啟總開關，這裡才能開啟；總開關關閉時本群的 AI 審核暫停。",
+         "zh-CN": "AI 总开关（业主）还没开启：请业主先在私聊发 /ai 填入 API（服务地址与密钥）并开启总开关，这里才能开启；总开关关闭时本群的 AI 审核暂停。",
+         "en": "The owners' AI switch is off: the owner fills in the API (address and key) and switches AI on with /ai in private chat first; while it is off, AI review pauses here."
+        }
+       },
+       "show_if": {
+        "module": "ai",
+        "status": "service.ready",
+        "equals": false
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人要有「刪除訊息」和「限制成員」權限才能開啟 AI 審核。",
+         "zh-CN": "机器人要有「删除消息」和「限制成员」权限才能开启 AI 审核。",
+         "en": "The bot needs to delete messages and restrict members before AI review can be turned on."
+        }
+       },
+       "show_if": {
+        "any": [
+         {
+          "rights": "delete",
+          "equals": false
+         },
+         {
+          "rights": "restrict",
+          "equals": false
+         }
+        ]
+       }
+      },
+      {
+       "facts": {
+        "module": "ai",
+        "items": [
+         {
+          "label": {
+           "zh-TW": "今日送審",
+           "zh-CN": "今日送审",
+           "en": "Reviewed today"
+          },
+          "path": "today.reviewed"
+         },
+         {
+          "label": {
+           "zh-TW": "今日攔截",
+           "zh-CN": "今日拦截",
+           "en": "Removed today"
+          },
+          "path": "today.removed"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "審核對象",
+      "zh-CN": "审核对象",
+      "en": "Who is reviewed"
+     },
+     "rows": [
+      {
+       "module": "ai",
+       "field": "everyone",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "審核範圍",
+        "zh-CN": "审核范围",
+        "en": "Review"
+       },
+       "options": [
+        {
+         "value": false,
+         "label": {
+          "zh-TW": "僅新人",
+          "zh-CN": "仅新人",
+          "en": "Newcomers"
+         }
+        },
+        {
+         "value": true,
+         "label": {
+          "zh-TW": "所有成員",
+          "zh-CN": "所有成员",
+          "en": "Every member"
+         }
+        }
+       ]
+      },
+      {
+       "callout": {
+        "tone": "info",
+        "text": {
+         "zh-TW": "所有成員（管理員除外）的每一則文字訊息都送 AI，費用算在業主的金鑰上；擔心誤判可以把禁言門檻設成「不禁言」。",
+         "zh-CN": "所有成员（管理员除外）的每一条文字消息都送 AI，费用算在业主的密钥上；担心误判可以把禁言门槛设成「不禁言」。",
+         "en": "Every member's text message (admins aside) goes to the AI, on the owner's key; to be safe from mistakes, set the mute score to Never."
+        }
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "everyone",
+        "equals": true
+       }
+      },
+      {
+       "module": "ai",
+       "field": "newbie_days",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不看",
+          "zh-CN": "不看",
+          "en": "Ignore"
+         }
+        },
+        1,
+        3,
+        7
+       ],
+       "unit": {
+        "zh-TW": "天",
+        "zh-CN": "天",
+        "en": "days"
+       },
+       "label": {
+        "zh-TW": "入群幾天內算新人",
+        "zh-CN": "入群几天内算新人",
+        "en": "Joined within"
+       },
+       "help": {
+        "zh-TW": "0＝不看入群時間；最多 365 天。",
+        "zh-CN": "0＝不看入群时间；最多 365 天。",
+        "en": "0 ignores when they joined; 365 days at most."
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "everyone",
+        "equals": false
+       }
+      },
+      {
+       "module": "ai",
+       "field": "newbie_messages",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不看",
+          "zh-CN": "不看",
+          "en": "Ignore"
+         }
+        },
+        5,
+        10,
+        20
+       ],
+       "unit": {
+        "zh-TW": "則",
+        "zh-CN": "条",
+        "en": "msgs"
+       },
+       "label": {
+        "zh-TW": "發言幾則內算新人",
+        "zh-CN": "发言几条内算新人",
+        "en": "Fewer messages than"
+       },
+       "help": {
+        "zh-TW": "0＝不看發言數；兩項都是 0 就等於審核所有成員。",
+        "zh-CN": "0＝不看发言数；两项都是 0 就等于审核所有成员。",
+        "en": "0 ignores the count; both 0 reviews every member."
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "everyone",
+        "equals": false
+       }
+      },
+      {
+       "module": "ai",
+       "field": "skip_titled",
+       "label": {
+        "zh-TW": "有頭銜不審核",
+        "zh-CN": "有头衔不审核",
+        "en": "Skip members with a title"
+       },
+       "help": {
+        "zh-TW": "有 Telegram 群組頭銜的成員不送 AI。",
+        "zh-CN": "有 Telegram 群组头衔的成员不送 AI。",
+        "en": "Members with a Telegram title are not reviewed."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "門檻與處置",
+      "zh-CN": "门槛与处置",
+      "en": "Scores and penalties"
+     },
+     "rows": [
+      {
+       "module": "ai",
+       "field": "delete_score",
+       "control": "number",
+       "presets": [
+        50,
+        65,
+        80
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "刪除門檻",
+        "zh-CN": "删除门槛",
+        "en": "Delete at"
+       },
+       "help": {
+        "zh-TW": "AI 給的廣告分數達到就刪除；1 到 100。",
+        "zh-CN": "AI 给的广告分数达到就删除；1 到 100。",
+        "en": "An ad score at or above it deletes; 1 to 100."
+       }
+      },
+      {
+       "module": "ai",
+       "field": "mute_score",
+       "control": "number",
+       "presets": [
+        75,
+        85,
+        90,
+        95,
+        {
+         "value": 101,
+         "label": {
+          "zh-TW": "不禁言",
+          "zh-CN": "不禁言",
+          "en": "Never"
+         }
+        }
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "禁言門檻",
+        "zh-CN": "禁言门槛",
+        "en": "Mute at"
+       },
+       "help": {
+        "zh-TW": "不能低於刪除門檻；101＝不禁言。",
+        "zh-CN": "不能低于删除门槛；101＝不禁言。",
+        "en": "Not below the delete score; 101 = never."
+       }
+      },
+      {
+       "module": "ai",
+       "field": "mute_seconds",
+       "control": "duration",
+       "presets": [
+        3600,
+        86400,
+        604800,
+        31536000
+       ],
+       "units": [
+        "m",
+        "h",
+        "d"
+       ],
+       "label": {
+        "zh-TW": "禁言時長",
+        "zh-CN": "禁言时长",
+        "en": "Mute for"
+       },
+       "help": {
+        "zh-TW": "1 分鐘到 365 天。",
+        "zh-CN": "1 分钟到 365 天。",
+        "en": "From a minute to 365 days."
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "mute_score",
+        "not_equals": 101
+       }
+      },
+      {
+       "module": "ai",
+       "field": "forever_score",
+       "control": "number",
+       "presets": [
+        {
+         "value": 101,
+         "label": {
+          "zh-TW": "不啟用",
+          "zh-CN": "不启用",
+          "en": "Off"
+         }
+        },
+        95,
+        98
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "永久禁言門檻",
+        "zh-CN": "永久禁言门槛",
+        "en": "Mute for good at"
+       },
+       "help": {
+        "zh-TW": "不能低於刪除與禁言門檻；101＝不啟用。",
+        "zh-CN": "不能低于删除与禁言门槛；101＝不启用。",
+        "en": "Not below the other two; 101 = off."
+       }
+      },
+      {
+       "module": "ai",
+       "field": "forever_ban",
+       "label": {
+        "zh-TW": "達門檻改為封禁出群",
+        "zh-CN": "达门槛改为封禁出群",
+        "en": "Ban instead"
+       },
+       "help": {
+        "zh-TW": "達到永久禁言門檻時直接封禁出群，不能再進群。",
+        "zh-CN": "达到永久禁言门槛时直接封禁出群，不能再进群。",
+        "en": "At that score, ban from the group for good instead."
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "forever_score",
+        "not_equals": 101
+       }
+      },
+      {
+       "callout": {
+        "tone": "info",
+        "text": {
+         "zh-TW": "三個門檻要「刪除 ≤ 禁言 ≤ 永久」；一次只存一項，調高時先改較高的、調低時先改較低的。",
+         "zh-CN": "三个门槛要「删除 ≤ 禁言 ≤ 永久」；一次只存一项，调高时先改较高的、调低时先改较低的。",
+         "en": "The scores go delete ≤ mute ≤ for good; each saves on its own, so raise the higher one first, or lower the lower one first."
+        }
+       }
+      },
+      {
+       "module": "ai",
+       "field": "notice",
+       "label": {
+        "zh-TW": "攔截後在群裡通知",
+        "zh-CN": "拦截后在群里通知",
+        "en": "Say so in the group"
+       }
+      },
+      {
+       "module": "ai",
+       "field": "card_seconds",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不刪除",
+          "zh-CN": "不删除",
+          "en": "Keep"
+         }
+        },
+        30,
+        60,
+        300
+       ],
+       "unit": {
+        "zh-TW": "秒",
+        "zh-CN": "秒",
+        "en": "s"
+       },
+       "label": {
+        "zh-TW": "審判卡片幾秒後刪除",
+        "zh-CN": "审判卡片几秒后删除",
+        "en": "Delete the verdict card after"
+       },
+       "help": {
+        "zh-TW": "0＝不刪除；最多 3600 秒。",
+        "zh-CN": "0＝不删除；最多 3600 秒。",
+        "en": "0 = keep; 3600 seconds at most."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "自助解封",
+      "zh-CN": "自助解封",
+      "en": "Self-service unmute"
+     },
+     "rows": [
+      {
+       "module": "ai",
+       "field": "appeal",
+       "label": {
+        "zh-TW": "允許私聊答題自助解封",
+        "zh-CN": "允许私聊答题自助解封",
+        "en": "Unmute by a sum in private"
+       }
+      },
+      {
+       "module": "ai",
+       "field": "appeal_rounds",
+       "control": "number",
+       "presets": [
+        1,
+        3,
+        5
+       ],
+       "unit": {
+        "zh-TW": "輪",
+        "zh-CN": "轮",
+        "en": "rounds"
+       },
+       "label": {
+        "zh-TW": "每天最多幾輪",
+        "zh-CN": "每天最多几轮",
+        "en": "Rounds a day"
+       },
+       "help": {
+        "zh-TW": "1 到 10 輪。",
+        "zh-CN": "1 到 10 轮。",
+        "en": "From 1 to 10."
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "appeal",
+        "equals": true
+       }
+      },
+      {
+       "module": "ai",
+       "field": "appeal_cooldown_minutes",
+       "control": "number",
+       "presets": [
+        5,
+        10,
+        30,
+        60
+       ],
+       "unit": {
+        "zh-TW": "分鐘",
+        "zh-CN": "分钟",
+        "en": "min"
+       },
+       "label": {
+        "zh-TW": "答錯一輪後等幾分鐘",
+        "zh-CN": "答错一轮后等几分钟",
+        "en": "Wait after a wrong round"
+       },
+       "help": {
+        "zh-TW": "1 到 1440 分鐘。",
+        "zh-CN": "1 到 1440 分钟。",
+        "en": "From 1 to 1440 minutes."
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "appeal",
+        "equals": true
+       }
+      },
+      {
+       "module": "ai",
+       "field": "appeal_deadline",
+       "control": "duration",
+       "presets": [
+        0,
+        3600,
+        86400
+       ],
+       "units": [
+        "m",
+        "h",
+        "d"
+       ],
+       "label": {
+        "zh-TW": "自助解封期限",
+        "zh-CN": "自助解封期限",
+        "en": "Deadline"
+       },
+       "zero_label": {
+        "zh-TW": "不限",
+        "zh-CN": "不限",
+        "en": "No limit"
+       },
+       "help": {
+        "zh-TW": "被禁言後多久內可以自助解封；選「不限」就一直可以。1 分鐘到 30 天。",
+        "zh-CN": "被禁言后多久内可以自助解封；选「不限」就一直可以。1 分钟到 30 天。",
+        "en": "How long after the mute it may be undone; No limit always. A minute to 30 days."
+       },
+       "show_if": {
+        "module": "ai",
+        "field": "appeal",
+        "equals": true
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "管理員測試",
+      "zh-CN": "管理员测试",
+      "en": "Trials"
+     },
+     "rows": [
+      {
+       "module": "ai",
+       "field": "test_word",
+       "label": {
+        "zh-TW": "測試關鍵字",
+        "zh-CN": "测试关键词",
+        "en": "Trial word"
+       },
+       "help": {
+        "zh-TW": "在群裡發「關鍵字 文字」或回覆一則訊息發關鍵字，就看 AI 怎麼判；不能有空白。",
+        "zh-CN": "在群里发「关键词 文字」或回复一条消息发关键词，就看 AI 怎么判；不能有空格。",
+        "en": "Send the word and some text, or reply to a message with it, to see the AI's verdict; no spaces."
+       }
+      },
+      {
+       "module": "ai",
+       "field": "test_acts",
+       "label": {
+        "zh-TW": "測到廣告直接處置",
+        "zh-CN": "测到广告直接处置",
+        "en": "Act on an ad found"
+       },
+       "help": {
+        "zh-TW": "回覆訊息測試時，AI 也判成廣告就刪除並封禁發訊息的人。",
+        "zh-CN": "回复消息测试时，AI 也判成广告就删除并封禁发消息的人。",
+        "en": "When a trial on a reply finds an ad too, its sender is removed and banned."
+       }
+      },
+      {
+       "link": {
+        "page": "memory",
+        "title": {
+         "zh-TW": "AI 記憶庫",
+         "zh-CN": "AI 记忆库",
+         "en": "AI memory"
+        },
+        "description": {
+         "zh-TW": "AI 學過的廣告樣式與誤判，所有群共用。",
+         "zh-CN": "AI 学过的广告样式与误判，所有群共用。",
+         "en": "The ad patterns and mistakes the AI learned, for every group."
+        },
+        "scope": "account"
+       },
+       "show_if": {
+        "flag": "ai",
+        "equals": true
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "aichat": {
+   "kind": "settings",
+   "toggle": {
+    "module": "aichat",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "成員 @機器人 提問，機器人用業主的 AI 回答；也可以每日抽籤、貼紙骰子互動。",
+    "zh-CN": "成员 @机器人 提问，机器人用业主的 AI 回答；也可以每日抽签、贴纸骰子互动。",
+    "en": "Members ask the bot by @mention and it answers with the owners' AI; daily fortunes and sticker or dice play too."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "AI 聊天還沒就緒：請業主先在私聊發 /ai 填入 API、設定聊天模型並開啟總開關，這裡才能開啟。",
+         "zh-CN": "AI 聊天还没就绪：请业主先在私聊发 /ai 填入 API、设置聊天模型并开启总开关，这里才能开启。",
+         "en": "AI chat is not ready: the owner fills in the API, sets a chat model and switches AI on with /ai in private chat first."
+        }
+       },
+       "show_if": {
+        "module": "aichat",
+        "status": "service.chat",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "誰能用、怎麼叫",
+      "zh-CN": "谁能用、怎么叫",
+      "en": "Who and how"
+     },
+     "rows": [
+      {
+       "module": "aichat",
+       "field": "who",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "誰能用",
+        "zh-CN": "谁能用",
+        "en": "Who may ask"
+       },
+       "options": [
+        {
+         "value": "all",
+         "label": {
+          "zh-TW": "所有人",
+          "zh-CN": "所有人",
+          "en": "Everyone"
+         }
+        },
+        {
+         "value": "admins",
+         "label": {
+          "zh-TW": "僅管理員",
+          "zh-CN": "仅管理员",
+          "en": "Admins only"
+         }
+        }
+       ]
+      },
+      {
+       "module": "aichat",
+       "field": "mention",
+       "label": {
+        "zh-TW": "@機器人時回答",
+        "zh-CN": "@机器人时回答",
+        "en": "Answer an @mention"
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "reply",
+       "label": {
+        "zh-TW": "回覆 AI 時接著回答",
+        "zh-CN": "回复 AI 时接着回答",
+        "en": "Answer replies to its answers"
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "stream",
+       "label": {
+        "zh-TW": "邊生成邊顯示",
+        "zh-CN": "边生成边显示",
+        "en": "Show as it writes"
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "interactions",
+       "label": {
+        "zh-TW": "貼紙與骰子互動",
+        "zh-CN": "贴纸与骰子互动",
+        "en": "Sticker and dice play"
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "fortune",
+       "label": {
+        "zh-TW": "每日抽籤",
+        "zh-CN": "每日抽签",
+        "en": "Daily fortune"
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "fortune_words",
+       "label": {
+        "zh-TW": "抽籤關鍵詞",
+        "zh-CN": "抽签关键词",
+        "en": "Fortune words"
+       },
+       "show_if": {
+        "module": "aichat",
+        "field": "fortune",
+        "equals": true
+       }
+      },
+      {
+       "callout": {
+        "tone": "info",
+        "text": {
+         "zh-TW": "開啟時「@機器人時回答」與「每日抽籤」至少要留一種。",
+         "zh-CN": "开启时「@机器人时回答」与「每日抽签」至少要留一种。",
+         "en": "While on, keep @mention answers or the daily fortune at least."
+        }
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "aichat",
+          "field": "mention",
+          "equals": false
+         },
+         {
+          "module": "aichat",
+          "field": "fortune",
+          "equals": false
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "人設",
+      "zh-CN": "人设",
+      "en": "Persona"
+     },
+     "rows": [
+      {
+       "module": "aichat",
+       "field": "prompt",
+       "control": "textarea",
+       "rows": 5,
+       "label": {
+        "zh-TW": "提示詞",
+        "zh-CN": "提示词",
+        "en": "Prompt"
+       },
+       "help": {
+        "zh-TW": "最多 500 字；可用 {USER}、{GROUP}、{BOT_NAME}。留空＝內建人設。",
+        "zh-CN": "最多 500 字；可用 {USER}、{GROUP}、{BOT_NAME}。留空＝内置人设。",
+        "en": "Up to 500 characters; {USER}, {GROUP} and {BOT_NAME} may be used. Empty is the built-in persona."
+       },
+       "placeholder": {
+        "zh-TW": "例如：你是本群的客服小幫手，回答要簡短親切。",
+        "zh-CN": "例如：你是本群的客服小帮手，回答要简短亲切。",
+        "en": "e.g. You are this group's helpful assistant; keep answers short and warm."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "頻率限制",
+      "zh-CN": "频率限制",
+      "en": "Limits"
+     },
+     "rows": [
+      {
+       "module": "aichat",
+       "field": "user_limit",
+       "control": "number",
+       "presets": [
+        1,
+        3,
+        5,
+        10
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "每人每分鐘最多提問",
+        "zh-CN": "每人每分钟最多提问",
+        "en": "Per member a minute"
+       },
+       "help": {
+        "zh-TW": "1 到 20 次。",
+        "zh-CN": "1 到 20 次。",
+        "en": "From 1 to 20."
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "group_limit",
+       "control": "number",
+       "presets": [
+        5,
+        8,
+        15,
+        30
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "全群每分鐘最多回答",
+        "zh-CN": "全群每分钟最多回答",
+        "en": "For the group a minute"
+       },
+       "help": {
+        "zh-TW": "1 到 60 次。",
+        "zh-CN": "1 到 60 次。",
+        "en": "From 1 to 60."
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "user_daily",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不限",
+          "zh-CN": "不限",
+          "en": "No limit"
+         }
+        },
+        10,
+        20,
+        50
+       ],
+       "unit": {
+        "zh-TW": "次",
+        "zh-CN": "次",
+        "en": "times"
+       },
+       "label": {
+        "zh-TW": "每人 24 小時最多提問",
+        "zh-CN": "每人 24 小时最多提问",
+        "en": "Per member a day"
+       },
+       "help": {
+        "zh-TW": "0＝不限；最多 1000 次。",
+        "zh-CN": "0＝不限；最多 1000 次。",
+        "en": "0 = no limit; 1000 at most."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "記憶與回答",
+      "zh-CN": "记忆与回答",
+      "en": "Memory and answers"
+     },
+     "rows": [
+      {
+       "module": "aichat",
+       "field": "context_turns",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不記",
+          "zh-CN": "不记",
+          "en": "None"
+         }
+        },
+        3,
+        5,
+        10
+       ],
+       "unit": {
+        "zh-TW": "輪",
+        "zh-CN": "轮",
+        "en": "turns"
+       },
+       "label": {
+        "zh-TW": "記住最近幾輪對話",
+        "zh-CN": "记住最近几轮对话",
+        "en": "Turns remembered"
+       },
+       "help": {
+        "zh-TW": "0＝不記；最多 10 輪。",
+        "zh-CN": "0＝不记；最多 10 轮。",
+        "en": "0 = none; 10 at most."
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "context_minutes",
+       "control": "number",
+       "presets": [
+        10,
+        30,
+        60,
+        1440
+       ],
+       "unit": {
+        "zh-TW": "分鐘",
+        "zh-CN": "分钟",
+        "en": "min"
+       },
+       "label": {
+        "zh-TW": "對話記憶保留",
+        "zh-CN": "对话记忆保留",
+        "en": "Remembered for"
+       },
+       "help": {
+        "zh-TW": "1 到 1440 分鐘。",
+        "zh-CN": "1 到 1440 分钟。",
+        "en": "From 1 to 1440 minutes."
+       },
+       "show_if": {
+        "module": "aichat",
+        "field": "context_turns",
+        "not_equals": 0
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "max_chars",
+       "control": "number",
+       "presets": [
+        100,
+        300,
+        800
+       ],
+       "unit": {
+        "zh-TW": "字",
+        "zh-CN": "字",
+        "en": "chars"
+       },
+       "label": {
+        "zh-TW": "回答最長字數",
+        "zh-CN": "回答最长字数",
+        "en": "Longest answer"
+       },
+       "help": {
+        "zh-TW": "50 到 2000 字。",
+        "zh-CN": "50 到 2000 字。",
+        "en": "From 50 to 2000."
+       }
+      },
+      {
+       "module": "aichat",
+       "field": "delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "回答自動刪除",
+        "zh-CN": "回答自动删除",
+        "en": "Delete answers after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "floodgate": {
+   "kind": "settings",
+   "description": {
+    "zh-TW": "短時間內大量進群時自動啟動：新人照順序排隊，同時只讓固定人數驗證，前面的人驗證完才輪到下一位；排隊清空、進群人數降下來後自動回到一般模式。",
+    "zh-CN": "短时间内大量进群时自动启动：新人照顺序排队，同时只让固定人数验证，前面的人验证完才轮到下一位；排队清空、进群人数降下来后自动回到一般模式。",
+    "en": "Starts by itself when many join at once: newcomers queue in order and only so many answer at a time; back to normal once the queue is empty and arrivals slow down."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "入群驗證關閉時不排隊，只暫停每人一則的歡迎訊息。",
+         "zh-CN": "入群验证关闭时不排队，只暂停每人一条的欢迎消息。",
+         "en": "With join verification off nothing queues; only the one-per-member welcomes pause."
+        }
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "enabled",
+        "equals": false
+       }
+      },
+      {
+       "facts": {
+        "module": "floodgate",
+        "items": [
+         {
+          "label": {
+           "zh-TW": "狀態",
+           "zh-CN": "状态",
+           "en": "Now"
+          },
+          "path": "queue.on",
+          "format": "bool",
+          "on": {
+           "zh-TW": "防洪排隊中",
+           "zh-CN": "防洪排队中",
+           "en": "Queue on"
+          },
+          "off": {
+           "zh-TW": "一般模式",
+           "zh-CN": "一般模式",
+           "en": "Normal"
+          }
+         },
+         {
+          "label": {
+           "zh-TW": "排隊中",
+           "zh-CN": "排队中",
+           "en": "Waiting"
+          },
+          "path": "queue.waiting"
+         },
+         {
+          "label": {
+           "zh-TW": "驗證中",
+           "zh-CN": "验证中",
+           "en": "Answering"
+          },
+          "path": "queue.answering"
+         },
+         {
+          "label": {
+           "zh-TW": "近一分鐘通過",
+           "zh-CN": "近一分钟通过",
+           "en": "Passed in a minute"
+          },
+          "path": "queue.passed"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "什麼時候啟動",
+      "zh-CN": "什么时候启动",
+      "en": "When it starts"
+     },
+     "description": {
+      "zh-TW": "這麼多秒內有這麼多人進群就啟動；排隊期間不看自動放行條件，一律驗證。",
+      "zh-CN": "这么多秒内有这么多人进群就启动；排队期间不看自动放行条件，一律验证。",
+      "en": "That many arrivals within that time start it; while it is on, auto-pass is ignored and everyone is checked."
+     },
+     "rows": [
+      {
+       "module": "floodgate",
+       "field": "trigger_count",
+       "control": "number",
+       "presets": [
+        10,
+        30,
+        100
+       ],
+       "unit": {
+        "zh-TW": "人",
+        "zh-CN": "人",
+        "en": "people"
+       },
+       "label": {
+        "zh-TW": "觸發人數",
+        "zh-CN": "触发人数",
+        "en": "Arrivals"
+       },
+       "help": {
+        "zh-TW": "2 到 1000 人。",
+        "zh-CN": "2 到 1000 人。",
+        "en": "From 2 to 1000."
+       }
+      },
+      {
+       "module": "floodgate",
+       "field": "trigger_seconds",
+       "control": "number",
+       "presets": [
+        30,
+        60,
+        300
+       ],
+       "unit": {
+        "zh-TW": "秒",
+        "zh-CN": "秒",
+        "en": "s"
+       },
+       "label": {
+        "zh-TW": "在幾秒內",
+        "zh-CN": "在几秒内",
+        "en": "Within"
+       },
+       "help": {
+        "zh-TW": "10 到 3600 秒。",
+        "zh-CN": "10 到 3600 秒。",
+        "en": "From 10 to 3600 seconds."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "同時驗證人數",
+      "zh-CN": "同时验证人数",
+      "en": "Answering at once"
+     },
+     "rows": [
+      {
+       "module": "floodgate",
+       "field": "slots_private",
+       "control": "number",
+       "presets": [
+        20,
+        50,
+        100
+       ],
+       "unit": {
+        "zh-TW": "人",
+        "zh-CN": "人",
+        "en": "people"
+       },
+       "label": {
+        "zh-TW": "私聊作答",
+        "zh-CN": "私聊作答",
+        "en": "In private"
+       },
+       "help": {
+        "zh-TW": "1 到 500 人。",
+        "zh-CN": "1 到 500 人。",
+        "en": "From 1 to 500."
+       }
+      },
+      {
+       "module": "floodgate",
+       "field": "slots_group",
+       "control": "number",
+       "presets": [
+        5,
+        10,
+        15
+       ],
+       "unit": {
+        "zh-TW": "人",
+        "zh-CN": "人",
+        "en": "people"
+       },
+       "label": {
+        "zh-TW": "群內作答",
+        "zh-CN": "群内作答",
+        "en": "In the group"
+       },
+       "help": {
+        "zh-TW": "1 到 50 人。",
+        "zh-CN": "1 到 50 人。",
+        "en": "From 1 to 50."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "相關設定",
+      "zh-CN": "相关设置",
+      "en": "Related"
+     },
+     "rows": [
+      {
+       "link": {
+        "page": "verification",
+        "title": {
+         "zh-TW": "入群驗證",
+         "zh-CN": "入群验证",
+         "en": "Verification"
+        },
+        "description": {
+         "zh-TW": "驗證方式、時限與自動放行條件。",
+         "zh-CN": "验证方式、时限与自动放行条件。",
+         "en": "The check, its time and auto-pass."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "invite": {
+   "kind": "settings",
+   "toggle": {
+    "module": "invite",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "成員在群裡發 /link 就拿到自己的專屬邀請連結，誰邀請了多少人都會記下來；可以搭配積分和邀請抽獎。",
+    "zh-CN": "成员在群里发 /link 就拿到自己的专属邀请链接，谁邀请了多少人都会记下来；可以搭配积分和邀请抽奖。",
+    "en": "Members send /link for their own invite link and who invited how many is counted; it goes with points and invite lotteries."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「邀請成員」權限：邀請連結開不了，也產生不了連結。",
+         "zh-CN": "机器人没有「邀请成员」权限：邀请链接开不了，也生成不了链接。",
+         "en": "The bot cannot invite members: invite links cannot be turned on or made."
+        }
+       },
+       "show_if": {
+        "rights": "invite",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "連結",
+      "zh-CN": "链接",
+      "en": "Links"
+     },
+     "rows": [
+      {
+       "module": "invite",
+       "field": "notify",
+       "label": {
+        "zh-TW": "邀請提醒",
+        "zh-CN": "邀请提醒",
+        "en": "Announce invites"
+       },
+       "help": {
+        "zh-TW": "有人透過邀請連結進群時，在群裡提一句是誰邀請的。",
+        "zh-CN": "有人通过邀请链接进群时，在群里提一句是谁邀请的。",
+        "en": "Say in the group who invited a newcomer."
+       }
+      },
+      {
+       "module": "invite",
+       "field": "expire_days",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "無限制",
+          "zh-CN": "无限制",
+          "en": "Never"
+         }
+        },
+        1,
+        7,
+        30
+       ],
+       "unit": {
+        "zh-TW": "天",
+        "zh-CN": "天",
+        "en": "days"
+       },
+       "label": {
+        "zh-TW": "連結過期",
+        "zh-CN": "链接过期",
+        "en": "Links expire after"
+       },
+       "help": {
+        "zh-TW": "0＝不過期；最多 365 天。",
+        "zh-CN": "0＝不过期；最多 365 天。",
+        "en": "0 = never; 365 days at most."
+       }
+      },
+      {
+       "module": "invite",
+       "field": "member_limit",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "無限制",
+          "zh-CN": "无限制",
+          "en": "No limit"
+         }
+        },
+        10,
+        50,
+        100,
+        1000
+       ],
+       "unit": {
+        "zh-TW": "人",
+        "zh-CN": "人",
+        "en": "people"
+       },
+       "label": {
+        "zh-TW": "每條連結最多邀請",
+        "zh-CN": "每条链接最多邀请",
+        "en": "People per link"
+       },
+       "help": {
+        "zh-TW": "0＝不限；最多 99999 人。",
+        "zh-CN": "0＝不限；最多 99999 人。",
+        "en": "0 = no limit; 99999 at most."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "邀請紀錄",
+      "zh-CN": "邀请记录",
+      "en": "Invites"
+     },
+     "rows": [
+      {
+       "link": {
+        "page": "invite-links",
+        "title": {
+         "zh-TW": "邀請連結名單",
+         "zh-CN": "邀请链接名单",
+         "en": "Invite link list"
+        },
+        "description": {
+         "zh-TW": "誰邀請了多少人、匯出、清空資料與重置連結。",
+         "zh-CN": "谁邀请了多少人、导出、清空资料与重置链接。",
+         "en": "Who invited how many; export, clear the counts or reset the links."
+        },
+        "icon": "link"
+       }
+      },
+      {
+       "link": {
+        "page": "points",
+        "title": {
+         "zh-TW": "積分與簽到",
+         "zh-CN": "积分与签到",
+         "en": "Points"
+        },
+        "description": {
+         "zh-TW": "每邀請一人得幾分。",
+         "zh-CN": "每邀请一人得几分。",
+         "en": "Points for each invite."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "memberwatch": {
+   "kind": "settings",
+   "description": {
+    "zh-TW": "成員改暱稱或用戶名時在群裡提醒，防止有人冒充；也能自動取消綁定頻道轉過來的置頂。",
+    "zh-CN": "成员改昵称或用户名时在群里提醒，防止有人冒充；也能自动取消绑定频道转过来的置顶。",
+    "en": "Says so in the group when a member changes their name or username, against impersonation; it can also unpin what the linked channel forwards."
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "監聽",
+      "zh-CN": "监听",
+      "en": "Watch"
+     },
+     "rows": [
+      {
+       "module": "memberwatch",
+       "field": "watch_name",
+       "label": {
+        "zh-TW": "監聽暱稱變更",
+        "zh-CN": "监听昵称变更",
+        "en": "Name changes"
+       }
+      },
+      {
+       "module": "memberwatch",
+       "field": "watch_username",
+       "label": {
+        "zh-TW": "監聽用戶名變更",
+        "zh-CN": "监听用户名变更",
+        "en": "Username changes"
+       }
+      },
+      {
+       "module": "memberwatch",
+       "field": "notice_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "提醒自動刪除",
+        "zh-CN": "提醒自动删除",
+        "en": "Delete notices after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "頻道",
+      "zh-CN": "频道",
+      "en": "Channel"
+     },
+     "rows": [
+      {
+       "module": "memberwatch",
+       "field": "unpin_channel",
+       "label": {
+        "zh-TW": "取消綁定頻道訊息置頂",
+        "zh-CN": "取消绑定频道消息置顶",
+        "en": "Unpin the linked channel's posts"
+       },
+       "help": {
+        "zh-TW": "綁定的頻道發文自動轉進群並置頂時，機器人把置頂取消。",
+        "zh-CN": "绑定的频道发文自动转进群并置顶时，机器人把置顶取消。",
+        "en": "When the linked channel's post lands pinned in the group, the bot unpins it."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "pin",
+          "equals": false
+         },
+         {
+          "module": "memberwatch",
+          "field": "unpin_channel",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「置頂訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「置顶消息」权限，开不了这一项。",
+         "en": "The bot cannot pin messages, so this cannot be turned on."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "成員與紀錄",
+      "zh-CN": "成员与记录",
+      "en": "Members and records"
+     },
+     "rows": [
+      {
+       "link": {
+        "page": "members",
+        "title": {
+         "zh-TW": "成員",
+         "zh-CN": "成员",
+         "en": "Members"
+        },
+        "description": {
+         "zh-TW": "成員清單與處置。",
+         "zh-CN": "成员清单与处置。",
+         "en": "The member list and actions."
+        }
+       }
+      },
+      {
+       "link": {
+        "page": "modlog",
+        "title": {
+         "zh-TW": "處置紀錄",
+         "zh-CN": "处置记录",
+         "en": "Moderation log"
+        },
+        "description": {
+         "zh-TW": "誰被警告、禁言、封禁。",
+         "zh-CN": "谁被警告、禁言、封禁。",
+         "en": "Who was warned, muted or banned."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "toggle": {
+   "kind": "settings",
+   "toggle": {
+    "module": "toggle",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "管理員在群裡發關鍵字就關群（全員禁言）或開群，可以順便發一則提示。",
+    "zh-CN": "管理员在群里发关键词就关群（全员禁言）或开群，可以顺便发一条提示。",
+    "en": "An admin's keyword in the group closes it (everyone muted) or opens it, with a notice if you like."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限：開關群的任何設定（包括關閉）都存不進去。",
+         "zh-CN": "机器人没有「限制成员」权限：开关群的任何设置（包括关闭）都存不进去。",
+         "en": "The bot cannot restrict members: no setting here, not even turning it off, can be saved."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "關鍵字",
+      "zh-CN": "关键词",
+      "en": "Keywords"
+     },
+     "rows": [
+      {
+       "module": "toggle",
+       "field": "open_word",
+       "label": {
+        "zh-TW": "開群關鍵詞",
+        "zh-CN": "开群关键词",
+        "en": "Open word"
+       }
+      },
+      {
+       "module": "toggle",
+       "field": "close_word",
+       "label": {
+        "zh-TW": "關群關鍵詞",
+        "zh-CN": "关群关键词",
+        "en": "Close word"
+       }
+      },
+      {
+       "callout": {
+        "tone": "info",
+        "text": {
+         "zh-TW": "開啟時兩個關鍵詞都要有，而且不能相同。",
+         "zh-CN": "开启时两个关键词都要有，而且不能相同。",
+         "en": "While on, both words are needed and must differ."
+        }
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "提示",
+      "zh-CN": "提示",
+      "en": "Notices"
+     },
+     "description": {
+      "zh-TW": "設定過的提示目前只能修改，不能清除。",
+      "zh-CN": "设置过的提示目前只能修改，不能清除。",
+      "en": "A notice once set can be changed but not removed."
+     },
+     "rows": [
+      {
+       "module": "toggle",
+       "field": "open_notice",
+       "label": {
+        "zh-TW": "開群提示",
+        "zh-CN": "开群提示",
+        "en": "On opening"
+       },
+       "help": {
+        "zh-TW": "開群時在群裡發的訊息，可以帶圖片或影片。",
+        "zh-CN": "开群时在群里发的消息，可以带图片或视频。",
+        "en": "Sent when the group opens; a photo or video may go with it."
+       },
+       "kinds": [
+        "photo",
+        "video",
+        "animation",
+        "document"
+       ]
+      },
+      {
+       "module": "toggle",
+       "field": "close_notice",
+       "label": {
+        "zh-TW": "關群提示",
+        "zh-CN": "关群提示",
+        "en": "On closing"
+       },
+       "help": {
+        "zh-TW": "關群時在群裡發的訊息，可以帶圖片或影片。",
+        "zh-CN": "关群时在群里发的消息，可以带图片或视频。",
+        "en": "Sent when the group closes; a photo or video may go with it."
+       },
+       "kinds": [
+        "photo",
+        "video",
+        "animation",
+        "document"
+       ]
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "群組狀態",
+      "zh-CN": "群组状态",
+      "en": "Group state"
+     },
+     "rows": [
+      {
+       "facts": {
+        "module": "toggle",
+        "items": [
+         {
+          "path": "group_state",
+          "format": "text"
+         }
+        ]
+       },
+       "label": {
+        "zh-TW": "目前狀態",
+        "zh-CN": "目前状态",
+        "en": "Now"
+       }
+      },
+      {
+       "action": {
+        "module": "toggle",
+        "call": "check",
+        "label": {
+         "zh-TW": "重新查驗群組權限",
+         "zh-CN": "重新查验群组权限",
+         "en": "Check again"
+        },
+        "button": {
+         "zh-TW": "重新查驗",
+         "zh-CN": "重新查验",
+         "en": "Check"
+        },
+        "help": {
+         "zh-TW": "向 Telegram 確認群組目前是開還是關；上一次開關群沒有確認結果時用。",
+         "zh-CN": "向 Telegram 确认群组目前是开还是关；上一次开关群没有确认结果时用。",
+         "en": "Asks Telegram whether the group is open or closed, for when the last change was left unconfirmed."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "delete": {
+   "kind": "settings",
+   "description": {
+    "zh-TW": "自動刪掉系統訊息、/link 的回覆與指定種類的媒體；管理員與群主的媒體也刪，只有白名單的會留下。",
+    "zh-CN": "自动删掉系统消息、/link 的回复与指定种类的媒体；管理员与群主的媒体也删，只有白名单的会留下。",
+    "en": "Removes service messages, /link's answers and the chosen media kinds, the admins' and the owner's too; only the whitelist's stay."
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "系統訊息",
+      "zh-CN": "系统消息",
+      "en": "Service messages"
+     },
+     "description": {
+      "zh-TW": "開啟的種類，機器人會刪掉群裡對應的系統訊息。",
+      "zh-CN": "开启的种类，机器人会删掉群里对应的系统消息。",
+      "en": "The bot removes the service messages of the kinds that are on."
+     },
+     "rows": [
+      {
+       "module": "delete",
+       "field": "join",
+       "label": {
+        "zh-TW": "入群訊息",
+        "zh-CN": "入群消息",
+        "en": "Joins"
+       }
+      },
+      {
+       "module": "delete",
+       "field": "leave",
+       "label": {
+        "zh-TW": "退群訊息",
+        "zh-CN": "退群消息",
+        "en": "Leaves"
+       }
+      },
+      {
+       "module": "delete",
+       "field": "boost",
+       "label": {
+        "zh-TW": "助推訊息",
+        "zh-CN": "助推消息",
+        "en": "Boosts"
+       }
+      },
+      {
+       "module": "delete",
+       "field": "pin",
+       "label": {
+        "zh-TW": "置頂訊息",
+        "zh-CN": "置顶消息",
+        "en": "Pins"
+       }
+      },
+      {
+       "module": "delete",
+       "field": "photo",
+       "label": {
+        "zh-TW": "修改頭像",
+        "zh-CN": "修改头像",
+        "en": "Photo changes"
+       }
+      },
+      {
+       "module": "delete",
+       "field": "title",
+       "label": {
+        "zh-TW": "修改名稱",
+        "zh-CN": "修改名称",
+        "en": "Title changes"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "邀請連結訊息",
+      "zh-CN": "邀请链接消息",
+      "en": "Invite link replies"
+     },
+     "rows": [
+      {
+       "module": "delete",
+       "field": "invite_link",
+       "label": {
+        "zh-TW": "刪除 /link 的回覆",
+        "zh-CN": "删除 /link 的回复",
+        "en": "Delete /link's answers"
+       }
+      },
+      {
+       "module": "delete",
+       "field": "invite_link_after",
+       "control": "duration",
+       "presets": [
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "多久後刪除",
+        "zh-CN": "多久后删除",
+        "en": "After"
+       },
+       "help": {
+        "zh-TW": "1 秒到 48 小時；沒設定時是 5 分鐘。",
+        "zh-CN": "1 秒到 48 小时；没设置时是 5 分钟。",
+        "en": "From a second to 48 hours; 5 minutes unless set."
+       },
+       "show_if": {
+        "module": "delete",
+        "field": "invite_link",
+        "equals": true
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "已編輯訊息",
+      "zh-CN": "已编辑消息",
+      "en": "Edited messages"
+     },
+     "rows": [
+      {
+       "module": "delete",
+       "field": "edited",
+       "label": {
+        "zh-TW": "刪除已編輯訊息",
+        "zh-CN": "删除已编辑消息",
+        "en": "Delete edited messages"
+       },
+       "help": {
+        "zh-TW": "成員改過內容的訊息立刻刪除、不通知；管理員和白名單不刪。",
+        "zh-CN": "成员改过内容的消息立刻删除、不通知；管理员和白名单不删。",
+        "en": "A member's message goes at once, without notice, once its content is changed; administrators' and whitelisted members' stay."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "媒體",
+      "zh-CN": "媒体",
+      "en": "Media"
+     },
+     "rows": [
+      {
+       "module": "delete",
+       "field": "media_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "媒體刪除",
+        "zh-CN": "媒体删除",
+        "en": "Delete media after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "媒體發出多久後刪除；選「不刪除」就關閉。",
+        "zh-CN": "媒体发出多久后删除；选「不删除」就关闭。",
+        "en": "How long after posting; Keep turns it off."
+       }
+      },
+      {
+       "module": "delete",
+       "field": "media_toggle",
+       "control": "kinds",
+       "label": {
+        "zh-TW": "刪除種類",
+        "zh-CN": "删除种类",
+        "en": "Kinds"
+       },
+       "options": [
+        {
+         "value": "video",
+         "label": {
+          "zh-TW": "影片 MP4",
+          "zh-CN": "视频 MP4",
+          "en": "Video (MP4)"
+         }
+        },
+        {
+         "value": "animation",
+         "label": {
+          "zh-TW": "GIF",
+          "zh-CN": "GIF",
+          "en": "GIF"
+         }
+        },
+        {
+         "value": "photo",
+         "label": {
+          "zh-TW": "圖片",
+          "zh-CN": "图片",
+          "en": "Photo"
+         }
+        },
+        {
+         "value": "sticker",
+         "label": {
+          "zh-TW": "貼紙",
+          "zh-CN": "贴纸",
+          "en": "Sticker"
+         }
+        },
+        {
+         "value": "document",
+         "label": {
+          "zh-TW": "檔案",
+          "zh-CN": "文件",
+          "en": "File"
+         }
+        },
+        {
+         "value": "voice",
+         "label": {
+          "zh-TW": "語音",
+          "zh-CN": "语音",
+          "en": "Voice"
+         }
+        },
+        {
+         "value": "video_note",
+         "label": {
+          "zh-TW": "圓形影片",
+          "zh-CN": "圆形视频",
+          "en": "Video note"
+         }
+        },
+        {
+         "value": "audio",
+         "label": {
+          "zh-TW": "音樂",
+          "zh-CN": "音乐",
+          "en": "Audio"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "點一下切換；至少保留一種。影片一律是 MP4、GIF 一律是 GIF，和上傳的格式無關。",
+        "zh-CN": "点一下切换；至少保留一种。视频一律是 MP4、GIF 一律是 GIF，和上传的格式无关。",
+        "en": "Tap to switch; keep one at least. Videos always arrive as MP4 and GIFs as GIF, whatever was uploaded."
+       },
+       "show_if": {
+        "module": "delete",
+        "field": "media_after",
+        "not_equals": 0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "query": {
+   "kind": "settings",
+   "description": {
+    "zh-TW": "群裡打指令或發地址就查匯率、幣價與鏈上資產；每一種查詢各自開關、各自決定結果多久刪除。",
+    "zh-CN": "群里打指令或发地址就查汇率、币价与链上资产；每一种查询各自开关、各自决定结果多久删除。",
+    "en": "Rates, coin prices and on-chain assets on request in the group; each lookup has its own switch and its own deletion time."
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "回覆方式",
+      "zh-CN": "回复方式",
+      "en": "Answers"
+     },
+     "rows": [
+      {
+       "module": "query",
+       "field": "reply_private",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "結果回在哪裡",
+        "zh-CN": "结果回在哪里",
+        "en": "Answer"
+       },
+       "options": [
+        {
+         "value": false,
+         "label": {
+          "zh-TW": "群裡",
+          "zh-CN": "群里",
+          "en": "In the group"
+         }
+        },
+        {
+         "value": true,
+         "label": {
+          "zh-TW": "私訊發指令的人",
+          "zh-CN": "私信发指令的人",
+          "en": "Privately"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "私訊時，沒對機器人按過「開始」的人收不到。",
+        "zh-CN": "私信时，没对机器人按过「开始」的人收不到。",
+        "en": "Privately, whoever never started the bot gets nothing."
+       }
+      },
+      {
+       "module": "query",
+       "field": "address_private",
+       "label": {
+        "zh-TW": "地址隱私",
+        "zh-CN": "地址隐私",
+        "en": "Address privacy"
+       },
+       "help": {
+        "zh-TW": "刪掉發地址的訊息，結果也不引用它。",
+        "zh-CN": "删掉发地址的消息，结果也不引用它。",
+        "en": "The message that posted an address is deleted and the answer does not quote it."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "查詢種類",
+      "zh-CN": "查询种类",
+      "en": "Lookups"
+     },
+     "rows": [
+      {
+       "module": "query",
+       "field": "rate_enabled",
+       "label": {
+        "zh-TW": "Z0 匯率報價",
+        "zh-CN": "Z0 汇率报价",
+        "en": "Z0 exchange rate"
+       },
+       "help": {
+        "zh-TW": "群裡發「Z0」查 USDT 的匯率報價。",
+        "zh-CN": "群里发「Z0」查 USDT 的汇率报价。",
+        "en": "Z0 in the group gives the USDT rate."
+       }
+      },
+      {
+       "module": "query",
+       "field": "rate_delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "結果自動刪除",
+        "zh-CN": "结果自动删除",
+        "en": "Delete answers after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       },
+       "show_if": {
+        "module": "query",
+        "field": "rate_enabled",
+        "equals": true
+       }
+      },
+      {
+       "module": "query",
+       "field": "tron_enabled",
+       "label": {
+        "zh-TW": "地址識別查詢",
+        "zh-CN": "地址识别查询",
+        "en": "Address lookup"
+       },
+       "help": {
+        "zh-TW": "群裡發 TRON 地址，就查它的餘額與交易。",
+        "zh-CN": "群里发 TRON 地址，就查它的余额与交易。",
+        "en": "A TRON address in the group gets its balance and transfers."
+       }
+      },
+      {
+       "module": "query",
+       "field": "tron_delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "結果自動刪除",
+        "zh-CN": "结果自动删除",
+        "en": "Delete answers after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       },
+       "show_if": {
+        "module": "query",
+        "field": "tron_enabled",
+        "equals": true
+       }
+      },
+      {
+       "module": "query",
+       "field": "trx_enabled",
+       "label": {
+        "zh-TW": "TRX 價格查詢",
+        "zh-CN": "TRX 价格查询",
+        "en": "TRX price"
+       }
+      },
+      {
+       "module": "query",
+       "field": "trx_delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "結果自動刪除",
+        "zh-CN": "结果自动删除",
+        "en": "Delete answers after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       },
+       "show_if": {
+        "module": "query",
+        "field": "trx_enabled",
+        "equals": true
+       }
+      },
+      {
+       "module": "query",
+       "field": "coin_enabled",
+       "label": {
+        "zh-TW": "幣種價格查詢",
+        "zh-CN": "币种价格查询",
+        "en": "Coin prices"
+       }
+      },
+      {
+       "module": "query",
+       "field": "coin_delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "結果自動刪除",
+        "zh-CN": "结果自动删除",
+        "en": "Delete answers after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       },
+       "show_if": {
+        "module": "query",
+        "field": "coin_enabled",
+        "equals": true
+       }
+      },
+      {
+       "module": "query",
+       "field": "ton_enabled",
+       "label": {
+        "zh-TW": "TON 地址資產查詢",
+        "zh-CN": "TON 地址资产查询",
+        "en": "TON address assets"
+       }
+      },
+      {
+       "module": "query",
+       "field": "ton_delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "結果自動刪除",
+        "zh-CN": "结果自动删除",
+        "en": "Delete answers after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       },
+       "show_if": {
+        "module": "query",
+        "field": "ton_enabled",
+        "equals": true
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "points": {
+   "kind": "settings",
+   "toggle": {
+    "module": "points",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "發言、簽到和邀請都能得積分；成員可以查自己的積分與排名，積分也能拿來抽獎。",
+    "zh-CN": "发言、签到和邀请都能得积分；成员可以查自己的积分与排名，积分也能拿来抽奖。",
+    "en": "Points for messages, check-ins and invites; members look up their points and rank, and points go to lotteries."
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "簽到",
+      "zh-CN": "签到",
+      "en": "Check-in"
+     },
+     "rows": [
+      {
+       "module": "points",
+       "field": "checkin_points",
+       "control": "number",
+       "presets": [
+        1,
+        5,
+        10,
+        20
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "每日簽到",
+        "zh-CN": "每日签到",
+        "en": "Each check-in"
+       },
+       "help": {
+        "zh-TW": "0 到 10000 分。",
+        "zh-CN": "0 到 10000 分。",
+        "en": "From 0 to 10000."
+       }
+      },
+      {
+       "module": "points",
+       "field": "checkin_keyword",
+       "label": {
+        "zh-TW": "簽到關鍵詞",
+        "zh-CN": "签到关键词",
+        "en": "Check-in word"
+       },
+       "help": {
+        "zh-TW": "1 到 20 字，不能以 / 開頭。",
+        "zh-CN": "1 到 20 字，不能以 / 开头。",
+        "en": "1 to 20 characters, not starting with /."
+       }
+      },
+      {
+       "module": "points",
+       "field": "streak_bonus",
+       "control": "number",
+       "presets": [
+        0,
+        1,
+        2,
+        5
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "連續簽到每日加分",
+        "zh-CN": "连续签到每日加分",
+        "en": "Streak bonus a day"
+       }
+      },
+      {
+       "module": "points",
+       "field": "streak_cap",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "無",
+          "zh-CN": "无",
+          "en": "None"
+         }
+        },
+        7,
+        30
+       ],
+       "unit": {
+        "zh-TW": "天",
+        "zh-CN": "天",
+        "en": "days"
+       },
+       "label": {
+        "zh-TW": "連續獎勵上限",
+        "zh-CN": "连续奖励上限",
+        "en": "Bonus grows for"
+       },
+       "help": {
+        "zh-TW": "加分最多累加幾天；0 到 365。",
+        "zh-CN": "加分最多累加几天；0 到 365。",
+        "en": "Days the bonus grows; 0 to 365."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "發言",
+      "zh-CN": "发言",
+      "en": "Messages"
+     },
+     "rows": [
+      {
+       "module": "points",
+       "field": "message_points",
+       "control": "number",
+       "presets": [
+        0,
+        1,
+        2,
+        5
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "每則發言",
+        "zh-CN": "每条发言",
+        "en": "Each message"
+       },
+       "help": {
+        "zh-TW": "0 到 1000 分。",
+        "zh-CN": "0 到 1000 分。",
+        "en": "From 0 to 1000."
+       }
+      },
+      {
+       "module": "points",
+       "field": "message_daily_cap",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不限",
+          "zh-CN": "不限",
+          "en": "No limit"
+         }
+        },
+        50,
+        100,
+        200
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "發言積分每日上限",
+        "zh-CN": "发言积分每日上限",
+        "en": "Message points a day"
+       },
+       "help": {
+        "zh-TW": "0＝不限；最多 500。",
+        "zh-CN": "0＝不限；最多 500。",
+        "en": "0 = no limit; 500 at most."
+       }
+      },
+      {
+       "module": "points",
+       "field": "min_length",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不限",
+          "zh-CN": "不限",
+          "en": "Any"
+         }
+        },
+        2,
+        5,
+        10
+       ],
+       "unit": {
+        "zh-TW": "字",
+        "zh-CN": "字",
+        "en": "chars"
+       },
+       "label": {
+        "zh-TW": "發言最短字數",
+        "zh-CN": "发言最短字数",
+        "en": "Shortest message"
+       },
+       "help": {
+        "zh-TW": "短於這個字數不加分；0＝不限。",
+        "zh-CN": "短于这个字数不加分；0＝不限。",
+        "en": "Shorter ones earn nothing; 0 = any."
+       }
+      },
+      {
+       "module": "points",
+       "field": "ignore_stickers",
+       "label": {
+        "zh-TW": "貼圖不加分",
+        "zh-CN": "贴图不加分",
+        "en": "No points for stickers"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "邀請",
+      "zh-CN": "邀请",
+      "en": "Invites"
+     },
+     "rows": [
+      {
+       "module": "points",
+       "field": "invite_points",
+       "control": "number",
+       "presets": [
+        0,
+        1,
+        5,
+        10
+       ],
+       "unit": {
+        "zh-TW": "分",
+        "zh-CN": "分",
+        "en": "pts"
+       },
+       "label": {
+        "zh-TW": "每邀請一人",
+        "zh-CN": "每邀请一人",
+        "en": "Each invite"
+       },
+       "help": {
+        "zh-TW": "0 到 1000 分；要開啟邀請連結。",
+        "zh-CN": "0 到 1000 分；要开启邀请链接。",
+        "en": "From 0 to 1000; needs invite links on."
+       }
+      },
+      {
+       "module": "points",
+       "field": "invite_daily_limit",
+       "control": "number",
+       "presets": [
+        {
+         "value": 0,
+         "label": {
+          "zh-TW": "不限",
+          "zh-CN": "不限",
+          "en": "No limit"
+         }
+        },
+        5,
+        10,
+        50
+       ],
+       "unit": {
+        "zh-TW": "人",
+        "zh-CN": "人",
+        "en": "people"
+       },
+       "label": {
+        "zh-TW": "每日邀請積分人數上限",
+        "zh-CN": "每日邀请积分人数上限",
+        "en": "Invites counted a day"
+       },
+       "help": {
+        "zh-TW": "0＝不限；最多 10000。",
+        "zh-CN": "0＝不限；最多 10000。",
+        "en": "0 = no limit; 10000 at most."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "查詢",
+      "zh-CN": "查询",
+      "en": "Lookups"
+     },
+     "rows": [
+      {
+       "module": "points",
+       "field": "points_alias",
+       "label": {
+        "zh-TW": "積分查詢別名",
+        "zh-CN": "积分查询别名",
+        "en": "Points word"
+       },
+       "help": {
+        "zh-TW": "成員發這個詞也能查積分；1 到 20 字，可以留空。",
+        "zh-CN": "成员发这个词也能查积分；1 到 20 字，可以留空。",
+        "en": "Another word for looking up points; 1 to 20 characters, may be empty."
+       }
+      },
+      {
+       "module": "points",
+       "field": "rank_alias",
+       "label": {
+        "zh-TW": "排名查詢別名",
+        "zh-CN": "排名查询别名",
+        "en": "Rank word"
+       },
+       "help": {
+        "zh-TW": "成員發這個詞也能查排名；1 到 20 字，可以留空。",
+        "zh-CN": "成员发这个词也能查排名；1 到 20 字，可以留空。",
+        "en": "Another word for the ranking; may be empty."
+       }
+      },
+      {
+       "module": "points",
+       "field": "delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "查詢訊息自動刪除",
+        "zh-CN": "查询消息自动删除",
+        "en": "Delete lookups after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       }
+      },
+      {
+       "module": "points",
+       "field": "timezone",
+       "label": {
+        "zh-TW": "群組時區",
+        "zh-CN": "群组时区",
+        "en": "Time zone"
+       },
+       "help": {
+        "zh-TW": "每日簽到與每日上限照這個時區換日。",
+        "zh-CN": "每日签到与每日上限照这个时区换日。",
+        "en": "Days for check-ins and limits turn over in this zone."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "相關",
+      "zh-CN": "相关",
+      "en": "Related"
+     },
+     "rows": [
+      {
+       "link": {
+        "page": "points-ledger",
+        "title": {
+         "zh-TW": "積分管理",
+         "zh-CN": "积分管理",
+         "en": "Points ledger"
+        },
+        "description": {
+         "zh-TW": "查成員積分、加減分、看紀錄與清空資料。",
+         "zh-CN": "查成员积分、加减分、看记录与清空资料。",
+         "en": "Members' points: look up, add, take, history, clear."
+        },
+        "icon": "coins"
+       }
+      },
+      {
+       "link": {
+        "page": "lottery",
+        "title": {
+         "zh-TW": "抽獎",
+         "zh-CN": "抽奖",
+         "en": "Lotteries"
+        },
+        "description": {
+         "zh-TW": "用積分參加的抽獎。",
+         "zh-CN": "用积分参加的抽奖。",
+         "en": "Lotteries paid with points."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "card": {
+   "kind": "settings",
+   "toggle": {
+    "module": "card",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "成員 @某人 就叫出他的名片圖；尊貴與普通名單各有版式，名單外的人可以不出名片。",
+    "zh-CN": "成员 @某人 就叫出他的名片图；尊贵与普通名单各有版式，名单外的人可以不出名片。",
+    "en": "@mentioning someone brings up their card; the premium and regular lists each have a layout, and whoever is on neither may get none."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人要是群組管理員才能開啟名片。",
+         "zh-CN": "机器人要是群组管理员才能开启名片。",
+         "en": "The bot must be an administrator before cards can be turned on."
+        }
+       },
+       "show_if": {
+        "rights": "admin",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "誰能用",
+      "zh-CN": "谁能用",
+      "en": "Who"
+     },
+     "rows": [
+      {
+       "module": "card",
+       "field": "everyone_calls",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "誰能叫名片",
+        "zh-CN": "谁能叫名片",
+        "en": "Who may call cards"
+       },
+       "options": [
+        {
+         "value": true,
+         "label": {
+          "zh-TW": "所有人",
+          "zh-CN": "所有人",
+          "en": "Everyone"
+         }
+        },
+        {
+         "value": false,
+         "label": {
+          "zh-TW": "只有呼叫名單",
+          "zh-CN": "只有呼叫名单",
+          "en": "The caller list"
+         }
+        }
+       ]
+      },
+      {
+       "module": "card",
+       "field": "listed_only",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "沒加名單的人",
+        "zh-CN": "没加名单的人",
+        "en": "Whoever is on no list"
+       },
+       "options": [
+        {
+         "value": true,
+         "label": {
+          "zh-TW": "不出名片",
+          "zh-CN": "不出名片",
+          "en": "No card"
+         }
+        },
+        {
+         "value": false,
+         "label": {
+          "zh-TW": "出普通名片",
+          "zh-CN": "出普通名片",
+          "en": "A regular card"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "版式",
+      "zh-CN": "版式",
+      "en": "Layouts"
+     },
+     "rows": [
+      {
+       "module": "card",
+       "field": "style_vip",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "尊貴用戶",
+        "zh-CN": "尊贵用户",
+        "en": "Premium"
+       },
+       "options": [
+        {
+         "value": "glass"
+        },
+        {
+         "value": "terminal"
+        },
+        {
+         "value": "black_gold"
+        },
+        {
+         "value": "gold_ring"
+        },
+        {
+         "value": "blur"
+        }
+       ]
+      },
+      {
+       "module": "card",
+       "field": "style_normal",
+       "control": "segmented",
+       "label": {
+        "zh-TW": "普通用戶",
+        "zh-CN": "普通用户",
+        "en": "Regular"
+       },
+       "options": [
+        {
+         "value": "glass"
+        },
+        {
+         "value": "terminal"
+        },
+        {
+         "value": "black_gold"
+        },
+        {
+         "value": "gold_ring"
+        },
+        {
+         "value": "blur"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "發送",
+      "zh-CN": "发送",
+      "en": "Sending"
+     },
+     "rows": [
+      {
+       "module": "card",
+       "field": "delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "名片自動刪除",
+        "zh-CN": "名片自动删除",
+        "en": "Delete cards after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       }
+      },
+      {
+       "module": "card",
+       "field": "cooldown",
+       "control": "number",
+       "presets": [
+        0,
+        10,
+        30,
+        60
+       ],
+       "unit": {
+        "zh-TW": "秒",
+        "zh-CN": "秒",
+        "en": "s"
+       },
+       "label": {
+        "zh-TW": "冷卻秒數",
+        "zh-CN": "冷却秒数",
+        "en": "Cooldown"
+       },
+       "help": {
+        "zh-TW": "同一人兩次叫名片之間至少隔幾秒；0 到 3600。",
+        "zh-CN": "同一人两次叫名片之间至少隔几秒；0 到 3600。",
+        "en": "Seconds between two calls; 0 to 3600."
+       }
+      },
+      {
+       "module": "card",
+       "field": "show_phone",
+       "label": {
+        "zh-TW": "顯示手機號",
+        "zh-CN": "显示手机号",
+        "en": "Show the phone number"
+       }
+      },
+      {
+       "module": "card",
+       "field": "label",
+       "label": {
+        "zh-TW": "名片標識文字",
+        "zh-CN": "名片标识文字",
+        "en": "Card caption"
+       },
+       "help": {
+        "zh-TW": "名片角落的小字；沒設定時顯示「由 @機器人 生成」。設定後目前無法清回空白。",
+        "zh-CN": "名片角落的小字；没设置时显示「由 @机器人 生成」。设置后目前无法清回空白。",
+        "en": "The small print in a corner; unset it reads Made by @bot. Once set it cannot be emptied again."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "名單與素材",
+      "zh-CN": "名单与素材",
+      "en": "Lists and art"
+     },
+     "rows": [
+      {
+       "link": {
+        "page": "card-callers",
+        "title": {
+         "zh-TW": "呼叫名單",
+         "zh-CN": "呼叫名单",
+         "en": "Caller list"
+        },
+        "description": {
+         "zh-TW": "只有呼叫名單能叫名片時，名單上的人。",
+         "zh-CN": "只有呼叫名单能叫名片时，名单上的人。",
+         "en": "Who may call cards when only the list may."
+        },
+        "icon": "users"
+       }
+      },
+      {
+       "link": {
+        "page": "card-vip",
+        "title": {
+         "zh-TW": "尊貴用戶",
+         "zh-CN": "尊贵用户",
+         "en": "Premium members"
+        },
+        "description": {
+         "zh-TW": "尊貴名單與各自的頭銜。",
+         "zh-CN": "尊贵名单与各自的头衔。",
+         "en": "The premium list and their titles."
+        },
+        "icon": "crown"
+       }
+      },
+      {
+       "link": {
+        "page": "card-regular",
+        "title": {
+         "zh-TW": "普通用戶",
+         "zh-CN": "普通用户",
+         "en": "Regular members"
+        },
+        "description": {
+         "zh-TW": "普通名單。",
+         "zh-CN": "普通名单。",
+         "en": "The regular list."
+        },
+        "icon": "user"
+       }
+      },
+      {
+       "link": {
+        "page": "card-art",
+        "title": {
+         "zh-TW": "名片素材",
+         "zh-CN": "名片素材",
+         "en": "Card art"
+        },
+        "description": {
+         "zh-TW": "底圖、前景與內建底圖庫。",
+         "zh-CN": "底图、前景与内置底图库。",
+         "en": "Backgrounds, overlays and the built-in library."
+        },
+        "icon": "image"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "autobutton": {
+   "kind": "settings",
+   "toggle": {
+    "module": "autobutton",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "頻道每發一則貼文，機器人自動在下面加上這組按鈕。",
+    "zh-CN": "频道每发一条贴文，机器人自动在下面加上这组按钮。",
+    "en": "Each new channel post gets these buttons underneath."
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "按鈕",
+      "zh-CN": "按钮",
+      "en": "Buttons"
+     },
+     "rows": [
+      {
+       "module": "autobutton",
+       "field": "buttons",
+       "label": {
+        "zh-TW": "按鈕內容",
+        "zh-CN": "按钮内容",
+        "en": "Buttons"
+       },
+       "help": {
+        "zh-TW": "開啟前要先設定按鈕。",
+        "zh-CN": "开启前要先设置按钮。",
+        "en": "Set the buttons before turning it on."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "keywords-settings": {
+   "kind": "settings",
+   "title": {
+    "zh-TW": "關鍵詞回覆設定",
+    "zh-CN": "关键词回复设置",
+    "en": "Keyword reply settings"
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "回覆設定",
+      "zh-CN": "回复设置",
+      "en": "Replies"
+     },
+     "rows": [
+      {
+       "module": "kwreply",
+       "field": "enabled",
+       "label": {
+        "zh-TW": "啟用關鍵詞回覆",
+        "zh-CN": "启用关键词回复",
+        "en": "Keyword replies"
+       }
+      },
+      {
+       "module": "kwreply",
+       "field": "delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "回覆自動刪除",
+        "zh-CN": "回复自动删除",
+        "en": "Delete replies after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       }
+      },
+      {
+       "module": "kwreply",
+       "field": "delete_previous",
+       "label": {
+        "zh-TW": "刪除上一條回覆",
+        "zh-CN": "删除上一条回复",
+        "en": "Delete the previous reply"
+       },
+       "help": {
+        "zh-TW": "同一個關鍵詞再被觸發時，刪掉上一次的回覆。",
+        "zh-CN": "同一个关键词再被触发时，删掉上一次的回复。",
+        "en": "When a keyword fires again, its previous reply goes."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "announcements-settings": {
+   "kind": "settings",
+   "title": {
+    "zh-TW": "定時訊息批量工具",
+    "zh-CN": "定时消息批量工具",
+    "en": "Scheduled post tools"
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "批量工具",
+      "zh-CN": "批量工具",
+      "en": "Batch tools"
+     },
+     "rows": [
+      {
+       "module": "postbatch",
+       "field": "enabled",
+       "label": {
+        "zh-TW": "啟用批量工具",
+        "zh-CN": "启用批量工具",
+        "en": "Batch tools"
+       },
+       "help": {
+        "zh-TW": "開啟後可以一次建立、複製、刪除多則定時訊息。",
+        "zh-CN": "开启后可以一次创建、复制、删除多条定时消息。",
+        "en": "Lets you make, copy and delete many scheduled posts at once."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "lottery-settings": {
+   "kind": "settings",
+   "title": {
+    "zh-TW": "抽獎通知與清理",
+    "zh-CN": "抽奖通知与清理",
+    "en": "Lottery notices and cleanup"
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「置頂訊息」權限：活動公告與開獎結果不能置頂。",
+         "zh-CN": "机器人没有「置顶消息」权限：活动公告与开奖结果不能置顶。",
+         "en": "The bot cannot pin messages: announcements and results cannot be pinned."
+        }
+       },
+       "show_if": {
+        "rights": "pin",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "置頂與通知",
+      "zh-CN": "置顶与通知",
+      "en": "Pins and notices"
+     },
+     "rows": [
+      {
+       "module": "lottery",
+       "field": "pin_lottery",
+       "label": {
+        "zh-TW": "置頂活動公告",
+        "zh-CN": "置顶活动公告",
+        "en": "Pin the announcement"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "pin",
+          "equals": false
+         },
+         {
+          "module": "lottery",
+          "field": "pin_lottery",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「置頂訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「置顶消息」权限，开不了这一项。",
+         "en": "The bot cannot pin messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "lottery",
+       "field": "pin_result",
+       "label": {
+        "zh-TW": "置頂開獎結果",
+        "zh-CN": "置顶开奖结果",
+        "en": "Pin the result"
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "pin",
+          "equals": false
+         },
+         {
+          "module": "lottery",
+          "field": "pin_result",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「置頂訊息」權限，開不了這一項。",
+         "zh-CN": "机器人没有「置顶消息」权限，开不了这一项。",
+         "en": "The bot cannot pin messages, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "lottery",
+       "field": "notify_winners",
+       "label": {
+        "zh-TW": "私訊通知得獎者",
+        "zh-CN": "私信通知中奖者",
+        "en": "Tell winners privately"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "清理",
+      "zh-CN": "清理",
+      "en": "Cleanup"
+     },
+     "rows": [
+      {
+       "module": "lottery",
+       "field": "delete_entry",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "參加訊息自動刪除",
+        "zh-CN": "参加消息自动删除",
+        "en": "Delete entries after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "成員發的參加口令多久後刪除；要機器人有「刪除訊息」權限。",
+        "zh-CN": "成员发的参加口令多久后删除；要机器人有「删除消息」权限。",
+        "en": "How long members' entry words stay; needs the bot to delete messages."
+       }
+      },
+      {
+       "module": "lottery",
+       "field": "status_delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "/lottery 回覆自動刪除",
+        "zh-CN": "/lottery 回复自动删除",
+        "en": "Delete /lottery answers after"
+       },
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "help": {
+        "zh-TW": "最多 48 小時；選「不刪除」就一直留著。",
+        "zh-CN": "最多 48 小时；选「不删除」就一直留着。",
+        "en": "Up to 48 hours; Keep leaves it."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "推播",
+      "zh-CN": "推送",
+      "en": "Channel push"
+     },
+     "rows": [
+      {
+       "module": "lottery",
+       "field": "push_chat",
+       "control": "number",
+       "label": {
+        "zh-TW": "推播頻道",
+        "zh-CN": "推送频道",
+        "en": "Channel"
+       },
+       "placeholder": {
+        "zh-TW": "例如 -1001234567890",
+        "zh-CN": "例如 -1001234567890",
+        "en": "e.g. -1001234567890"
+       },
+       "help": {
+        "zh-TW": "頻道編號（-100 開頭）；0＝清空。你和機器人在頻道裡都要有發文權限。",
+        "zh-CN": "频道编号（-100 开头）；0＝清空。你和机器人在频道里都要有发文权限。",
+        "en": "The channel's ID (starting with -100); 0 clears it. You and the bot both need to post there."
+       }
+      },
+      {
+       "module": "lottery",
+       "field": "push_enabled",
+       "label": {
+        "zh-TW": "推播至頻道",
+        "zh-CN": "推送至频道",
+        "en": "Push to the channel"
+       },
+       "help": {
+        "zh-TW": "要先設好推播頻道。",
+        "zh-CN": "要先设好推送频道。",
+        "en": "Set the channel first."
+       }
+      },
+      {
+       "module": "lottery",
+       "field": "group_link",
+       "label": {
+        "zh-TW": "群組連結",
+        "zh-CN": "群组链接",
+        "en": "Group link"
+       },
+       "help": {
+        "zh-TW": "推播裡附的進群連結，例如 https://t.me/…；可以留空。",
+        "zh-CN": "推送里附的进群链接，例如 https://t.me/…；可以留空。",
+        "en": "The joining link in the push, e.g. https://t.me/…; may be empty."
+       },
+       "placeholder": {
+        "zh-TW": "https://t.me/…",
+        "zh-CN": "https://t.me/…",
+        "en": "https://t.me/…"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "stats-settings": {
+   "kind": "settings",
+   "title": {
+    "zh-TW": "統計設定",
+    "zh-CN": "统计设置",
+    "en": "Statistics settings"
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "統計設定",
+      "zh-CN": "统计设置",
+      "en": "Statistics"
+     },
+     "rows": [
+      {
+       "module": "stats",
+       "field": "timezone",
+       "label": {
+        "zh-TW": "統計時區",
+        "zh-CN": "统计时区",
+        "en": "Time zone"
+       },
+       "help": {
+        "zh-TW": "每日統計照這個時區換日。",
+        "zh-CN": "每日统计照这个时区换日。",
+        "en": "Days turn over in this zone."
+       }
+      },
+      {
+       "module": "stats",
+       "field": "members_query",
+       "label": {
+        "zh-TW": "成員可查詢",
+        "zh-CN": "成员可查询",
+        "en": "Members may look up"
+       },
+       "help": {
+        "zh-TW": "一般成員也能用 /stats、/stat、/stat_week、/invite_rank。",
+        "zh-CN": "一般成员也能用 /stats、/stat、/stat_week、/invite_rank。",
+        "en": "Ordinary members may use /stats, /stat, /stat_week and /invite_rank."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "welcome": {
+   "kind": "settings",
+   "toggle": {
+    "module": "welcome",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "新成員進群時，機器人發一則歡迎訊息；可以帶圖片或影片、按鈕，並 @ 新成員。",
+    "zh-CN": "新成员进群时，机器人发一条欢迎消息；可以带图片或视频、按钮，并 @ 新成员。",
+    "en": "When someone joins, the bot sends a welcome, with a photo or video, buttons, and the newcomer's @ if you like."
+   },
+   "sections": [
+    {
+     "title": {
+      "zh-TW": "歡迎內容",
+      "zh-CN": "欢迎内容",
+      "en": "The message"
+     },
+     "description": {
+      "zh-TW": "文字、媒體與按鈕各自儲存。配圖片或影片時，文字最多 1024 字。",
+      "zh-CN": "文字、媒体与按钮各自保存。配图片或视频时，文字最多 1024 字。",
+      "en": "Text, media and buttons are each saved on their own. With a photo or video, the text holds 1024 characters at most."
+     },
+     "rows": [
+      {
+       "module": "welcome",
+       "control": "message",
+       "fields": {
+        "text": "text",
+        "media": "media",
+        "buttons": "buttons"
+       },
+       "label": {
+        "zh-TW": "歡迎訊息",
+        "zh-CN": "欢迎消息",
+        "en": "Welcome message"
+       },
+       "help": {
+        "zh-TW": "變數會換成新成員或群組的資料；右邊是它在 Telegram 裡的樣子。",
+        "zh-CN": "变量会换成新成员或群组的资料；右边是它在 Telegram 里的样子。",
+        "en": "Variables become the newcomer's or the group's details; the preview shows it as Telegram will."
+       },
+       "kinds": [
+        "photo",
+        "video",
+        "animation",
+        "document"
+       ],
+       "variables": [
+        {
+         "token": "{AT}",
+         "label": {
+          "zh-TW": "@ 新成員（沒有用戶名的顯示名字）",
+          "zh-CN": "@ 新成员（没有用户名的显示名字）",
+          "en": "@ the newcomer (their name if no username)"
+         }
+        },
+        {
+         "token": "{MENTION}",
+         "label": {
+          "zh-TW": "新成員的名字（可點）",
+          "zh-CN": "新成员的名字（可点）",
+          "en": "The newcomer's name, linked"
+         }
+        },
+        {
+         "token": "{NAME}",
+         "label": {
+          "zh-TW": "新成員的名字",
+          "zh-CN": "新成员的名字",
+          "en": "The newcomer's name"
+         }
+        },
+        {
+         "token": "{GROUPNAME}",
+         "label": {
+          "zh-TW": "群名",
+          "zh-CN": "群名",
+          "en": "The group's name"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "發送方式",
+      "zh-CN": "发送方式",
+      "en": "Sending"
+     },
+     "rows": [
+      {
+       "module": "welcome",
+       "field": "mention",
+       "label": {
+        "zh-TW": "@ 新成員",
+        "zh-CN": "@ 新成员",
+        "en": "@ the newcomer"
+       },
+       "help": {
+        "zh-TW": "文字裡沒寫 {AT} 或 {MENTION} 時，機器人會在最前面 @ 新成員。",
+        "zh-CN": "文字里没写 {AT} 或 {MENTION} 时，机器人会在最前面 @ 新成员。",
+        "en": "When the text holds neither {AT} nor {MENTION}, the bot opens with the newcomer's @."
+       }
+      },
+      {
+       "module": "welcome",
+       "field": "delete_previous",
+       "label": {
+        "zh-TW": "刪除上一則歡迎",
+        "zh-CN": "删除上一条欢迎",
+        "en": "Delete the previous welcome"
+       },
+       "help": {
+        "zh-TW": "新的歡迎發出後刪掉前一則，群裡只留最新一則。",
+        "zh-CN": "新的欢迎发出后删掉前一条，群里只留最新一条。",
+        "en": "Each new welcome removes the one before, so only the latest stays."
+       }
+      },
+      {
+       "module": "welcome",
+       "field": "delete_after",
+       "control": "duration",
+       "presets": [
+        0,
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "zero_label": {
+        "zh-TW": "不刪除",
+        "zh-CN": "不删除",
+        "en": "Keep"
+       },
+       "label": {
+        "zh-TW": "自動刪除",
+        "zh-CN": "自动删除",
+        "en": "Delete after"
+       },
+       "help": {
+        "zh-TW": "歡迎訊息發出多久後自動刪除；選「不刪除」就一直留著。",
+        "zh-CN": "欢迎消息发出多久后自动删除；选「不删除」就一直留着。",
+        "en": "How long the welcome stays; Keep leaves it."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "verification": {
+   "kind": "settings",
+   "toggle": {
+    "module": "verification",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "新成員要先通過驗證才能發言；時限內沒完成會被踢出或封禁。",
+    "zh-CN": "新成员要先通过验证才能发言；时限内没完成会被踢出或封禁。",
+    "en": "Newcomers pass a check before they can talk; whoever does not in time is kicked or banned."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限：新成員不會被禁言等候驗證。請到群組設定把這個權限開給機器人。",
+         "zh-CN": "机器人没有「限制成员」权限：新成员不会被禁言等候验证。请到群组设置把这个权限开给机器人。",
+         "en": "The bot cannot restrict members, so newcomers are not held while they verify. Give the bot that permission in the group settings."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "驗證流程",
+      "zh-CN": "验证流程",
+      "en": "The check"
+     },
+     "rows": [
+      {
+       "module": "verification",
+       "field": "mode",
+       "control": "cards",
+       "options_help": {
+        "button": {
+         "zh-TW": "按一下按鈕就通過，最簡單。",
+         "zh-CN": "点一下按钮就通过，最简单。",
+         "en": "One tap on a button; the simplest."
+        },
+        "math": {
+         "zh-TW": "回答一題簡單的算術。",
+         "zh-CN": "回答一道简单的算术题。",
+         "en": "Answer a simple sum."
+        },
+        "captcha": {
+         "zh-TW": "看圖輸入四個字元的驗證碼。",
+         "zh-CN": "看图输入四个字符的验证码。",
+         "en": "Type the four characters in a picture."
+        },
+        "voice": {
+         "zh-TW": "聽語音念出的四位數字後作答。",
+         "zh-CN": "听语音念出的四位数字后作答。",
+         "en": "Listen to four digits read aloud, then answer."
+        },
+        "smart": {
+         "zh-TW": "回答一道常識題，由 AI 判斷；要先設好 AI 服務，只能私聊作答。",
+         "zh-CN": "回答一道常识题，由 AI 判断；要先设置好 AI 服务，只能私聊作答。",
+         "en": "A common-knowledge question the AI judges; needs the AI service, answered in private only."
+        },
+        "webapp": {
+         "zh-TW": "在 Telegram 小程式頁面按住按鈕；要部署者先設好公開網址，只能私聊作答。",
+         "zh-CN": "在 Telegram 小程序页面按住按钮；要部署者先设置好公开网址，只能私聊作答。",
+         "en": "Hold a button on a Mini App page; needs the deployment's public address, answered in private only."
+        }
+       },
+       "options": [
+        {
+         "value": "button",
+         "label": {
+          "zh-TW": "按鈕",
+          "zh-CN": "按钮",
+          "en": "Button"
+         }
+        },
+        {
+         "value": "math",
+         "label": {
+          "zh-TW": "數學題",
+          "zh-CN": "数学题",
+          "en": "Math"
+         }
+        },
+        {
+         "value": "captcha",
+         "label": {
+          "zh-TW": "驗證碼",
+          "zh-CN": "验证码",
+          "en": "Captcha"
+         }
+        },
+        {
+         "value": "voice",
+         "label": {
+          "zh-TW": "語音",
+          "zh-CN": "语音",
+          "en": "Voice"
+         }
+        },
+        {
+         "value": "smart",
+         "label": {
+          "zh-TW": "智慧",
+          "zh-CN": "智慧",
+          "en": "Smart"
+         }
+        },
+        {
+         "value": "webapp",
+         "label": {
+          "zh-TW": "WebApp",
+          "zh-CN": "WebApp",
+          "en": "WebApp"
+         }
+        }
+       ]
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "智慧驗證要業主先在私聊發 /ai 開啟 AI 服務；開啟前新成員改答數學題。",
+         "zh-CN": "智慧验证要业主先在私聊发 /ai 开启 AI 服务；开启前新成员改答数学题。",
+         "en": "Smart verification needs the owners' AI service (/ai in private chat); until then newcomers answer a sum."
+        }
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "verification",
+          "field": "mode",
+          "equals": "smart"
+         },
+         {
+          "module": "verification",
+          "status": "smart",
+          "equals": false
+         }
+        ]
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "WebApp 驗證要部署者先設定 WEBAPP_URL 與 WEBAPP_BIND；設定前新成員改答數學題。",
+         "zh-CN": "WebApp 验证要部署者先设置 WEBAPP_URL 与 WEBAPP_BIND；设置前新成员改答数学题。",
+         "en": "WebApp verification needs WEBAPP_URL and WEBAPP_BIND set by the deployment; until then newcomers answer a sum."
+        }
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "verification",
+          "field": "mode",
+          "equals": "webapp"
+         },
+         {
+          "module": "verification",
+          "status": "webapp",
+          "equals": false
+         }
+        ]
+       }
+      },
+      {
+       "module": "verification",
+       "field": "place",
+       "help": {
+        "zh-TW": "私聊作答不會洗版；選群內時，驗證碼與語音改成在四個按鈕中選。",
+        "zh-CN": "私聊作答不会刷屏；选群内时，验证码与语音改成在四个按钮中选。",
+        "en": "Answering in private keeps the group clean; in the group, captcha and voice become a pick among four buttons."
+       },
+       "disable_if": {
+        "module": "verification",
+        "field": "mode",
+        "in": [
+         "smart",
+         "webapp"
+        ],
+        "force": "private",
+        "note": {
+         "zh-TW": "這個驗證方式只能私聊作答。",
+         "zh-CN": "这个验证方式只能私聊作答。",
+         "en": "This mode is answered in private only."
+        }
+       }
+      },
+      {
+       "module": "verification",
+       "field": "timeout_seconds",
+       "control": "duration",
+       "presets": [
+        60,
+        300,
+        600
+       ],
+       "units": [
+        "s",
+        "m",
+        "h"
+       ],
+       "label": {
+        "zh-TW": "作答時限",
+        "zh-CN": "作答时限",
+        "en": "Time to answer"
+       },
+       "help": {
+        "zh-TW": "30 秒到 24 小時。",
+        "zh-CN": "30 秒到 24 小时。",
+        "en": "From 30 seconds to 24 hours."
+       }
+      },
+      {
+       "module": "verification",
+       "field": "timeout_ban",
+       "label": {
+        "zh-TW": "逾時處理",
+        "zh-CN": "超时处理",
+        "en": "On timeout"
+       },
+       "options": [
+        {
+         "value": false,
+         "label": {
+          "zh-TW": "踢出",
+          "zh-CN": "踢出",
+          "en": "Kick"
+         }
+        },
+        {
+         "value": true,
+         "label": {
+          "zh-TW": "封禁",
+          "zh-CN": "封禁",
+          "en": "Ban"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "踢出的人之後還能再進群；封禁的不能。",
+        "zh-CN": "踢出的人之后还能再进群；封禁的不能。",
+        "en": "A kicked member may join again; a banned one may not."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "條件自動放行",
+      "zh-CN": "条件自动放行",
+      "en": "Auto-pass on conditions"
+     },
+     "description": {
+      "zh-TW": "符合任一勾選條件的新成員直接放行，他的入群申請也直接批准。",
+      "zh-CN": "符合任一勾选条件的新成员直接放行，他的入群申请也直接批准。",
+      "en": "Newcomers meeting any condition below pass at once, and their join requests are approved."
+     },
+     "rows": [
+      {
+       "module": "verification",
+       "field": "auto_pass",
+       "label": {
+        "zh-TW": "啟用條件自動放行",
+        "zh-CN": "启用条件自动放行",
+        "en": "Auto-pass on conditions"
+       }
+      },
+      {
+       "module": "verification",
+       "field": "auto_premium",
+       "label": {
+        "zh-TW": "Telegram 會員",
+        "zh-CN": "Telegram 会员",
+        "en": "Telegram Premium"
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "auto_pass",
+        "equals": true
+       }
+      },
+      {
+       "module": "verification",
+       "field": "auto_four_char",
+       "label": {
+        "zh-TW": "四字帳號（四字用戶名）",
+        "zh-CN": "四字账号（四字用户名）",
+        "en": "Four-character username"
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "auto_pass",
+        "equals": true
+       }
+      },
+      {
+       "module": "verification",
+       "field": "auto_phone_888",
+       "label": {
+        "zh-TW": "特殊電話號碼（+888）",
+        "zh-CN": "特殊电话号码（+888）",
+        "en": "+888 number"
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "auto_pass",
+        "equals": true
+       }
+      },
+      {
+       "module": "verification",
+       "field": "auto_phone_888_four",
+       "label": {
+        "zh-TW": "四碼特殊電話號碼",
+        "zh-CN": "四码特殊电话号码",
+        "en": "Four-digit +888 number"
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "auto_pass",
+        "equals": true
+       }
+      },
+      {
+       "module": "verification",
+       "field": "auto_nft_name",
+       "label": {
+        "zh-TW": "收藏帳號（Hold 認證）",
+        "zh-CN": "收藏账号（Hold 认证）",
+        "en": "Collectible username (Hold)"
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "auto_pass",
+        "equals": true
+       }
+      },
+      {
+       "module": "verification",
+       "field": "auto_nft_gift",
+       "label": {
+        "zh-TW": "收藏禮物（Pepe）",
+        "zh-CN": "收藏礼物（Pepe）",
+        "en": "Collectible gift (Pepe)"
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "auto_pass",
+        "equals": true
+       }
+      },
+      {
+       "callout": {
+        "tone": "info",
+        "text": {
+         "zh-TW": "+888、收藏帳號與收藏禮物靠外部查號服務；沒設定或查不到時，當作不滿足條件。",
+         "zh-CN": "+888、收藏账号与收藏礼物靠外部查号服务；没设置或查不到时，当作不满足条件。",
+         "en": "+888 numbers and collectibles are looked up by an identity service; when it is not set up or cannot confirm, the condition counts as unmet."
+        }
+       },
+       "show_if": {
+        "module": "verification",
+        "field": "auto_pass",
+        "equals": true
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "入群申請",
+      "zh-CN": "入群申请",
+      "en": "Join requests"
+     },
+     "description": {
+      "zh-TW": "群組設定開啟「加入需要管理員批准」（或用需要批准的邀請連結）時，機器人才收得到入群申請。",
+      "zh-CN": "群组设置开启「加入需要管理员批准」（或用需要批准的邀请链接）时，机器人才收得到入群申请。",
+      "en": "The bot gets join requests once join approval is on in the group settings, or through an approval invite link."
+     },
+     "rows": [
+      {
+       "module": "verification",
+       "field": "request_fallback",
+       "control": "cards",
+       "label": {
+        "zh-TW": "不符合放行條件時",
+        "zh-CN": "不符合放行条件时",
+        "en": "When no condition is met"
+       },
+       "options": [
+        {
+         "value": "challenge",
+         "label": {
+          "zh-TW": "出題驗證",
+          "zh-CN": "出题验证",
+          "en": "Challenge"
+         },
+         "description": {
+          "zh-TW": "私聊出題，答對才批准。",
+          "zh-CN": "私聊出题，答对才批准。",
+          "en": "A question in private; approved once answered."
+         }
+        },
+        {
+         "value": "keep",
+         "label": {
+          "zh-TW": "留給管理員",
+          "zh-CN": "留给管理员",
+          "en": "Leave to admins"
+         },
+         "description": {
+          "zh-TW": "留在申請列表等管理員處理，不拒絕。",
+          "zh-CN": "留在申请列表等管理员处理，不拒绝。",
+          "en": "Left in the request list for the admins."
+         }
+        },
+        {
+         "value": "decline",
+         "label": {
+          "zh-TW": "直接拒絕",
+          "zh-CN": "直接拒绝",
+          "en": "Decline"
+         },
+         "description": {
+          "zh-TW": "不符合條件的申請一律拒絕。",
+          "zh-CN": "不符合条件的申请一律拒绝。",
+          "en": "Requests meeting no condition are declined."
+         }
+        }
+       ]
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "條件自動放行沒有開啟：入群申請會全部被拒絕。",
+         "zh-CN": "条件自动放行没有开启：入群申请会全部被拒绝。",
+         "en": "Auto-pass is off: every join request is declined."
+        }
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "verification",
+          "field": "auto_pass",
+          "equals": false
+         },
+         {
+          "module": "verification",
+          "field": "request_fallback",
+          "equals": "decline"
+         }
+        ]
+       }
+      },
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "條件自動放行沒有開啟：入群申請會全部留給管理員。",
+         "zh-CN": "条件自动放行没有开启：入群申请会全部留给管理员。",
+         "en": "Auto-pass is off: every join request is left to the admins."
+        }
+       },
+       "show_if": {
+        "all": [
+         {
+          "module": "verification",
+          "field": "auto_pass",
+          "equals": false
+         },
+         {
+          "module": "verification",
+          "field": "request_fallback",
+          "equals": "keep"
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "例外與黑名單",
+      "zh-CN": "例外与黑名单",
+      "en": "Exceptions & blacklist"
+     },
+     "rows": [
+      {
+       "module": "verification",
+       "field": "block_blacklist",
+       "label": {
+        "zh-TW": "拒絕共享黑名單的人入群",
+        "zh-CN": "拒绝共享黑名单的人入群",
+        "en": "Turn away the shared blacklist"
+       },
+       "help": {
+        "zh-TW": "需要機器人有「限制成員」權限。",
+        "zh-CN": "需要机器人有「限制成员」权限。",
+        "en": "Needs the bot's permission to restrict members."
+       },
+       "disable_if": {
+        "all": [
+         {
+          "rights": "restrict",
+          "equals": false
+         },
+         {
+          "module": "verification",
+          "field": "block_blacklist",
+          "equals": false
+         }
+        ],
+        "note": {
+         "zh-TW": "機器人沒有「限制成員」權限，開不了這一項。",
+         "zh-CN": "机器人没有「限制成员」权限，开不了这一项。",
+         "en": "The bot cannot restrict members, so this cannot be turned on."
+        }
+       }
+      },
+      {
+       "module": "verification",
+       "field": "manual_release",
+       "label": {
+        "zh-TW": "管理員手動解除者免驗證",
+        "zh-CN": "管理员手动解除者免验证",
+        "en": "No check after an admin's release"
+       },
+       "help": {
+        "zh-TW": "被管理員手動解除封禁或禁言的人，不再要求驗證。",
+        "zh-CN": "被管理员手动解除封禁或禁言的人，不再要求验证。",
+        "en": "Whoever an admin unbans or unmutes by hand is not checked again."
+       }
+      },
+      {
+       "module": "verification",
+       "field": "admin_added",
+       "label": {
+        "zh-TW": "管理員拉進群的人免驗證",
+        "zh-CN": "管理员拉进群的人免验证",
+        "en": "No check for whom an admin adds"
+       }
+      },
+      {
+       "module": "verification",
+       "field": "admin_approved",
+       "label": {
+        "zh-TW": "管理員批准入群的人免驗證",
+        "zh-CN": "管理员批准入群的人免验证",
+        "en": "No check for whom an admin approves"
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "相關設定",
+      "zh-CN": "相关设置",
+      "en": "Related"
+     },
+     "rows": [
+      {
+       "link": {
+        "page": "floodgate",
+        "title": {
+         "zh-TW": "防洪排隊",
+         "zh-CN": "防洪排队",
+         "en": "Flood queue"
+        },
+        "description": {
+         "zh-TW": "短時間內大量進群時，限制同時驗證的人數，其他人排隊。",
+         "zh-CN": "短时间内大量进群时，限制同时验证的人数，其他人排队。",
+         "en": "When many join at once, check a few at a time while the rest wait."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "night": {
+   "kind": "settings",
+   "toggle": {
+    "module": "night",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "每天在固定時段讓群組安靜下來：全員禁言，或只禁止傳媒體。",
+    "zh-CN": "每天在固定时段让群组安静下来：全员禁言，或只禁止发媒体。",
+    "en": "A quiet time every day: everyone muted, or media only."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限：夜間禁言的任何設定（包括關閉）都存不進去。",
+         "zh-CN": "机器人没有「限制成员」权限：夜间禁言的任何设置（包括关闭）都存不进去。",
+         "en": "The bot cannot restrict members: no night-mode setting, not even turning it off, can be saved."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "時段",
+      "zh-CN": "时段",
+      "en": "When"
+     },
+     "description": {
+      "zh-TW": "結束早於開始時，代表跨過午夜。改完約半分鐘內生效。",
+      "zh-CN": "结束早于开始时，代表跨过午夜。改完约半分钟内生效。",
+      "en": "An end before the start runs past midnight. Changes apply within about half a minute."
+     },
+     "rows": [
+      {
+       "module": "night",
+       "field": "start_hour",
+       "control": "clock",
+       "presets": [
+        "22:00",
+        "23:00",
+        "00:00",
+        "01:00"
+       ],
+       "label": {
+        "zh-TW": "開始",
+        "zh-CN": "开始",
+        "en": "Starts"
+       }
+      },
+      {
+       "module": "night",
+       "field": "end_hour",
+       "control": "clock",
+       "presets": [
+        "06:00",
+        "07:00",
+        "08:00",
+        "09:00"
+       ],
+       "label": {
+        "zh-TW": "結束",
+        "zh-CN": "结束",
+        "en": "Ends"
+       }
+      },
+      {
+       "module": "night",
+       "field": "timezone",
+       "control": "timezone",
+       "label": {
+        "zh-TW": "時區",
+        "zh-CN": "时区",
+        "en": "Time zone"
+       },
+       "help": {
+        "zh-TW": "上面的時間照這個時區計算。",
+        "zh-CN": "上面的时间照这个时区计算。",
+        "en": "The times above are in this zone."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "方式",
+      "zh-CN": "方式",
+      "en": "How"
+     },
+     "rows": [
+      {
+       "module": "night",
+       "field": "mode",
+       "label": {
+        "zh-TW": "夜間模式",
+        "zh-CN": "夜间模式",
+        "en": "Mode"
+       },
+       "options": [
+        {
+         "value": "all",
+         "label": {
+          "zh-TW": "全員禁言",
+          "zh-CN": "全员禁言",
+          "en": "Mute everyone"
+         }
+        },
+        {
+         "value": "media",
+         "label": {
+          "zh-TW": "禁止媒體",
+          "zh-CN": "禁止媒体",
+          "en": "No media"
+         }
+        }
+       ],
+       "help": {
+        "zh-TW": "禁止媒體時文字照常，只擋圖片、影片等媒體。",
+        "zh-CN": "禁止媒体时文字照常，只挡图片、视频等媒体。",
+        "en": "With no media, text goes on and only photos, videos and the like are held back."
+       }
+      },
+      {
+       "module": "night",
+       "field": "notify",
+       "label": {
+        "zh-TW": "開始與結束通知",
+        "zh-CN": "开始与结束通知",
+        "en": "Announce start and end"
+       },
+       "help": {
+        "zh-TW": "夜間禁言開始與結束時，在群裡發一則通知。",
+        "zh-CN": "夜间禁言开始与结束时，在群里发一条通知。",
+        "en": "A note in the group when it starts and ends."
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "群組狀態",
+      "zh-CN": "群组状态",
+      "en": "Group state"
+     },
+     "rows": [
+      {
+       "facts": {
+        "module": "night",
+        "items": [
+         {
+          "path": "group_state",
+          "format": "text"
+         }
+        ]
+       },
+       "label": {
+        "zh-TW": "目前狀態",
+        "zh-CN": "目前状态",
+        "en": "Now"
+       }
+      },
+      {
+       "action": {
+        "module": "night",
+        "call": "check",
+        "label": {
+         "zh-TW": "重新查驗群組權限",
+         "zh-CN": "重新查验群组权限",
+         "en": "Check again"
+        },
+        "button": {
+         "zh-TW": "重新查驗",
+         "zh-CN": "重新查验",
+         "en": "Check"
+        },
+        "help": {
+         "zh-TW": "向 Telegram 確認群組目前是不是禁言中；上一次切換沒有確認結果時用。",
+         "zh-CN": "向 Telegram 确认群组目前是不是禁言中；上一次切换没有确认结果时用。",
+         "en": "Asks Telegram whether the group is muted now, for when the last change was left unconfirmed."
+        }
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "quickleave": {
+   "kind": "settings",
+   "toggle": {
+    "module": "quickleave",
+    "field": "enabled"
+   },
+   "description": {
+    "zh-TW": "進群後幾分鐘內就退群的人會被封禁，不能再進來；這類帳號多半是來收集名單或發廣告的。",
+    "zh-CN": "进群后几分钟内就退群的人会被封禁，不能再进来；这类账号多半是来收集名单或发广告的。",
+    "en": "Whoever leaves within minutes of joining is banned and cannot come back; such accounts mostly harvest members or post ads."
+   },
+   "sections": [
+    {
+     "rows": [
+      {
+       "callout": {
+        "tone": "warn",
+        "text": {
+         "zh-TW": "機器人沒有「限制成員」權限，開不了閃退屏蔽。",
+         "zh-CN": "机器人没有「限制成员」权限，开不了闪退屏蔽。",
+         "en": "The bot cannot restrict members, so the quick-leave ban cannot be turned on."
+        }
+       },
+       "show_if": {
+        "rights": "restrict",
+        "equals": false
+       }
+      }
+     ]
+    },
+    {
+     "title": {
+      "zh-TW": "條件",
+      "zh-CN": "条件",
+      "en": "Rule"
+     },
+     "rows": [
+      {
+       "module": "quickleave",
+       "field": "minutes",
+       "presets": [
+        1,
+        3,
+        5,
+        10,
+        15,
+        30
+       ],
+       "unit": {
+        "zh-TW": "分鐘",
+        "zh-CN": "分钟",
+        "en": "min"
+       },
+       "label": {
+        "zh-TW": "進群後幾分鐘內退群",
+        "zh-CN": "进群后几分钟内退群",
+        "en": "Leaves within"
+       },
+       "help": {
+        "zh-TW": "1 到 1440 分鐘。",
+        "zh-CN": "1 到 1440 分钟。",
+        "en": "From 1 to 1440 minutes."
+       }
+      },
+      {
+       "module": "quickleave",
+       "field": "deduct_invites",
+       "label": {
+        "zh-TW": "同步扣回邀請積分",
+        "zh-CN": "同步扣回邀请积分",
+        "en": "Take back invite points"
+       },
+       "help": {
+        "zh-TW": "被屏蔽的人如果是別人邀請來的，邀請者因此得到的積分一起扣回。",
+        "zh-CN": "被屏蔽的人如果是别人邀请来的，邀请者因此得到的积分一起扣回。",
+        "en": "If someone invited the banned member, the points they got for it are taken back."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "hidden_fields": {}
+}

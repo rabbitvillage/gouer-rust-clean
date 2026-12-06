@@ -1,0 +1,10 @@
+Use $imagegen (built-in image_gen tool) to generate ONE image and save it to ./glass-horizon.png in the current directory. Do not write any other files. Do not ask questions.
+
+Image spec:
+- Exactly 1280x650 pixels (landscape), PNG, opaque.
+- Purpose: an original, calm "frosted glass" background for a Telegram member profile card. A program draws all text, icons, an avatar and panels on top, so the image must contain NO text, NO letters, NO numbers, NO logos, NO people, NO UI elements.
+- Look: soft blurred gradient of cool blue, lavender and a touch of teal, like light seen through frosted glass; a few large, very soft out-of-focus light blobs (bokeh), brightest toward the top-right; a gentle diagonal sheen; fine frosted grain. The overall canvas must stay mid-to-dark in value (average brightness about 35-45%) so that white text reads clearly. A thin, soft white hairline border inset about 16px with rounded corners of radius about 28px.
+- Safe zones that must stay even and low-contrast (no bright blobs, no sharp edges) because white text goes there: rectangle x 70-940, y 60-300; rectangle x 90-1190, y 300-600.
+- Must be an original composition; do not imitate any specific existing app or card design.
+- No watermark, no seams, no visible repetition.
+After saving, print the absolute path of the saved file.

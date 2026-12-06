@@ -1,0 +1,2 @@
+CREATE TABLE ai_appeals (tenant VARCHAR(48) NOT NULL, user_id BIGINT NOT NULL, chat_id BIGINT NOT NULL, created_at BIGINT NOT NULL, answer BIGINT NOT NULL DEFAULT 0, expires_at BIGINT NOT NULL DEFAULT 0, attempts BIGINT NOT NULL DEFAULT 0, PRIMARY KEY (tenant,user_id));
+CREATE TABLE bitten_members (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, user_id BIGINT NOT NULL, expires_at BIGINT NOT NULL, PRIMARY KEY (tenant,chat_id,user_id));

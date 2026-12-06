@@ -1,0 +1,86 @@
+name: gouer-rust
+
+services:
+  db:
+    image: postgres:16-bookworm@sha256:efedf3595f1d6f415c08568ba171029bf54052e754cc9f030e3f2412b21f3d67
+    platform: linux/amd64
+    restart: unless-stopped
+    init: false
+    env_file:
+      - path: ${GOUER_CONFIG_DIR:?private configuration directory required}/postgres.env
+        format: raw
+    command: ["postgres", "-c", "listen_addresses=", "-c", "shared_buffers=64MB", "-c", "max_connections=30"]
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - pgsocket:/var/run/postgresql
+      - type: bind
+        source: ./init-db.sh
+        target: /docker-entrypoint-initdb.d/10-gouer.sh
+        read_only: true
+        bind:
+          create_host_path: false
+    network_mode: none
+    healthcheck:
+      test: ["CMD-SHELL", 'test "$$(cat /proc/1/comm)" = postgres && pg_isready -h /var/run/postgresql -U postgres -d postgres']
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 30s
+    # No memory or CPU limit (09-28: none on any host); the process count stays capped.
+    pids_limit: 128
+    shm_size: 64m
+    security_opt: ["no-new-privileges:true"]
+    stop_grace_period: 60s
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+
+  app:
+    image: ${GOUER_IMAGE:?versioned application image required}
+    platform: linux/amd64
+    pull_policy: never
+    restart: unless-stopped
+    init: true
+    user: "10001:10001"
+    env_file:
+      - path: ${GOUER_CONFIG_DIR:?private configuration directory required}/app.env
+        format: raw
+    # Owner's members are on the mainland: new users start in Simplified Chinese.
+    environment:
+      GOUER_DEFAULT_LANGUAGE: zh-CN
+      GOUER_DEFAULT_TIMEZONE: Asia/Shanghai
+      # Watchdog (R73): a stuck or crashing loop, or an inbox backlog, lasting
+      # ten minutes ends the process, and restart: unless-stopped brings it
+      # back. Here rather than in app.env, which this would override anyway.
+      GOUER_WATCHDOG_EXIT_SECONDS: "600"
+    depends_on:
+      db:
+        condition: service_healthy
+    network_mode: host
+    volumes:
+      - pgsocket:/run/postgresql:ro
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,nodev,size=64m,uid=10001,gid=10001,mode=0700
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    # Readiness in polling mode (loops, backlog, recent poll), liveness in
+    # standby; unhealthy only shows in docker ps, the restart comes from the
+    # watchdog ending the process.
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/gouer", "probe"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 120s
+    # No memory or CPU limit (09-28): tokio sizes its worker threads to the
+    # machine; the process count stays capped.
+    pids_limit: 128
+    stop_grace_period: 180s
+    logging:
+      driver: json-file
+      options: {max-size: "10m", max-file: "3"}
+
+volumes:
+  pgdata:
+  pgsocket:

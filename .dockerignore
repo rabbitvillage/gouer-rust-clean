@@ -1,0 +1,15 @@
+**
+!Cargo.toml
+!Cargo.lock
+!src/
+!src/**
+!migrations/
+!migrations/**
+!assets/
+!assets/**
+!Dockerfile
+**/.env
+**/.env.*
+**/*.env
+**/*.pem
+**/*.key

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>網頁後台</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/app.css">
+<script type="module" src="/app.js"></script>
+</head>
+<body>
+<noscript><p class="noscript">網頁後台需要開啟 JavaScript。 · 网页后台需要启用 JavaScript。 · The dashboard needs JavaScript.</p></noscript>
+
+<div id="boot" class="boot" aria-hidden="true">
+  <span class="brand-mark"><svg class="icon"><use href="/icons.svg#i-brand"/></svg></span>
+</div>
+
+<div id="login" class="login" hidden>
+  <main class="login-card" aria-labelledby="login-title">
+    <div class="login-brand">
+      <span class="brand-mark"><svg class="icon"><use href="/icons.svg#i-brand"/></svg></span>
+      <span id="login-bot"></span>
+    </div>
+    <h1 id="login-title" class="login-title" data-t="login_title">用 Telegram 登入</h1>
+    <p class="login-lede" data-t="login_lede">登入後，就能在這裡管理你在 Telegram 能管理的群組。</p>
+    <p id="login-status" class="login-status" role="status" hidden></p>
+    <ol class="steps">
+      <li><span class="step-n">1</span><div class="step-body" data-t="step1">在 Telegram 打開機器人的私聊</div></li>
+      <li><span class="step-n">2</span><div class="step-body"><span data-t="step2">傳送</span> <button type="button" id="copy-web" class="code-chip" data-t-label="copy"><code>/web</code><svg class="icon"><use href="/icons.svg#i-copy"/></svg></button></div></li>
+      <li><span class="step-n">3</span><div class="step-body" data-t="step3">按機器人回覆的「打開網頁後台」</div></li>
+    </ol>
+    <a id="login-open" class="btn btn-secondary btn-block login-open" href="#" target="_blank" rel="noopener noreferrer" hidden>
+      <svg class="icon"><use href="/icons.svg#i-send"/></svg><span id="login-open-text"></span>
+    </a>
+    <div id="widget" hidden>
+      <div class="divider"><span data-t="widget_or">或直接用 Telegram 帳號登入</span></div>
+      <div id="widget-slot" class="widget-slot"></div>
+    </div>
+    <p class="login-note" data-t="link_note">登入連結 10 分鐘內有效、只能用一次。網頁上能做的事，權限和你在 Telegram 裡完全相同。</p>
+  </main>
+  <div class="login-foot">
+    <button type="button" class="btn btn-ghost btn-sm" id="login-lang" aria-haspopup="menu"><svg class="icon"><use href="/icons.svg#i-globe"/></svg><span data-t="language">語言</span></button>
+    <button type="button" class="btn btn-ghost btn-sm" id="login-theme"><svg class="icon"><use href="/icons.svg#i-monitor"/></svg><span id="login-theme-text"></span></button>
+  </div>
+</div>
+
+<div id="shell" class="shell" hidden>
+  <header class="topbar">
+    <button type="button" id="nav-open" class="icon-btn only-mobile" data-t-label="open_menu" aria-controls="sidebar" aria-expanded="false"><svg class="icon"><use href="/icons.svg#i-menu"/></svg></button>
+    <a class="brand" href="/" id="brand">
+      <span class="brand-mark"><svg class="icon"><use href="/icons.svg#i-brand"/></svg></span>
+      <span class="brand-name" id="brand-name"></span>
+    </a>
+    <button type="button" id="jump" class="jump" aria-haspopup="dialog" data-t-label="jump_label">
+      <svg class="icon"><use href="/icons.svg#i-search"/></svg><span data-t="jump">跳到…</span><kbd id="jump-kbd">⌘K</kbd>
+    </button>
+    <div class="top-actions">
+      <button type="button" id="bell" class="icon-btn" data-t-label="notifications" data-t-title="notifications" aria-haspopup="dialog">
+        <svg class="icon"><use href="/icons.svg#i-bell"/></svg><span id="bell-dot" class="badge-dot" hidden></span>
+      </button>
+      <button type="button" id="lang" class="icon-btn" data-t-label="language" data-t-title="language" aria-haspopup="menu">
+        <svg class="icon"><use href="/icons.svg#i-globe"/></svg>
+      </button>
+      <button type="button" id="theme" class="icon-btn" data-t-label="theme" data-t-title="theme" aria-haspopup="menu">
+        <svg class="icon"><use id="theme-icon" href="/icons.svg#i-monitor"/></svg>
+      </button>
+      <button type="button" id="who" class="who" aria-haspopup="menu" aria-expanded="false">
+        <span id="who-avatar" class="avatar"></span><span id="who-name" class="who-name"></span><svg class="icon"><use href="/icons.svg#i-chevron-down"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <aside id="sidebar" class="sidebar" data-t-label="sidebar">
+    <div class="sidebar-mobile-head">
+      <span class="brand-mark"><svg class="icon"><use href="/icons.svg#i-brand"/></svg></span>
+      <span class="brand-name" id="sidebar-brand"></span>
+      <button type="button" id="nav-close" class="icon-btn" data-t-label="close"><svg class="icon"><use href="/icons.svg#i-x"/></svg></button>
+    </div>
+    <div class="sidebar-inner" id="sidebar-inner">
+      <div id="group-slot"></div>
+      <nav id="pins" class="nav-pins" data-t-label="pins"></nav>
+      <nav id="nav" data-t-label="group_menu"></nav>
+      <nav id="nav-account" class="nav-account" data-t-label="account"></nav>
+    </div>
+  </aside>
+  <div id="scrim" class="scrim" hidden></div>
+
+  <main id="main" class="main" tabindex="-1">
+    <div class="content">
+      <header id="page-head" class="page-head">
+        <div class="page-head-text">
+          <p id="page-eyebrow" class="page-eyebrow"></p>
+          <h1 id="page-title" class="page-title"></h1>
+          <p id="page-desc" class="page-desc"></p>
+        </div>
+        <div id="page-actions" class="page-head-actions"></div>
+      </header>
+      <div id="page" class="page"></div>
+    </div>
+  </main>
+</div>
+
+<div id="layer" class="layer"></div>
+<div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>

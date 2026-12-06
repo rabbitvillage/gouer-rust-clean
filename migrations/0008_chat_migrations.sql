@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS chat_migrations (tenant VARCHAR(48) NOT NULL, old_chat BIGINT NOT NULL, new_chat BIGINT NOT NULL, state VARCHAR(24) NOT NULL DEFAULT 'pending', reason TEXT NOT NULL DEFAULT '', evidence TEXT NOT NULL, observed_at BIGINT NOT NULL, applied_at BIGINT NOT NULL DEFAULT 0, PRIMARY KEY(tenant,old_chat), UNIQUE(tenant,new_chat));
+CREATE TABLE IF NOT EXISTS chat_migration_snapshots (tenant VARCHAR(48) NOT NULL, old_chat BIGINT NOT NULL, category VARCHAR(64) NOT NULL, body TEXT NOT NULL, PRIMARY KEY(tenant,old_chat,category));

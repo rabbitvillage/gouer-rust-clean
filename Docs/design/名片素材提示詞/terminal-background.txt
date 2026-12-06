@@ -1,0 +1,9 @@
+Use $imagegen (built-in image_gen tool) to generate ONE image and save it to ./terminal-background-v2.png in the current directory. Do not write any other files. Do not ask questions.
+
+Image spec:
+- Exactly 1040x544 pixels (landscape), PNG, opaque.
+- Purpose: background artwork for a Telegram member-card in a "terminal window" style. A program draws text on top, so the image must contain NO text, NO letters, NO numbers, NO logos, NO people.
+- Look: near-black background (#0b0f14 to #141a22), a rounded dark terminal window spanning x 40-1000, y 40-500 with a slightly lighter title bar at the top (y 40-84) carrying three small round traffic-light dots (red, amber, green) at the left, a thin subtle border, very faint scanline texture, a soft green phosphor glow at the edges. Minimal, hacker-chic, clean.
+- Safe zones that must stay very dark and uniform (brightness under 20%) because green and white text goes there: rectangle x 80-820, y 100-440; the region around (880,190) within radius 90 where an avatar will be drawn — do NOT draw any circle, disc, ring or placeholder there, just leave the plain dark window surface.
+- No watermark, no seams.
+After saving, print the absolute path of the saved file.

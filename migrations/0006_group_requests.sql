@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS group_requests (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, update_id BIGINT NOT NULL, actor BIGINT NOT NULL, closed BIGINT NOT NULL, received_ms BIGINT NOT NULL, PRIMARY KEY(tenant,chat_id,update_id));

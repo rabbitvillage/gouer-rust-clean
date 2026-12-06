@@ -1,0 +1,150 @@
+/* 網頁後台「G 群組設定」頁面樣式 (1.1 補五十五第二階段): 控制權限、白名單、
+   處置權限名單、群組指令、導入配置、群組標籤、群組資訊。Only app.css's
+   variables; no inline styles. */
+
+/* A sub-page's way back to 控制權限. */
+.adm-back {
+  display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 2px;
+  font-size: 13px; color: var(--ink-3); border-radius: var(--r-sm);
+  transition: color 150ms ease;
+}
+.adm-back .icon { width: 15px; height: 15px; transition: transform 160ms var(--ease-out); }
+.adm-back:focus-visible { outline: none; box-shadow: var(--focus); }
+@media (hover: hover) and (pointer: fine) {
+  .adm-back:hover { color: var(--ink); }
+  .adm-back:hover .icon { transform: translateX(-2px); }
+}
+.page > .adm-back + * { margin-top: 8px; }
+
+.adm-prose { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ink-2); max-width: 66ch; }
+.adm-pad { padding: 12px 20px 18px; }
+.adm-hint { margin: 0; font-size: 13px; line-height: 20px; color: var(--ink-3); }
+.adm-count { font-size: 13px; color: var(--ink-3); white-space: nowrap; }
+.adm-actions { display: flex; justify-content: flex-end; gap: 8px; }
+
+/* 控制權限's tree: one row per kind of person, the rows that open a list lead on. */
+.adm-tree .link-row { align-items: flex-start; }
+.adm-tree .link-row .link-icon { margin-top: 1px; }
+/* app.css's `.link-row span` also reaches the text's wrapper; the title keeps the ink. */
+.adm-tree .link-row .link-text { font-size: 15px; color: var(--ink); }
+.adm-tree .link-row .link-text > span { line-height: 20px; margin-top: 2px; font-size: 13px; color: var(--ink-3); }
+.adm-tree .link-row > .adm-count, .adm-tree .link-row > .pill { align-self: center; }
+.adm-tree .link-row > .icon { align-self: center; }
+.link-row.adm-static { cursor: default; }
+@media (hover: hover) and (pointer: fine) { .link-row.adm-static:hover { background: transparent; } }
+.adm-row-extra { padding: 0 20px 16px 70px; display: flex; flex-direction: column; gap: 8px; }
+.adm-names { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; }
+@media (max-width: 560px) {
+  .adm-row-extra { padding-left: 20px; }
+}
+
+/* A person in a table: avatar, name, @username under it. */
+.adm-person { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.adm-person-text { display: flex; flex-direction: column; min-width: 0; }
+.adm-person-text strong { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 28ch; }
+.adm-person-text strong.muted { font-weight: 400; }
+.adm-person-text small { font-size: 12px; color: var(--ink-3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.adm-id { display: inline-flex; align-items: center; gap: 2px; }
+.adm-id code { font-family: var(--mono); font-size: 13px; color: var(--ink-2); }
+.adm-id .icon-btn { opacity: .55; transition: opacity 150ms ease; }
+.adm-id .icon-btn:focus-visible { opacity: 1; }
+@media (hover: hover) and (pointer: fine) { .adm-id:hover .icon-btn { opacity: 1; } }
+.adm-when { display: flex; flex-direction: column; font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.adm-when small { font-size: 12px; color: var(--ink-3); }
+.adm-table .table-toolbar .adm-count { margin-right: 4px; }
+
+/* A heading over a table that is a card of its own. */
+.adm-section-head { margin-top: 24px; }
+.adm-section-head h2 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: 17px; line-height: 24px; letter-spacing: -.01em; color: var(--ink); }
+.adm-section-head p { margin: 4px 0 0; font-size: 13px; line-height: 20px; color: var(--ink-3); }
+.page > .adm-section-head + .adm-table { margin-top: 10px; }
+
+/* The list editors in a drawer. */
+.adm-drawer { display: flex; flex-direction: column; gap: 12px; }
+.adm-drawer .textarea { min-height: 140px; }
+.adm-drawer-tools { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.adm-problem:empty { display: none; }
+.adm-problem { display: flex; flex-direction: column; gap: 8px; }
+.adm-settings > * + * { margin-top: 16px; }
+.adm-door, .adm-settings { min-width: 0; }
+
+/* 群組指令: one row per command — the name and what it does, its alias, its switch. */
+.adm-cmd-head, .adm-cmd {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(140px, auto) 52px; align-items: center; gap: 16px;
+  padding: 0 20px;
+}
+.adm-cmd-head {
+  height: 34px; font-size: 12px; letter-spacing: .04em; color: var(--ink-3); font-weight: 500;
+  border-bottom: 1px solid var(--line);
+}
+.adm-cmd-head span:last-child { text-align: right; }
+.adm-cmd { min-height: 56px; padding-top: 8px; padding-bottom: 8px; border-top: 1px solid var(--line); }
+.adm-cmd-head + .adm-cmd { border-top: 0; }
+.adm-cmd-name { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-width: 0; }
+.adm-cmd-name code { font-family: var(--mono); font-size: 14px; color: var(--ink); }
+.adm-cmd-desc { font-size: 14px; color: var(--ink-2); }
+.adm-cmd.is-off .adm-cmd-name code, .adm-cmd.is-off .adm-cmd-desc { color: var(--ink-3); }
+.adm-cmd-aliascell { display: flex; justify-content: flex-end; min-width: 0; }
+.adm-cmd-alias { display: inline-flex; align-items: center; gap: 2px; min-width: 0; }
+.adm-cmd-alias .code-chip span { max-width: 16ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.adm-cmd-noalias { font-size: 13px; }
+.adm-cmd-switch { display: flex; justify-content: flex-end; }
+@media (max-width: 560px) {
+  .adm-cmd-head { display: none; }
+  .adm-cmd { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "name switch" "alias alias"; gap: 8px 12px; }
+  .adm-cmd-name { grid-area: name; }
+  .adm-cmd-switch { grid-area: switch; }
+  .adm-cmd-aliascell { grid-area: alias; justify-content: flex-start; }
+}
+.adm-status { display: flex; flex-direction: column; gap: 8px; }
+.adm-status:empty { display: none; }
+
+/* 導入配置's preview: a module per row, the fields that change as quiet pills. */
+.adm-import > * + * { margin-top: 16px; }
+.adm-import-row {
+  display: grid; grid-template-columns: minmax(120px, 200px) minmax(0, 1fr); gap: 8px 16px; align-items: start;
+  padding: 12px 20px; border-top: 1px solid var(--line);
+}
+.card-head + .card-body > .adm-import-row:first-child { border-top: 0; }
+.adm-import-name { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.adm-import-name strong { font-weight: 500; }
+.adm-import-row.is-idle .adm-import-name strong { color: var(--danger); }
+.adm-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 13px; min-height: 22px; }
+@media (max-width: 560px) {
+  .adm-import-row { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* 群組標籤: the viewer's tags as chips, pressed where this group carries one. */
+.adm-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.adm-tags > .empty { flex: 1 1 100%; }
+.chip.adm-tag { display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; font-size: 14px; }
+.chip.adm-tag small { font-size: 12px; color: var(--ink-3); }
+.chip.adm-tag[aria-pressed="true"] small { color: var(--accent); opacity: .8; }
+.chip.adm-tag:disabled { opacity: .6; }
+.chip.adm-tag:focus-visible { outline: none; box-shadow: var(--focus); }
+.adm-inline { display: flex; gap: 8px; align-items: center; min-width: 0; }
+.adm-inline .input-wrap { min-width: 0; width: 220px; }
+@media (max-width: 560px) {
+  .adm-inline { width: 100%; }
+  .adm-inline .input-wrap { flex: 1; width: auto; }
+}
+
+/* 群組資訊: read-only values on the right of each row. */
+.adm-value { font-size: 15px; color: var(--ink); overflow-wrap: anywhere; text-align: right; }
+.adm-link { display: inline-flex; align-items: center; gap: 4px; color: var(--accent); }
+.adm-link:focus-visible { outline: none; box-shadow: var(--focus); border-radius: 4px; }
+@media (hover: hover) and (pointer: fine) { .adm-link:hover { text-decoration: underline; text-underline-offset: 3px; } }
+.adm-desc { margin: 0; font-size: 14px; line-height: 1.6; color: var(--ink-2); white-space: pre-wrap; overflow-wrap: anywhere; }
+.adm-acts { list-style: none; margin: 0; padding: 0; }
+.adm-acts li {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 12px;
+  padding: 10px 20px; border-top: 1px solid var(--line);
+}
+.adm-acts li:first-child { border-top: 0; }
+@media (max-width: 560px) {
+  .adm-acts li { grid-template-columns: minmax(0, 1fr) auto; }
+  .adm-acts li .adm-id { grid-column: 1 / -1; }
+}
+.adm-bind { display: flex; flex-direction: column; gap: 16px; }
+.adm-bind .steps-inline { margin-top: 0; max-width: none; }
+.adm-bind .adm-actions { justify-content: flex-start; }

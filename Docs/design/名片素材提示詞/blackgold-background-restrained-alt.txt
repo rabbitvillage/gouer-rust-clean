@@ -1,0 +1,9 @@
+Use $imagegen (built-in image_gen tool) to generate ONE image and save it to ./blackgold-background-v2.png in the current directory. Do not write any other files. Do not ask questions.
+
+Image spec:
+- Exactly 1040x544 pixels (landscape), PNG, opaque.
+- Purpose: an opulent "black and gold" background for a Telegram member card. A program draws all text and the avatar on top, so the image must contain NO text, NO letters, NO numbers, NO logos, NO people, NO placeholder circles.
+- Look (luxurious, ornate, but still dark): deep black base with a subtle fine leather/paper grain; on the right half a large intricate gold guilloché rosette — concentric fine-line spirograph rings — centered near (790, 300) with radius about 330, drawn in thin metallic gold lines that fade toward the edges and stay dim (never bright); a thin double gold hairline frame inset about 26px and 38px from the canvas edge; four small L-shaped gold corner brackets just inside the frame; a scattering of tiny gold dust particles across the dark areas; a soft warm gold light bloom in the top-right corner; faint diagonal gold light rays from the top-right. Premium, rich, black-tie feel.
+- Safe zones that must stay dark and low-contrast (brightness under 25%, rosette lines at most faint there) because gold text and an avatar go there: a circle centered at (190,280) radius 104 (avatar); rectangle x 330-940, y 135-262 (name and handle); rectangle x 330-780, y 405-478 (dates and id); rectangle x 640-990, y 484-520 (footer, bottom-right).
+- No watermark, no seams, no visible repetition.
+After saving, print the absolute path of the saved file.

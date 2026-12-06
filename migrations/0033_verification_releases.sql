@@ -1,0 +1,1 @@
+CREATE TABLE verification_releases (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, user_id BIGINT NOT NULL, released_by BIGINT NOT NULL, released_at BIGINT NOT NULL, PRIMARY KEY (tenant,chat_id,user_id));

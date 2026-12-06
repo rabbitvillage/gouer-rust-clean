@@ -1,0 +1,2 @@
+CREATE TABLE message_slots (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, slot VARCHAR(80) NOT NULL, message_id BIGINT NOT NULL, sent_at BIGINT NOT NULL, PRIMARY KEY (tenant,chat_id,slot));
+CREATE TABLE member_visits (tenant VARCHAR(48) NOT NULL, chat_id BIGINT NOT NULL, user_id BIGINT NOT NULL, cycle VARCHAR(32) NOT NULL, event_at BIGINT NOT NULL, event_id BIGINT NOT NULL, arrived BIGINT NOT NULL DEFAULT 0, ready BIGINT NOT NULL DEFAULT 0, present BIGINT NOT NULL DEFAULT 1, body TEXT NOT NULL, PRIMARY KEY (tenant,chat_id,user_id));

@@ -1,0 +1,8 @@
+Use $imagegen (built-in image_gen tool) to generate ONE image with a TRANSPARENT background and save it to ./glass-overlay.png in the current directory. Do not write any other files. Do not ask questions.
+
+Image spec:
+- Exactly 1040x544 pixels, PNG with real alpha transparency. The entire canvas must be fully transparent except for the decoration described below.
+- Purpose: a foreground overlay laid on top of a frosted-glass Telegram member card. It must contain NO text, NO letters, NO numbers, NO logos.
+- Decoration: a thin (2px) luminous rounded-rectangle edge highlight following a panel from x 40-1000, y 56-484 with corner radius about 28px, plus a small soft light glint in the top-left corner of that panel and a faint diagonal glass reflection streak across the upper-right corner. Everything inside the panel interior must stay fully transparent.
+- Keep the region x 80-900, y 100-460 completely transparent.
+After saving, print the absolute path of the saved file.

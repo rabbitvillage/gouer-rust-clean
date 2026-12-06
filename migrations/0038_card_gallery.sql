@@ -1,0 +1,1 @@
+CREATE TABLE card_gallery (tenant VARCHAR(48) NOT NULL, style VARCHAR(16) NOT NULL, id VARCHAR(16) NOT NULL, body TEXT NOT NULL, uploaded_by BIGINT NOT NULL, source_chat BIGINT NOT NULL, created_at BIGINT NOT NULL, PRIMARY KEY (tenant,style,id));

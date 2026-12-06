@@ -1,0 +1,11 @@
+Use $imagegen (built-in image_gen tool) to generate ONE image and save it to ./vip-carbon-gold.png in the current directory. Do not write any other files. Do not ask questions.
+
+Image spec:
+- Exactly 1280x650 pixels (landscape), PNG, opaque.
+- Purpose: an original, premium VIP background for a Telegram "member profile card" (black-and-gold layout family). A program draws all text, icons, an avatar and panels on top, so the image must contain NO text, NO letters, NO numbers, NO logos, NO people, NO UI elements, NO circles meant for avatars.
+- Look: fine carbon-fibre weave texture in near-black (very low contrast, the weave barely visible), with a single diagonal gold light streak sweeping from the top-right corner toward the centre-right and fading out before x 900; a faint gold edge glow along the right edge.
+- A thin warm-gold hairline border inset about 16px from the edges, with rounded corners of radius about 28px. Elegant, restrained, expensive; dark tones must dominate (at least 75% of the canvas dark, average brightness under 30%).
+- Safe zones that must stay dark and low-contrast (no bright highlights, no busy texture, no sharp edges) because white and gold text goes there: rectangle x 70-940, y 60-300; rectangle x 90-1190, y 300-600. Bright accents belong only near the top-right corner (around x 960-1280, y 0-150) and may pass behind x 960-1190, y 150-240 only as a soft glow, not a sharp line. The avatar sits at centre (182,210) radius 74: keep that area plain and dark.
+- Must be an original composition; do not imitate any specific existing app or card design.
+- No watermark, no seams, no visible repetition.
+After saving, print the absolute path of the saved file.
